@@ -1,6 +1,6 @@
 {
   "slug": "biped",
-  "updated_at": "2026-10-29T00:32:53Z",
+  "updated_at": "2026-11-29T01:47:56Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -200,6 +200,16 @@
     {
       "date": "2026-10-22",
       "amount": 182,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-29",
+      "amount": 1520,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-28",
+      "amount": 152,
       "shop": "Steam"
     }
   ]

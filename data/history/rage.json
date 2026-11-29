@@ -1,6 +1,6 @@
 {
   "slug": "rage",
-  "updated_at": "2026-11-22T00:51:00Z",
+  "updated_at": "2026-11-29T01:47:56Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -125,6 +125,11 @@
     {
       "date": "2026-10-08",
       "amount": 1100,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-23",
+      "amount": 440,
       "shop": "Steam"
     }
   ]

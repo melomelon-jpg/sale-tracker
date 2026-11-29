@@ -1,6 +1,6 @@
 {
   "slug": "fallout-4-game-of-the-year-edition",
-  "updated_at": "2026-10-18T22:41:53Z",
+  "updated_at": "2026-11-29T01:47:56Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -134,6 +134,16 @@
     },
     {
       "date": "2026-10-13",
+      "amount": 1210,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-23",
+      "amount": 4840,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-23",
       "amount": 1210,
       "shop": "Steam"
     }

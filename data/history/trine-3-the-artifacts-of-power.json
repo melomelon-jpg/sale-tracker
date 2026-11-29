@@ -1,6 +1,6 @@
 {
   "slug": "trine-3-the-artifacts-of-power",
-  "updated_at": "2026-10-25T22:58:32Z",
+  "updated_at": "2026-11-29T01:47:56Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -205,6 +205,16 @@
     {
       "date": "2026-10-15",
       "amount": 439,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-29",
+      "amount": 2199,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-28",
+      "amount": 219,
       "shop": "Steam"
     }
   ]

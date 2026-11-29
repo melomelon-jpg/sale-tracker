@@ -1,6 +1,6 @@
 {
   "slug": "tales-of-maj-eyal",
-  "updated_at": "2026-09-30T00:01:06Z",
+  "updated_at": "2026-11-29T01:47:56Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -109,6 +109,16 @@
     },
     {
       "date": "2026-09-28",
+      "amount": 349,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-08",
+      "amount": 698,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-28",
       "amount": 349,
       "shop": "Steam"
     }

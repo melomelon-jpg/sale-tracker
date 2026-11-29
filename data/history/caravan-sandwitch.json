@@ -1,6 +1,6 @@
 {
   "slug": "caravan-sandwitch",
-  "updated_at": "2026-10-22T23:48:30Z",
+  "updated_at": "2026-11-29T01:47:56Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -214,6 +214,16 @@
     },
     {
       "date": "2026-10-10",
+      "amount": 1032,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-24",
+      "amount": 2950,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-23",
       "amount": 1032,
       "shop": "Steam"
     }

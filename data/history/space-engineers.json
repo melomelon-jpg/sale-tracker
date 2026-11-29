@@ -1,6 +1,6 @@
 {
   "slug": "space-engineers",
-  "updated_at": "2026-11-22T00:51:00Z",
+  "updated_at": "2026-11-29T01:47:56Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -180,6 +180,11 @@
     {
       "date": "2026-11-16",
       "amount": 1575,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-23",
+      "amount": 3150,
       "shop": "Steam"
     }
   ]

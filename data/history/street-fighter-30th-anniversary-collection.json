@@ -1,6 +1,6 @@
 {
   "slug": "street-fighter-30th-anniversary-collection",
-  "updated_at": "2026-10-18T22:41:53Z",
+  "updated_at": "2026-11-29T01:47:56Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -170,6 +170,16 @@
     {
       "date": "2026-10-01",
       "amount": 448,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-21",
+      "amount": 2990,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-20",
+      "amount": 986,
       "shop": "Steam"
     }
   ]
