@@ -1,6 +1,6 @@
 {
   "slug": "worldless",
-  "updated_at": "2026-10-22T23:48:30Z",
+  "updated_at": "2026-11-30T02:22:24Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -204,6 +204,16 @@
     },
     {
       "date": "2026-10-09",
+      "amount": 726,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-23",
+      "amount": 2420,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-23",
       "amount": 726,
       "shop": "Steam"
     }

@@ -1,6 +1,6 @@
 {
   "slug": "the-first-berserker-khazan",
-  "updated_at": "2026-11-29T01:47:56Z",
+  "updated_at": "2026-11-30T02:22:24Z",
   "history": [
     {
       "date": "2024-12-13",
@@ -95,6 +95,11 @@
     {
       "date": "2026-11-15",
       "amount": 4554,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-29",
+      "amount": 7590,
       "shop": "Steam"
     }
   ]

@@ -1,6 +1,6 @@
 {
   "slug": "lego-star-wars-the-force-awakens",
-  "updated_at": "2026-10-16T23:11:52Z",
+  "updated_at": "2026-11-30T02:22:24Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -179,6 +179,16 @@
     },
     {
       "date": "2026-10-15",
+      "amount": 1240,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-22",
+      "amount": 6200,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-23",
       "amount": 1240,
       "shop": "Steam"
     }

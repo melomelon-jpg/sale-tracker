@@ -1,6 +1,6 @@
 {
   "slug": "going-medieval",
-  "updated_at": "2026-11-23T01:19:03Z",
+  "updated_at": "2026-11-30T02:22:24Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -195,6 +195,11 @@
     {
       "date": "2026-11-14",
       "amount": 2550,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-28",
+      "amount": 3400,
       "shop": "Steam"
     }
   ]

@@ -2,7 +2,7 @@
   "slug": "slay-the-spire",
   "title": "Slay the Spire",
   "nsuid": "70010000012390",
-  "updated_at": "2026-11-29T02:02:05Z",
+  "updated_at": "2026-11-30T02:37:44Z",
   "history": [
     {
       "date": "2026-08-18",
@@ -525,6 +525,13 @@
     },
     {
       "date": "2026-11-29",
+      "regular": 2570,
+      "current": 642,
+      "on_sale": true,
+      "sale_end": "2026-12-02T14:59:59Z"
+    },
+    {
+      "date": "2026-11-30",
       "regular": 2570,
       "current": 642,
       "on_sale": true,
