@@ -1,6 +1,6 @@
 {
   "slug": "rise-of-the-triad-ludicrous-edition",
-  "updated_at": "2026-10-10T00:25:27Z",
+  "updated_at": "2026-12-01T09:40:57Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -190,6 +190,16 @@
     {
       "date": "2026-10-09",
       "amount": 575,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-23",
+      "amount": 2300,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-23",
+      "amount": 460,
       "shop": "Steam"
     }
   ]

@@ -1,6 +1,6 @@
 {
   "slug": "rollercoaster-tycoon-3-complete-edition",
-  "updated_at": "2026-10-22T23:48:30Z",
+  "updated_at": "2026-12-01T09:40:57Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -189,6 +189,16 @@
     },
     {
       "date": "2026-10-09",
+      "amount": 512,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-23",
+      "amount": 2050,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-23",
       "amount": 512,
       "shop": "Steam"
     }

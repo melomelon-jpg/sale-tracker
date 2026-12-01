@@ -1,6 +1,6 @@
 {
   "slug": "zodiac-hellish-memory",
-  "updated_at": "2026-10-25T22:58:32Z",
+  "updated_at": "2026-12-01T09:40:57Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -204,6 +204,16 @@
     },
     {
       "date": "2026-10-19",
+      "amount": 60,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-26",
+      "amount": 1200,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-30",
       "amount": 60,
       "shop": "Steam"
     }

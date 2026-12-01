@@ -1,6 +1,6 @@
 {
   "slug": "mr-prepper",
-  "updated_at": "2026-10-18T22:41:53Z",
+  "updated_at": "2026-12-01T09:40:57Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -200,6 +200,16 @@
     {
       "date": "2026-10-17",
       "amount": 322,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-31",
+      "amount": 2300,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-30",
+      "amount": 299,
       "shop": "Steam"
     }
   ]

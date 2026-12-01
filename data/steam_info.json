@@ -8246,6 +8246,30 @@
     "name": "ハウスフリッパー２",
     "review_count": 16429
   },
+  "1191540": {
+    "categories": [
+      "シングルプレイヤー",
+      "マルチプレイヤー",
+      "PvP",
+      "オンラインPvP",
+      "協力プレイ",
+      "オンライン協力プレイ",
+      "Steam実績",
+      "Steamランキング",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-01T09:40:57Z",
+    "genres": [
+      "アクション",
+      "アドベンチャー",
+      "カジュアル",
+      "インディー",
+      "ストラテジー"
+    ],
+    "jp_support": true,
+    "name": "Streamer Shall Not Pass!",
+    "review_count": null
+  },
   "1191620": {
     "categories": [
       "シングルプレイヤー",
@@ -11864,6 +11888,27 @@
     "name": "! Wild Russia !",
     "review_count": null
   },
+  "1287840": {
+    "categories": [
+      "シングルプレイヤー",
+      "マルチプレイヤー",
+      "PvP",
+      "オンラインPvP",
+      "Steam実績",
+      "フルコントローラサポート",
+      "Steamトレーディングカード",
+      "Steamクラウド",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-01T09:40:57Z",
+    "genres": [
+      "RPG",
+      "ストラテジー"
+    ],
+    "jp_support": true,
+    "name": "Disciples: Liberation",
+    "review_count": 2723
+  },
   "1288320": {
     "categories": [
       "シングルプレイヤー",
@@ -11963,6 +12008,29 @@
     "jp_support": false,
     "name": "Shiro",
     "review_count": 495
+  },
+  "1290760": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "フルコントローラサポート",
+      "ゲームパッド推奨",
+      "DUALSHOCKコントローラーサポート",
+      "DUALSHOCKコントローラーサポート",
+      "DualSenseコントローラーサポート",
+      "DualSenseコントローラーサポート",
+      "Steamクラウド",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-01T09:40:57Z",
+    "genres": [
+      "アクション",
+      "アドベンチャー",
+      "インディー"
+    ],
+    "jp_support": true,
+    "name": "ゲッコー・ゴッズ",
+    "review_count": 731
   },
   "1291010": {
     "categories": [
@@ -12114,6 +12182,27 @@
     "jp_support": true,
     "name": "Broken Pieces",
     "review_count": 405
+  },
+  "1293910": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "フルコントローラサポート",
+      "DUALSHOCKコントローラーサポート",
+      "DUALSHOCKコントローラーサポート",
+      "DualSenseコントローラーサポート",
+      "DualSenseコントローラーサポート",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-01T09:40:57Z",
+    "genres": [
+      "アドベンチャー",
+      "カジュアル",
+      "インディー"
+    ],
+    "jp_support": true,
+    "name": "リードオンリーメモリーズ：ニューロダイバー",
+    "review_count": 202
   },
   "1294420": {
     "categories": [
@@ -15806,6 +15895,24 @@
     "name": "Hotel: A Resort Simulator",
     "review_count": 165
   },
+  "1390350": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "フルコントローラサポート",
+      "Steamクラウド",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-01T09:40:57Z",
+    "genres": [
+      "アクション",
+      "アドベンチャー",
+      "インディー"
+    ],
+    "jp_support": true,
+    "name": "Webbed",
+    "review_count": 13924
+  },
   "1390410": {
     "categories": [
       "シングルプレイヤー",
@@ -16512,6 +16619,29 @@
     "jp_support": false,
     "name": "Souldiers",
     "review_count": 2297
+  },
+  "1419440": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "Steamランキング",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-01T09:40:57Z",
+    "genres": [
+      "アクション",
+      "アドベンチャー",
+      "カジュアル",
+      "インディー",
+      "レース",
+      "RPG",
+      "シミュレーション",
+      "スポーツ",
+      "ストラテジー"
+    ],
+    "jp_support": true,
+    "name": "Truck Truck",
+    "review_count": null
   },
   "1419870": {
     "categories": [
@@ -19158,6 +19288,29 @@
     "jp_support": true,
     "name": "From Space",
     "review_count": 1430
+  },
+  "1502730": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "Steamランキング",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-01T09:40:57Z",
+    "genres": [
+      "アクション",
+      "アドベンチャー",
+      "カジュアル",
+      "インディー",
+      "レース",
+      "RPG",
+      "シミュレーション",
+      "スポーツ",
+      "ストラテジー"
+    ],
+    "jp_support": true,
+    "name": "Street Football",
+    "review_count": null
   },
   "1502970": {
     "categories": [
@@ -25620,6 +25773,26 @@
     "name": "Sky Oceans: Wings for Hire",
     "review_count": null
   },
+  "1691830": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "Steamランキング",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-01T09:40:57Z",
+    "genres": [
+      "アクション",
+      "アドベンチャー",
+      "カジュアル",
+      "インディー",
+      "RPG",
+      "ストラテジー"
+    ],
+    "jp_support": true,
+    "name": "Temple with traps",
+    "review_count": null
+  },
   "1693040": {
     "categories": [
       "シングルプレイヤー",
@@ -28883,6 +29056,29 @@
     "name": "Flintlock: The Siege of Dawn",
     "review_count": 1346
   },
+  "1834290": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "Steamランキング",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-01T09:40:57Z",
+    "genres": [
+      "アクション",
+      "アドベンチャー",
+      "カジュアル",
+      "インディー",
+      "レース",
+      "RPG",
+      "シミュレーション",
+      "スポーツ",
+      "ストラテジー"
+    ],
+    "jp_support": true,
+    "name": "Toy War - Cannon",
+    "review_count": null
+  },
   "1835240": {
     "categories": [
       "シングルプレイヤー",
@@ -29364,6 +29560,24 @@
     "jp_support": true,
     "name": "PINK ELEPHANT",
     "review_count": null
+  },
+  "1857080": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steamワークショップ",
+      "Steamクラウド",
+      "レベル編集可能",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-01T09:40:57Z",
+    "genres": [
+      "インディー",
+      "シミュレーション",
+      "ストラテジー"
+    ],
+    "jp_support": true,
+    "name": "The Last Starship",
+    "review_count": 1684
   },
   "1857090": {
     "categories": [
@@ -35493,6 +35707,31 @@
     "name": "Star Overdrive",
     "review_count": 139
   },
+  "2056210": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "フルコントローラサポート",
+      "Steamトレーディングカード",
+      "Steamワークショップ",
+      "DUALSHOCKコントローラーサポート",
+      "DUALSHOCKコントローラーサポート",
+      "DualSenseコントローラーサポート",
+      "DualSenseコントローラーサポート",
+      "Steamクラウド",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-01T09:40:57Z",
+    "genres": [
+      "アドベンチャー",
+      "インディー",
+      "RPG",
+      "ストラテジー"
+    ],
+    "jp_support": true,
+    "name": "ローンスター",
+    "review_count": 2220
+  },
   "205650": {
     "categories": [
       "シングルプレイヤー",
@@ -39701,6 +39940,26 @@
     "name": "DmC: Devil May Cry",
     "review_count": 20801
   },
+  "2205500": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "Steamランキング",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-01T09:40:57Z",
+    "genres": [
+      "アクション",
+      "カジュアル",
+      "インディー",
+      "RPG",
+      "シミュレーション",
+      "ストラテジー"
+    ],
+    "jp_support": true,
+    "name": "Tanks Logic",
+    "review_count": null
+  },
   "2205850": {
     "categories": [
       "シングルプレイヤー",
@@ -40813,6 +41072,27 @@
     "jp_support": true,
     "name": "魂斗羅 オペレーション ガルガ",
     "review_count": 803
+  },
+  "2235760": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "Steamランキング",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-01T09:40:57Z",
+    "genres": [
+      "アクション",
+      "アドベンチャー",
+      "カジュアル",
+      "インディー",
+      "RPG",
+      "シミュレーション",
+      "ストラテジー"
+    ],
+    "jp_support": true,
+    "name": "Tanks Battle",
+    "review_count": null
   },
   "22370": {
     "categories": [
@@ -56051,6 +56331,39 @@
     "jp_support": true,
     "name": "超探偵事件簿 レインコード プラス",
     "review_count": 2087
+  },
+  "2904000": {
+    "categories": [
+      "シングルプレイヤー",
+      "マルチプレイヤー",
+      "協力プレイ",
+      "オンライン協力プレイ",
+      "クロスプラットフォームマルチプレイヤー",
+      "Steam実績",
+      "Steamトレーディングカード",
+      "カメラの快適性",
+      "カスタム音量調整",
+      "ゲームパッド推奨",
+      "マウスのみのオプション",
+      "DUALSHOCKコントローラーサポート",
+      "DUALSHOCKコントローラーサポート",
+      "DualSenseコントローラーサポート",
+      "DualSenseコントローラーサポート",
+      "ステレオサウンド",
+      "サラウンドサウンド",
+      "部分的コントローラサポート",
+      "Steamクラウド",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-01T09:40:57Z",
+    "genres": [
+      "アクション",
+      "カジュアル",
+      "インディー"
+    ],
+    "jp_support": true,
+    "name": "呪文団",
+    "review_count": 16462
   },
   "2907340": {
     "categories": [
@@ -76563,6 +76876,33 @@
     "name": "Last Heroes 3",
     "review_count": null
   },
+  "458430": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "フルコントローラサポート",
+      "Steamトレーディングカード",
+      "テキストサイズの調整",
+      "カメラの快適性",
+      "色のオプション",
+      "カスタム音量調整",
+      "難易度の調整",
+      "字幕オプション",
+      "Steamクラウド",
+      "テレビでRemote Play",
+      "HDR使用可能",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-01T09:40:57Z",
+    "genres": [
+      "アクション",
+      "アドベンチャー",
+      "インディー"
+    ],
+    "jp_support": true,
+    "name": "スティールシード",
+    "review_count": 349
+  },
   "458730": {
     "categories": [
       "シングルプレイヤー",
@@ -83346,6 +83686,25 @@
     "jp_support": true,
     "name": "Trailmakers",
     "review_count": 32912
+  },
+  "585450": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "フルコントローラサポート",
+      "Steamトレーディングカード",
+      "Steamクラウド",
+      "テレビでRemote Play",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-01T09:40:57Z",
+    "genres": [
+      "アクション",
+      "RPG"
+    ],
+    "jp_support": false,
+    "name": "Shadows: Awakening",
+    "review_count": 1549
   },
   "585830": {
     "categories": [
@@ -94423,6 +94782,28 @@
     "name": "Arise: A Simple Story",
     "review_count": 2719
   },
+  "866420": {
+    "categories": [
+      "シングルプレイヤー",
+      "マルチプレイヤー",
+      "協力プレイ",
+      "共有／分割画面での協力プレイ",
+      "共有／分割画面",
+      "フルコントローラサポート",
+      "レベル編集可能",
+      "Remote Play Together",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-01T09:40:57Z",
+    "genres": [
+      "アクション",
+      "カジュアル",
+      "インディー"
+    ],
+    "jp_support": false,
+    "name": "TANKS",
+    "review_count": null
+  },
   "866570": {
     "categories": [
       "シングルプレイヤー",
@@ -96330,6 +96711,27 @@
     "jp_support": true,
     "name": "Life is Strange: True Colors",
     "review_count": 12318
+  },
+  "937780": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-01T09:40:57Z",
+    "genres": [
+      "アクション",
+      "アドベンチャー",
+      "カジュアル",
+      "インディー",
+      "RPG",
+      "シミュレーション",
+      "スポーツ",
+      "ストラテジー"
+    ],
+    "jp_support": true,
+    "name": "♞ The Tactics of War ♞",
+    "review_count": null
   },
   "938380": {
     "categories": [

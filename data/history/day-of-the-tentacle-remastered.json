@@ -1,6 +1,6 @@
 {
   "slug": "day-of-the-tentacle-remastered",
-  "updated_at": "2026-11-24T05:05:40Z",
+  "updated_at": "2026-12-01T09:40:57Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -94,6 +94,16 @@
     },
     {
       "date": "2026-10-08",
+      "amount": 1480,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-30",
+      "amount": 370,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-01",
       "amount": 1480,
       "shop": "Steam"
     }

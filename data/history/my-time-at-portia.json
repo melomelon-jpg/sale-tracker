@@ -1,6 +1,6 @@
 {
   "slug": "my-time-at-portia",
-  "updated_at": "2026-11-30T02:22:24Z",
+  "updated_at": "2026-12-01T09:40:57Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -225,6 +225,11 @@
     {
       "date": "2026-10-24",
       "amount": 4980,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-30",
+      "amount": 996,
       "shop": "Steam"
     }
   ]

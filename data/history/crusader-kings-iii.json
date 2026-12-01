@@ -1,6 +1,6 @@
 {
   "slug": "crusader-kings-iii",
-  "updated_at": "2026-11-27T03:25:19Z",
+  "updated_at": "2026-12-01T09:40:57Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -160,6 +160,11 @@
     {
       "date": "2026-11-19",
       "amount": 2097,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-30",
+      "amount": 6990,
       "shop": "Steam"
     }
   ]

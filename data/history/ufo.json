@@ -1,6 +1,6 @@
 {
   "slug": "ufo",
-  "updated_at": "2026-10-25T22:58:32Z",
+  "updated_at": "2026-12-01T09:40:57Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -269,6 +269,16 @@
     },
     {
       "date": "2026-10-13",
+      "amount": 550,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-27",
+      "amount": 11000,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-26",
       "amount": 550,
       "shop": "Steam"
     }

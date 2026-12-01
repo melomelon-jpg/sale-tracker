@@ -1,6 +1,6 @@
 {
   "slug": "tiny-terrys-turbo-trip",
-  "updated_at": "2026-10-16T23:11:52Z",
+  "updated_at": "2026-12-01T09:40:57Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -194,6 +194,16 @@
     },
     {
       "date": "2026-10-14",
+      "amount": 1000,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-28",
+      "amount": 2000,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-27",
       "amount": 1000,
       "shop": "Steam"
     }

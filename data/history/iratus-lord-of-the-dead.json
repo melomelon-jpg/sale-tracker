@@ -1,6 +1,6 @@
 {
   "slug": "iratus-lord-of-the-dead",
-  "updated_at": "2026-10-25T22:58:32Z",
+  "updated_at": "2026-12-01T09:40:57Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -204,6 +204,16 @@
     },
     {
       "date": "2026-10-12",
+      "amount": 389,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-26",
+      "amount": 3890,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-25",
       "amount": 389,
       "shop": "Steam"
     }

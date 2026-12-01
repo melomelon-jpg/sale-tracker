@@ -1,6 +1,6 @@
 {
   "slug": "necesse",
-  "updated_at": "2026-10-28T00:11:45Z",
+  "updated_at": "2026-12-01T09:40:57Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -229,6 +229,16 @@
     },
     {
       "date": "2026-10-26",
+      "amount": 1104,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-31",
+      "amount": 1699,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-30",
       "amount": 1104,
       "shop": "Steam"
     }

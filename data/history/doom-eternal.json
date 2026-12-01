@@ -1,6 +1,6 @@
 {
   "slug": "doom-eternal",
-  "updated_at": "2026-11-30T02:22:24Z",
+  "updated_at": "2026-12-01T09:40:57Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -155,6 +155,11 @@
     {
       "date": "2026-11-23",
       "amount": 1197,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-30",
+      "amount": 3630,
       "shop": "Steam"
     }
   ]
