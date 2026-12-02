@@ -1,6 +1,6 @@
 {
   "slug": "marvels-spider-man-remastered",
-  "updated_at": "2026-12-01T09:40:57Z",
+  "updated_at": "2026-12-02T16:31:53Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -120,6 +120,11 @@
     {
       "date": "2026-11-19",
       "amount": 3036,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-01",
+      "amount": 7590,
       "shop": "Steam"
     }
   ]

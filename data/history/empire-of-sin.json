@@ -1,6 +1,6 @@
 {
   "slug": "empire-of-sin",
-  "updated_at": "2026-10-20T00:03:24Z",
+  "updated_at": "2026-12-02T16:31:53Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -130,6 +130,16 @@
     {
       "date": "2026-10-19",
       "amount": 1347,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-26",
+      "amount": 5390,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-01",
+      "amount": 1078,
       "shop": "Steam"
     }
   ]

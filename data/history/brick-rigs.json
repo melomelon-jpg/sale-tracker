@@ -1,6 +1,6 @@
 {
   "slug": "brick-rigs",
-  "updated_at": "2026-10-23T23:42:20Z",
+  "updated_at": "2026-12-02T16:31:53Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -140,6 +140,16 @@
     {
       "date": "2026-10-23",
       "amount": 1638,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-01",
+      "amount": 2600,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-01",
+      "amount": 1560,
       "shop": "Steam"
     }
   ]

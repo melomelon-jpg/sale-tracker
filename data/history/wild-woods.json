@@ -1,6 +1,6 @@
 {
   "slug": "wild-woods",
-  "updated_at": "2026-10-25T22:58:32Z",
+  "updated_at": "2026-12-02T16:31:53Z",
   "history": [
     {
       "date": "2024-12-09",
@@ -204,6 +204,16 @@
     },
     {
       "date": "2026-10-12",
+      "amount": 726,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-26",
+      "amount": 2200,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-25",
       "amount": 726,
       "shop": "Steam"
     }

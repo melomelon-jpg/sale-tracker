@@ -1,6 +1,6 @@
 {
   "slug": "hogwarts-legacy-digital-deluxe-edition",
-  "updated_at": "2026-08-30T21:03:42Z",
+  "updated_at": "2026-12-02T16:31:53Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -159,6 +159,36 @@
     },
     {
       "date": "2026-08-27",
+      "amount": 987,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-09-03",
+      "amount": 9878,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-01",
+      "amount": 987,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-08",
+      "amount": 9878,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-15",
+      "amount": 987,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-22",
+      "amount": 9878,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-23",
       "amount": 987,
       "shop": "Steam"
     }

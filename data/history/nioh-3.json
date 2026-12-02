@@ -1,6 +1,6 @@
 {
   "slug": "nioh-3",
-  "updated_at": "2026-11-25T03:54:20Z",
+  "updated_at": "2026-12-02T16:31:53Z",
   "history": [
     {
       "date": "2025-09-25",
@@ -80,6 +80,11 @@
     {
       "date": "2026-11-17",
       "amount": 4840,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-01",
+      "amount": 9680,
       "shop": "Steam"
     }
   ]

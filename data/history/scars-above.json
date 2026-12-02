@@ -1,6 +1,6 @@
 {
   "slug": "scars-above",
-  "updated_at": "2026-09-27T23:32:09Z",
+  "updated_at": "2026-12-02T16:31:53Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -179,6 +179,26 @@
     },
     {
       "date": "2026-09-21",
+      "amount": 358,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-09-28",
+      "amount": 3589,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-02",
+      "amount": 358,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-08",
+      "amount": 3589,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-19",
       "amount": 358,
       "shop": "Steam"
     }

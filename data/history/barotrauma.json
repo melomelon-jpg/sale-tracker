@@ -1,6 +1,6 @@
 {
   "slug": "barotrauma",
-  "updated_at": "2026-10-31T23:53:38Z",
+  "updated_at": "2026-12-02T16:31:53Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -205,6 +205,16 @@
     {
       "date": "2026-10-25",
       "amount": 2400,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-01",
+      "amount": 4400,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-02",
+      "amount": 2200,
       "shop": "Steam"
     }
   ]
