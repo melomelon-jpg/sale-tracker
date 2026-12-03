@@ -1,6 +1,6 @@
 {
   "slug": "death-stranding-2-on-the-beach",
-  "updated_at": "2026-12-01T09:40:57Z",
+  "updated_at": "2026-12-03T20:49:11Z",
   "history": [
     {
       "date": "2026-02-13",
@@ -40,6 +40,11 @@
     {
       "date": "2026-11-19",
       "amount": 6016,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-01",
+      "amount": 8980,
       "shop": "Steam"
     }
   ]

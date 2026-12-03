@@ -1,6 +1,6 @@
 {
   "slug": "jurassic-world-evolution-2",
-  "updated_at": "2026-10-01T00:18:16Z",
+  "updated_at": "2026-12-03T20:49:11Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -200,6 +200,16 @@
     {
       "date": "2026-09-24",
       "amount": 1887,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-08",
+      "amount": 6290,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-03",
+      "amount": 1572,
       "shop": "Steam"
     }
   ]

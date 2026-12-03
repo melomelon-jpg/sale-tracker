@@ -1,6 +1,6 @@
 {
   "slug": "victoria-3",
-  "updated_at": "2026-10-25T22:58:32Z",
+  "updated_at": "2026-12-03T20:49:11Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -199,6 +199,16 @@
     },
     {
       "date": "2026-10-22",
+      "amount": 2097,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-29",
+      "amount": 6990,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-03",
       "amount": 2097,
       "shop": "Steam"
     }

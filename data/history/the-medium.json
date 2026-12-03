@@ -1,6 +1,6 @@
 {
   "slug": "the-medium",
-  "updated_at": "2026-10-31T23:53:38Z",
+  "updated_at": "2026-12-03T20:49:11Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -189,6 +189,16 @@
     },
     {
       "date": "2026-10-26",
+      "amount": 1595,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-02",
+      "amount": 6380,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-02",
       "amount": 1595,
       "shop": "Steam"
     }

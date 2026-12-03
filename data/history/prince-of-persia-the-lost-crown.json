@@ -1,6 +1,6 @@
 {
   "slug": "prince-of-persia-the-lost-crown",
-  "updated_at": "2026-11-28T03:01:30Z",
+  "updated_at": "2026-12-03T20:49:11Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -200,6 +200,11 @@
     {
       "date": "2026-10-08",
       "amount": 4180,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-03",
+      "amount": 1672,
       "shop": "Steam"
     }
   ]

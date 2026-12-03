@@ -1,6 +1,6 @@
 {
   "slug": "starship-troopers-extermination",
-  "updated_at": "2026-10-06T01:37:42Z",
+  "updated_at": "2026-12-03T20:49:11Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -149,6 +149,16 @@
     },
     {
       "date": "2026-10-01",
+      "amount": 1122,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-08",
+      "amount": 3400,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-03",
       "amount": 1122,
       "shop": "Steam"
     }

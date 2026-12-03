@@ -1,6 +1,6 @@
 {
   "slug": "crisis-core-final-fantasy-vii-reunion",
-  "updated_at": "2026-11-26T03:19:53Z",
+  "updated_at": "2026-12-03T20:49:11Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -155,6 +155,11 @@
     {
       "date": "2026-11-18",
       "amount": 1917,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-02",
+      "amount": 5478,
       "shop": "Steam"
     }
   ]

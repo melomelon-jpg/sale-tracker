@@ -1,6 +1,6 @@
 {
   "slug": "sherlock-holmes-the-awakened",
-  "updated_at": "2026-10-20T23:34:33Z",
+  "updated_at": "2026-12-03T20:49:11Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -209,6 +209,16 @@
     },
     {
       "date": "2026-10-17",
+      "amount": 613,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-31",
+      "amount": 6130,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-02",
       "amount": 613,
       "shop": "Steam"
     }

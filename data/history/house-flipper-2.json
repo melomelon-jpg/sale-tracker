@@ -1,6 +1,6 @@
 {
   "slug": "house-flipper-2",
-  "updated_at": "2026-09-02T21:06:03Z",
+  "updated_at": "2026-12-03T20:49:11Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -170,6 +170,26 @@
     {
       "date": "2026-09-02",
       "amount": 2925,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-09-08",
+      "amount": 4500,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-01",
+      "amount": 2700,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-22",
+      "amount": 4500,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-03",
+      "amount": 2475,
       "shop": "Steam"
     }
   ]

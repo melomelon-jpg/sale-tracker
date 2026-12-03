@@ -1,6 +1,6 @@
 {
   "slug": "two-point-hospital",
-  "updated_at": "2026-11-26T03:19:53Z",
+  "updated_at": "2026-12-03T20:49:11Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -150,6 +150,11 @@
     {
       "date": "2026-11-16",
       "amount": 972,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-30",
+      "amount": 3888,
       "shop": "Steam"
     }
   ]

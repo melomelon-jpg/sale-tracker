@@ -1,6 +1,6 @@
 {
   "slug": "bloodshed",
-  "updated_at": "2026-10-22T23:48:30Z",
+  "updated_at": "2026-12-03T20:49:11Z",
   "history": [
     {
       "date": "2024-12-12",
@@ -219,6 +219,16 @@
     },
     {
       "date": "2026-10-19",
+      "amount": 180,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-02",
+      "amount": 1500,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-02",
       "amount": 180,
       "shop": "Steam"
     }

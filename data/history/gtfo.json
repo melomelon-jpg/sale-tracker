@@ -1,6 +1,6 @@
 {
   "slug": "gtfo",
-  "updated_at": "2026-11-28T03:01:30Z",
+  "updated_at": "2026-12-03T20:49:11Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -220,6 +220,11 @@
     {
       "date": "2026-11-02",
       "amount": 3990,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-03",
+      "amount": 997,
       "shop": "Steam"
     }
   ]

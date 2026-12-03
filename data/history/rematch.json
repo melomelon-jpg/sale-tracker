@@ -1,6 +1,6 @@
 {
   "slug": "rematch",
-  "updated_at": "2026-09-30T00:01:06Z",
+  "updated_at": "2026-12-03T20:49:11Z",
   "history": [
     {
       "date": "2025-04-10",
@@ -99,6 +99,26 @@
     },
     {
       "date": "2026-09-16",
+      "amount": 1480,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-09-30",
+      "amount": 3700,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-02",
+      "amount": 1480,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-08",
+      "amount": 3700,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-03",
       "amount": 1480,
       "shop": "Steam"
     }

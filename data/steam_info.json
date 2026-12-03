@@ -8513,6 +8513,27 @@
     "name": "仙郷物語",
     "review_count": 3828
   },
+  "1201270": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "フルコントローラサポート",
+      "Steamトレーディングカード",
+      "Steamクラウド",
+      "スマホでRemote Play",
+      "タブレットでRemote Play",
+      "テレビでRemote Play",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-03T20:49:11Z",
+    "genres": [
+      "アドベンチャー",
+      "インディー"
+    ],
+    "jp_support": true,
+    "name": "A Space for the Unbound 心に咲く花",
+    "review_count": 7314
+  },
   "1202130": {
     "categories": [
       "シングルプレイヤー",
@@ -51305,6 +51326,38 @@
     "name": "FootLOL: Epic Soccer League",
     "review_count": 679
   },
+  "2637990": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "フルコントローラサポート",
+      "カメラの快適性",
+      "色のオプション",
+      "カスタム音量調整",
+      "難易度の調整",
+      "キーボードのみのオプション",
+      "マウスのみのオプション",
+      "時間制限付き入力なしでプレイ可能",
+      "DUALSHOCKコントローラーサポート",
+      "DUALSHOCKコントローラーサポート",
+      "DualSenseコントローラーサポート",
+      "DualSenseコントローラーサポート",
+      "いつでもセーブ可能",
+      "ステレオサウンド",
+      "Steamクラウド",
+      "データ",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-03T20:49:11Z",
+    "genres": [
+      "アドベンチャー",
+      "カジュアル",
+      "インディー"
+    ],
+    "jp_support": false,
+    "name": "Duck Detective: The Secret Salami",
+    "review_count": 6181
+  },
   "263860": {
     "categories": [
       "シングルプレイヤー",
@@ -51963,6 +52016,36 @@
     "jp_support": false,
     "name": "The Evil Within",
     "review_count": 21547
+  },
+  "2681030": {
+    "categories": [
+      "シングルプレイヤー",
+      "マルチプレイヤー",
+      "協力プレイ",
+      "オンライン協力プレイ",
+      "Steam実績",
+      "フルコントローラサポート",
+      "カメラの快適性",
+      "カスタム音量調整",
+      "時間制限付き入力なしでプレイ可能",
+      "DUALSHOCKコントローラーサポート",
+      "DUALSHOCKコントローラーサポート",
+      "DualSenseコントローラーサポート",
+      "DualSenseコントローラーサポート",
+      "ステレオサウンド",
+      "Steamクラウド",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-03T20:49:11Z",
+    "genres": [
+      "アドベンチャー",
+      "カジュアル",
+      "インディー",
+      "シミュレーション"
+    ],
+    "jp_support": true,
+    "name": "Outbound / アウトバウンド",
+    "review_count": 2103
   },
   "268130": {
     "categories": [
@@ -54636,6 +54719,31 @@
     "jp_support": true,
     "name": "Beholder: Conductor",
     "review_count": 4398
+  },
+  "2825860": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "フルコントローラサポート",
+      "Steamトレーディングカード",
+      "カスタム音量調整",
+      "難易度の調整",
+      "DUALSHOCKコントローラーサポート",
+      "DualSenseコントローラーサポート",
+      "DualSenseコントローラーサポート",
+      "ステレオサウンド",
+      "Steamクラウド",
+      "HDR使用可能",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-03T20:49:11Z",
+    "genres": [
+      "アクション",
+      "アドベンチャー"
+    ],
+    "jp_support": true,
+    "name": "The Sinking City 2",
+    "review_count": 1855
   },
   "2825880": {
     "categories": [
@@ -64767,6 +64875,30 @@
     "name": "Age of Fear 2: The Chaos Lord GOLD",
     "review_count": 272
   },
+  "3414580": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "テキストサイズの調整",
+      "カメラの快適性",
+      "カスタム音量調整",
+      "マウスのみのオプション",
+      "#category_playable_at_your_own_pace",
+      "時間制限付き入力なしでプレイ可能",
+      "字幕オプション",
+      "タッチのみのオプション",
+      "Steamクラウド",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-03T20:49:11Z",
+    "genres": [
+      "インディー",
+      "ストラテジー"
+    ],
+    "jp_support": false,
+    "name": "Forbidden Solitaire",
+    "review_count": 2671
+  },
   "341800": {
     "categories": [
       "マルチプレイヤー",
@@ -69801,6 +69933,25 @@
     "name": "MARVEL Tōkon: Fighting Souls",
     "review_count": 5140
   },
+  "3791070": {
+    "categories": [
+      "シングルプレイヤー",
+      "マルチプレイヤー",
+      "協力プレイ",
+      "共有／分割画面での協力プレイ",
+      "共有／分割画面",
+      "Remote Play Together",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-03T20:49:11Z",
+    "genres": [
+      "アクション",
+      "インディー"
+    ],
+    "jp_support": false,
+    "name": "Egg Reality",
+    "review_count": null
+  },
   "379430": {
     "categories": [
       "シングルプレイヤー",
@@ -70915,6 +71066,33 @@
     "jp_support": true,
     "name": "Gamble With Your Friends",
     "review_count": 17763
+  },
+  "3895760": {
+    "categories": [
+      "シングルプレイヤー",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-03T20:49:11Z",
+    "genres": [
+      "カジュアル",
+      "インディー"
+    ],
+    "jp_support": false,
+    "name": "ChainSlayer",
+    "review_count": null
+  },
+  "3895770": {
+    "categories": [
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-03T20:49:11Z",
+    "genres": [
+      "カジュアル",
+      "インディー"
+    ],
+    "jp_support": false,
+    "name": "Clown Madness",
+    "review_count": null
   },
   "389730": {
     "categories": [
@@ -80305,6 +80483,36 @@
     ],
     "jp_support": false,
     "name": "THE CASE OF THE LAST SHAWARMA",
+    "review_count": null
+  },
+  "5100410": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-03T20:49:11Z",
+    "genres": [
+      "カジュアル",
+      "インディー"
+    ],
+    "jp_support": false,
+    "name": "Pigeon Valera",
+    "review_count": null
+  },
+  "5100420": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-03T20:49:11Z",
+    "genres": [
+      "カジュアル",
+      "インディー"
+    ],
+    "jp_support": false,
+    "name": "STRATA",
     "review_count": null
   },
   "510540": {

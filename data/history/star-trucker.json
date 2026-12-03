@@ -1,6 +1,6 @@
 {
   "slug": "star-trucker",
-  "updated_at": "2026-10-29T00:32:53Z",
+  "updated_at": "2026-12-03T20:49:11Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -229,6 +229,16 @@
     },
     {
       "date": "2026-10-16",
+      "amount": 840,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-30",
+      "amount": 2800,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-02",
       "amount": 840,
       "shop": "Steam"
     }

@@ -1,6 +1,6 @@
 {
   "slug": "nier-automata-game-of-the-yorha-edition",
-  "updated_at": "2026-12-02T16:31:53Z",
+  "updated_at": "2026-12-03T20:49:11Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -160,6 +160,11 @@
     {
       "date": "2026-11-18",
       "amount": 2112,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-02",
+      "amount": 5280,
       "shop": "Steam"
     }
   ]

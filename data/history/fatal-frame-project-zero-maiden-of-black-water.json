@@ -1,6 +1,6 @@
 {
   "slug": "fatal-frame-project-zero-maiden-of-black-water",
-  "updated_at": "2026-11-02T00:07:28Z",
+  "updated_at": "2026-12-03T20:49:11Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -110,6 +110,16 @@
     {
       "date": "2026-10-22",
       "amount": 3696,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-02",
+      "amount": 5280,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-03",
+      "amount": 3168,
       "shop": "Steam"
     }
   ]

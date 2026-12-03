@@ -1,6 +1,6 @@
 {
   "slug": "onimusha-warlords-gui-wu-zhe",
-  "updated_at": "2026-10-30T00:32:19Z",
+  "updated_at": "2026-12-03T20:49:11Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -145,6 +145,16 @@
     {
       "date": "2026-10-21",
       "amount": 995,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-03",
+      "amount": 1990,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-03",
+      "amount": 796,
       "shop": "Steam"
     }
   ]

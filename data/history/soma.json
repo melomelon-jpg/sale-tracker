@@ -1,6 +1,6 @@
 {
   "slug": "soma",
-  "updated_at": "2026-12-01T09:40:57Z",
+  "updated_at": "2026-12-03T20:49:11Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -220,6 +220,11 @@
     {
       "date": "2026-11-02",
       "amount": 3400,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-02",
+      "amount": 680,
       "shop": "Steam"
     }
   ]

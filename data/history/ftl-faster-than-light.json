@@ -1,6 +1,6 @@
 {
   "slug": "ftl-faster-than-light",
-  "updated_at": "2026-12-02T16:31:53Z",
+  "updated_at": "2026-12-03T20:49:11Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -235,6 +235,11 @@
     {
       "date": "2026-11-01",
       "amount": 980,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-03",
+      "amount": 333,
       "shop": "Steam"
     }
   ]

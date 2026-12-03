@@ -1,6 +1,6 @@
 {
   "slug": "tower-of-time",
-  "updated_at": "2026-09-21T23:45:58Z",
+  "updated_at": "2026-12-03T20:49:11Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -224,6 +224,36 @@
     },
     {
       "date": "2026-09-08",
+      "amount": 196,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-09-22",
+      "amount": 2800,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-01",
+      "amount": 224,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-08",
+      "amount": 2800,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-22",
+      "amount": 280,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-03",
+      "amount": 2800,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-03",
       "amount": 196,
       "shop": "Steam"
     }

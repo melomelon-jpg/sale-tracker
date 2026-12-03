@@ -1,6 +1,6 @@
 {
   "slug": "rift-of-the-necrodancer",
-  "updated_at": "2026-10-28T00:11:45Z",
+  "updated_at": "2026-12-03T20:49:11Z",
   "history": [
     {
       "date": "2025-02-05",
@@ -175,6 +175,16 @@
     {
       "date": "2026-10-26",
       "amount": 575,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-02",
+      "amount": 2300,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-03",
+      "amount": 460,
       "shop": "Steam"
     }
   ]

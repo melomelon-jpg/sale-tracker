@@ -1,6 +1,6 @@
 {
   "slug": "sengoku-dynasty",
-  "updated_at": "2026-10-16T23:11:52Z",
+  "updated_at": "2026-12-03T20:49:11Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -175,6 +175,16 @@
     {
       "date": "2026-10-14",
       "amount": 1727,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-28",
+      "amount": 3599,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-03",
+      "amount": 1799,
       "shop": "Steam"
     }
   ]

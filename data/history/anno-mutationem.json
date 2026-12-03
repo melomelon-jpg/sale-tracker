@@ -1,6 +1,6 @@
 {
   "slug": "anno-mutationem",
-  "updated_at": "2026-11-28T03:01:30Z",
+  "updated_at": "2026-12-03T20:49:11Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -175,6 +175,11 @@
     {
       "date": "2026-11-26",
       "amount": 1285,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-29",
+      "amount": 2570,
       "shop": "Steam"
     }
   ]

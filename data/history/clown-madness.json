@@ -1,0 +1,36 @@
+{
+  "slug": "clown-madness",
+  "updated_at": "2026-12-03T20:49:11Z",
+  "history": [
+    {
+      "date": "2025-10-09",
+      "amount": 10900,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-12-23",
+      "amount": 1090,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-01-05",
+      "amount": 10900,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-06-25",
+      "amount": 1090,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-07-09",
+      "amount": 10900,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-03",
+      "amount": 545,
+      "shop": "Steam"
+    }
+  ]
+}

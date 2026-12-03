@@ -1,6 +1,6 @@
 {
   "slug": "nobody-saves-the-world",
-  "updated_at": "2026-10-17T22:48:42Z",
+  "updated_at": "2026-12-03T20:49:11Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -205,6 +205,16 @@
     {
       "date": "2026-10-12",
       "amount": 945,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-19",
+      "amount": 3150,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-03",
+      "amount": 787,
       "shop": "Steam"
     }
   ]

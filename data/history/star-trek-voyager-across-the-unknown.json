@@ -1,6 +1,6 @@
 {
   "slug": "star-trek-voyager-across-the-unknown",
-  "updated_at": "2026-10-31T00:17:26Z",
+  "updated_at": "2026-12-03T20:49:11Z",
   "history": [
     {
       "date": "2026-02-18",
@@ -74,6 +74,16 @@
     },
     {
       "date": "2026-10-20",
+      "amount": 3430,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-03",
+      "amount": 4900,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-03",
       "amount": 3430,
       "shop": "Steam"
     }

@@ -1,6 +1,6 @@
 {
   "slug": "empires-of-the-undergrowth",
-  "updated_at": "2026-10-31T00:17:26Z",
+  "updated_at": "2026-12-03T20:49:11Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -199,6 +199,16 @@
     },
     {
       "date": "2026-10-19",
+      "amount": 745,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-02",
+      "amount": 2980,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-02",
       "amount": 745,
       "shop": "Steam"
     }

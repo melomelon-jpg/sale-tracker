@@ -1,6 +1,6 @@
 {
   "slug": "froggy-revenge",
-  "updated_at": "2026-11-02T00:07:28Z",
+  "updated_at": "2026-12-03T20:49:11Z",
   "history": [
     {
       "date": "2026-08-03",
@@ -24,6 +24,16 @@
     },
     {
       "date": "2026-10-19",
+      "amount": 310,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-02",
+      "amount": 6200,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-02",
       "amount": 310,
       "shop": "Steam"
     }

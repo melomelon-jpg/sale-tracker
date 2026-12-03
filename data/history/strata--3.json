@@ -1,0 +1,21 @@
+{
+  "slug": "strata--3",
+  "updated_at": "2026-12-03T20:49:11Z",
+  "history": [
+    {
+      "date": "2026-09-18",
+      "amount": 3720,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-02",
+      "amount": 6200,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-02",
+      "amount": 310,
+      "shop": "Steam"
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "slug": "outbound",
+  "updated_at": "2026-12-03T20:49:11Z",
+  "history": [
+    {
+      "date": "2026-05-11",
+      "amount": 2673,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-05-25",
+      "amount": 2970,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-06-25",
+      "amount": 2376,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-07-09",
+      "amount": 2970,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-08-06",
+      "amount": 2376,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-08-13",
+      "amount": 2970,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-09-22",
+      "amount": 2376,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-09-29",
+      "amount": 2970,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-02",
+      "amount": 2376,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-08",
+      "amount": 2970,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-03",
+      "amount": 2079,
+      "shop": "Steam"
+    }
+  ]
+}

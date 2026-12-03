@@ -1,6 +1,6 @@
 {
   "slug": "the-midnight-walk",
-  "updated_at": "2026-12-02T16:31:53Z",
+  "updated_at": "2026-12-03T20:49:11Z",
   "history": [
     {
       "date": "2025-05-08",
@@ -180,6 +180,11 @@
     {
       "date": "2026-11-02",
       "amount": 3400,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-03",
+      "amount": 1530,
       "shop": "Steam"
     }
   ]

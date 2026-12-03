@@ -1,6 +1,6 @@
 {
   "slug": "jurassic-world-evolution-3",
-  "updated_at": "2026-10-08T00:39:33Z",
+  "updated_at": "2026-12-03T20:49:11Z",
   "history": [
     {
       "date": "2025-06-06",
@@ -80,6 +80,16 @@
     {
       "date": "2026-09-17",
       "amount": 4690,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-08",
+      "amount": 7000,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-03",
+      "amount": 3500,
       "shop": "Steam"
     }
   ]

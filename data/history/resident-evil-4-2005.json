@@ -1,6 +1,6 @@
 {
   "slug": "resident-evil-4-2005",
-  "updated_at": "2026-11-27T03:25:19Z",
+  "updated_at": "2026-12-03T20:49:11Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -195,6 +195,11 @@
     {
       "date": "2026-11-03",
       "amount": 1990,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-03",
+      "amount": 497,
       "shop": "Steam"
     }
   ]

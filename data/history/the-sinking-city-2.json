@@ -1,0 +1,41 @@
+{
+  "slug": "the-sinking-city-2",
+  "updated_at": "2026-12-03T20:49:11Z",
+  "history": [
+    {
+      "date": "2026-07-10",
+      "amount": 9000,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-01",
+      "amount": 7200,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-08",
+      "amount": 9000,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-17",
+      "amount": 6750,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-31",
+      "amount": 9000,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-01",
+      "amount": 6578,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-02",
+      "amount": 4604,
+      "shop": "Steam"
+    }
+  ]
+}
