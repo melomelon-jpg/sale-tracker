@@ -1,6 +1,6 @@
 {
   "slug": "abandon-ship",
-  "updated_at": "2026-10-22T23:48:30Z",
+  "updated_at": "2026-12-04T10:29:22Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -184,6 +184,16 @@
     },
     {
       "date": "2026-10-12",
+      "amount": 630,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-26",
+      "amount": 3150,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-03",
       "amount": 630,
       "shop": "Steam"
     }

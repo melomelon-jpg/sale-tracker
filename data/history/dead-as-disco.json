@@ -1,6 +1,6 @@
 {
   "slug": "dead-as-disco",
-  "updated_at": "2026-11-27T03:25:19Z",
+  "updated_at": "2026-12-04T10:29:22Z",
   "history": [
     {
       "date": "2026-05-05",
@@ -40,6 +40,11 @@
     {
       "date": "2026-10-15",
       "amount": 3150,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-01",
+      "amount": 2520,
       "shop": "Steam"
     }
   ]

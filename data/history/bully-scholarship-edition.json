@@ -1,6 +1,6 @@
 {
   "slug": "bully-scholarship-edition",
-  "updated_at": "2026-11-27T03:25:19Z",
+  "updated_at": "2026-12-04T10:29:22Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -175,6 +175,11 @@
     {
       "date": "2026-11-02",
       "amount": 1480,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-03",
+      "amount": 518,
       "shop": "Steam"
     }
   ]

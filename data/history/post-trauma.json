@@ -1,6 +1,6 @@
 {
   "slug": "post-trauma",
-  "updated_at": "2026-10-18T22:41:53Z",
+  "updated_at": "2026-12-04T10:29:22Z",
   "history": [
     {
       "date": "2025-04-22",
@@ -164,6 +164,16 @@
     },
     {
       "date": "2026-10-01",
+      "amount": 765,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-22",
+      "amount": 1700,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-21",
       "amount": 765,
       "shop": "Steam"
     }

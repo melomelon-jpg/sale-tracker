@@ -1,6 +1,6 @@
 {
   "slug": "mega-man-legacy-collection",
-  "updated_at": "2026-10-31T23:53:38Z",
+  "updated_at": "2026-12-04T10:29:22Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -180,6 +180,16 @@
     {
       "date": "2026-10-21",
       "amount": 596,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-03",
+      "amount": 1490,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-03",
+      "amount": 491,
       "shop": "Steam"
     }
   ]

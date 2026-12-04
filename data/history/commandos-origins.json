@@ -1,6 +1,6 @@
 {
   "slug": "commandos-origins",
-  "updated_at": "2026-09-10T21:05:53Z",
+  "updated_at": "2026-12-04T10:29:22Z",
   "history": [
     {
       "date": "2025-03-20",
@@ -135,6 +135,26 @@
     {
       "date": "2026-08-31",
       "amount": 5075,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-09-14",
+      "amount": 7250,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-01",
+      "amount": 5075,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-08",
+      "amount": 7250,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-03",
+      "amount": 4350,
       "shop": "Steam"
     }
   ]

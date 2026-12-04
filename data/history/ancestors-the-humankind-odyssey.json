@@ -1,6 +1,6 @@
 {
   "slug": "ancestors-the-humankind-odyssey",
-  "updated_at": "2026-10-01T00:18:16Z",
+  "updated_at": "2026-12-04T10:29:22Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -175,6 +175,16 @@
     {
       "date": "2026-09-17",
       "amount": 1237,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-08",
+      "amount": 4950,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-03",
+      "amount": 2475,
       "shop": "Steam"
     }
   ]

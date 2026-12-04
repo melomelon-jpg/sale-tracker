@@ -1,6 +1,6 @@
 {
   "slug": "transistor",
-  "updated_at": "2026-11-27T03:25:19Z",
+  "updated_at": "2026-12-04T10:29:22Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -110,6 +110,11 @@
     {
       "date": "2026-11-24",
       "amount": 460,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-01",
+      "amount": 2300,
       "shop": "Steam"
     }
   ]

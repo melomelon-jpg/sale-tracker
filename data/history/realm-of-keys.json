@@ -1,0 +1,36 @@
+{
+  "slug": "realm-of-keys",
+  "updated_at": "2026-12-04T10:29:22Z",
+  "history": [
+    {
+      "date": "2024-12-07",
+      "amount": 22000,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-06-27",
+      "amount": 1100,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-07-10",
+      "amount": 22000,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-03-19",
+      "amount": 1100,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-03-26",
+      "amount": 22000,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-04",
+      "amount": 1100,
+      "shop": "Steam"
+    }
+  ]
+}

@@ -53961,6 +53961,22 @@
     "name": "RIVE",
     "review_count": 465
   },
+  "2783380": {
+    "categories": [
+      "シングルプレイヤー",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-04T10:29:22Z",
+    "genres": [
+      "アクション",
+      "アドベンチャー",
+      "カジュアル",
+      "インディー"
+    ],
+    "jp_support": false,
+    "name": "ReRise",
+    "review_count": null
+  },
   "278360": {
     "categories": [
       "シングルプレイヤー",
@@ -55288,6 +55304,20 @@
     "name": "LEGO® The Hobbit™",
     "review_count": 5056
   },
+  "2851810": {
+    "categories": [
+      "シングルプレイヤー",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-04T10:29:22Z",
+    "genres": [
+      "アクション",
+      "インディー"
+    ],
+    "jp_support": false,
+    "name": "Realm Of Gems",
+    "review_count": null
+  },
   "285190": {
     "categories": [
       "シングルプレイヤー",
@@ -56598,6 +56628,20 @@
     "name": "Pals Go Only Up!",
     "review_count": null
   },
+  "2914930": {
+    "categories": [
+      "シングルプレイヤー",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-04T10:29:22Z",
+    "genres": [
+      "アドベンチャー",
+      "インディー"
+    ],
+    "jp_support": false,
+    "name": "ReHash",
+    "review_count": null
+  },
   "291550": {
     "categories": [
       "シングルプレイヤー",
@@ -56759,6 +56803,19 @@
     "jp_support": false,
     "name": "ファイナルファンタジーXIII-2",
     "review_count": 5141
+  },
+  "2923930": {
+    "categories": [
+      "シングルプレイヤー",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-04T10:29:22Z",
+    "genres": [
+      "インディー"
+    ],
+    "jp_support": false,
+    "name": "ArchWilio",
+    "review_count": null
   },
   "2927140": {
     "categories": [

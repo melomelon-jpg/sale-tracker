@@ -1,6 +1,6 @@
 {
   "slug": "half-life-alyx",
-  "updated_at": "2026-12-03T20:49:11Z",
+  "updated_at": "2026-12-04T10:29:22Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -120,6 +120,11 @@
     {
       "date": "2026-10-09",
       "amount": 8450,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-03",
+      "amount": 2112,
       "shop": "Steam"
     }
   ]
