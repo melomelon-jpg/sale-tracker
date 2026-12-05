@@ -1,6 +1,6 @@
 {
   "slug": "unpacking",
-  "updated_at": "2026-11-28T03:01:30Z",
+  "updated_at": "2026-12-05T02:44:10Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -160,6 +160,11 @@
     {
       "date": "2026-11-20",
       "amount": 820,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-30",
+      "amount": 2050,
       "shop": "Steam"
     }
   ]

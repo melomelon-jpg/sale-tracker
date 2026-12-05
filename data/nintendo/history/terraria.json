@@ -2,7 +2,7 @@
   "slug": "terraria",
   "title": "Terraria",
   "nsuid": "70010000023877",
-  "updated_at": "2026-12-04T10:44:36Z",
+  "updated_at": "2026-12-05T02:57:21Z",
   "history": [
     {
       "date": "2026-08-18",
@@ -534,6 +534,11 @@
     },
     {
       "date": "2026-12-04",
+      "regular": 4180,
+      "current": 4180
+    },
+    {
+      "date": "2026-12-05",
       "regular": 4180,
       "current": 4180
     }

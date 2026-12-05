@@ -1,6 +1,6 @@
 {
   "slug": "lego-party",
-  "updated_at": "2026-10-01T00:18:16Z",
+  "updated_at": "2026-12-05T02:44:10Z",
   "history": [
     {
       "date": "2025-08-07",
@@ -95,6 +95,16 @@
     {
       "date": "2026-09-17",
       "amount": 3465,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-08",
+      "amount": 4950,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-03",
+      "amount": 2970,
       "shop": "Steam"
     }
   ]

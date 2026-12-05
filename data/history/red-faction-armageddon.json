@@ -1,6 +1,6 @@
 {
   "slug": "red-faction-armageddon",
-  "updated_at": "2026-11-28T03:01:30Z",
+  "updated_at": "2026-12-05T02:44:10Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -195,6 +195,11 @@
     {
       "date": "2026-11-19",
       "amount": 238,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-03",
+      "amount": 2389,
       "shop": "Steam"
     }
   ]

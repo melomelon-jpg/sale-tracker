@@ -1,6 +1,6 @@
 {
   "slug": "griftlands",
-  "updated_at": "2026-09-17T23:18:38Z",
+  "updated_at": "2026-12-05T02:44:10Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -139,6 +139,16 @@
     },
     {
       "date": "2026-09-17",
+      "amount": 600,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-08",
+      "amount": 2000,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-04",
       "amount": 600,
       "shop": "Steam"
     }

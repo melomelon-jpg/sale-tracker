@@ -1,6 +1,6 @@
 {
   "slug": "a-game-about-digging-a-hole",
-  "updated_at": "2026-10-21T23:51:29Z",
+  "updated_at": "2026-12-05T02:44:10Z",
   "history": [
     {
       "date": "2025-02-07",
@@ -180,6 +180,16 @@
     {
       "date": "2026-10-08",
       "amount": 319,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-22",
+      "amount": 580,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-04",
+      "amount": 290,
       "shop": "Steam"
     }
   ]

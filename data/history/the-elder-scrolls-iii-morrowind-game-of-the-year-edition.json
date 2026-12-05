@@ -1,6 +1,6 @@
 {
   "slug": "the-elder-scrolls-iii-morrowind-game-of-the-year-edition",
-  "updated_at": "2026-11-28T03:01:30Z",
+  "updated_at": "2026-12-05T02:44:10Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -160,6 +160,11 @@
     {
       "date": "2026-11-23",
       "amount": 420,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-30",
+      "amount": 1680,
       "shop": "Steam"
     }
   ]

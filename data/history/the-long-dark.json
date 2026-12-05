@@ -1,6 +1,6 @@
 {
   "slug": "the-long-dark",
-  "updated_at": "2026-12-04T10:29:22Z",
+  "updated_at": "2026-12-05T02:44:10Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -180,6 +180,11 @@
     {
       "date": "2026-10-15",
       "amount": 3800,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-04",
+      "amount": 950,
       "shop": "Steam"
     }
   ]

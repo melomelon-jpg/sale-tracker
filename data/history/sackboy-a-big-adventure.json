@@ -1,6 +1,6 @@
 {
   "slug": "sackboy-a-big-adventure",
-  "updated_at": "2026-11-28T03:01:30Z",
+  "updated_at": "2026-12-05T02:44:10Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -110,6 +110,11 @@
     {
       "date": "2026-11-19",
       "amount": 2504,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-01",
+      "amount": 7590,
       "shop": "Steam"
     }
   ]

@@ -1,6 +1,6 @@
 {
   "slug": "we-were-here-forever",
-  "updated_at": "2026-11-03T02:43:59Z",
+  "updated_at": "2026-12-05T02:44:10Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -179,6 +179,16 @@
     },
     {
       "date": "2026-10-20",
+      "amount": 800,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-03",
+      "amount": 2000,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-03",
       "amount": 800,
       "shop": "Steam"
     }

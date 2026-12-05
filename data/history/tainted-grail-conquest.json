@@ -1,6 +1,6 @@
 {
   "slug": "tainted-grail-conquest",
-  "updated_at": "2026-10-25T22:58:32Z",
+  "updated_at": "2026-12-05T02:44:10Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -174,6 +174,16 @@
     },
     {
       "date": "2026-10-19",
+      "amount": 615,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-02",
+      "amount": 2050,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-04",
       "amount": 615,
       "shop": "Steam"
     }

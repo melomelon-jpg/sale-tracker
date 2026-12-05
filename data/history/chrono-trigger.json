@@ -1,6 +1,6 @@
 {
   "slug": "chrono-trigger",
-  "updated_at": "2026-11-28T03:01:30Z",
+  "updated_at": "2026-12-05T02:44:10Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -150,6 +150,11 @@
     {
       "date": "2026-11-18",
       "amount": 990,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-02",
+      "amount": 1980,
       "shop": "Steam"
     }
   ]

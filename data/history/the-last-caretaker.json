@@ -1,6 +1,6 @@
 {
   "slug": "the-last-caretaker",
-  "updated_at": "2026-11-28T03:01:30Z",
+  "updated_at": "2026-12-05T02:44:10Z",
   "history": [
     {
       "date": "2025-11-06",
@@ -80,6 +80,11 @@
     {
       "date": "2026-10-26",
       "amount": 3759,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-02",
+      "amount": 3007,
       "shop": "Steam"
     }
   ]

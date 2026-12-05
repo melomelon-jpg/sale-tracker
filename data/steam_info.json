@@ -52915,6 +52915,31 @@
     "name": "Light No Fire",
     "review_count": null
   },
+  "2719750": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "フルコントローラサポート",
+      "DUALSHOCKコントローラーサポート",
+      "DUALSHOCKコントローラーサポート",
+      "DualSenseコントローラーサポート",
+      "DualSenseコントローラーサポート",
+      "Steamクラウド",
+      "Steamランキング",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-05T02:44:10Z",
+    "genres": [
+      "カジュアル",
+      "インディー",
+      "シミュレーション",
+      "ストラテジー",
+      "早期アクセス"
+    ],
+    "jp_support": true,
+    "name": "Star Birds",
+    "review_count": 3119
+  },
   "271990": {
     "categories": [
       "シングルプレイヤー",
@@ -65874,6 +65899,33 @@
     "jp_support": false,
     "name": "Lucid Blocks",
     "review_count": 4914
+  },
+  "3500390": {
+    "categories": [
+      "シングルプレイヤー",
+      "マルチプレイヤー",
+      "PvP",
+      "オンラインPvP",
+      "Steam実績",
+      "Steamトレーディングカード",
+      "カスタム音量調整",
+      "難易度の調整",
+      "キーボードのみのオプション",
+      "いつでもセーブ可能",
+      "部分的コントローラサポート",
+      "Steamクラウド",
+      "Steamランキング",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-05T02:44:10Z",
+    "genres": [
+      "アクション",
+      "RPG",
+      "ストラテジー"
+    ],
+    "jp_support": true,
+    "name": "流星のロックマン パーフェクトコレクション",
+    "review_count": 745
   },
   "350080": {
     "categories": [

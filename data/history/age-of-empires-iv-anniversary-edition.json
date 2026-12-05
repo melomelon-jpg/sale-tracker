@@ -1,6 +1,6 @@
 {
   "slug": "age-of-empires-iv-anniversary-edition",
-  "updated_at": "2026-11-30T02:22:24Z",
+  "updated_at": "2026-12-05T02:44:10Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -150,6 +150,11 @@
     {
       "date": "2026-11-20",
       "amount": 1501,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-02",
+      "amount": 4290,
       "shop": "Steam"
     }
   ]
