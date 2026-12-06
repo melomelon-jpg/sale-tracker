@@ -1,6 +1,6 @@
 {
   "slug": "forza-horizon-6",
-  "updated_at": "2026-11-29T01:47:56Z",
+  "updated_at": "2026-12-06T01:59:42Z",
   "history": [
     {
       "date": "2026-01-22",
@@ -30,6 +30,11 @@
     {
       "date": "2026-11-20",
       "amount": 7350,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-03",
+      "amount": 9800,
       "shop": "Steam"
     }
   ]

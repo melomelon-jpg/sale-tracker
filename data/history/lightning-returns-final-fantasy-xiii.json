@@ -1,6 +1,6 @@
 {
   "slug": "lightning-returns-final-fantasy-xiii",
-  "updated_at": "2026-11-29T01:47:56Z",
+  "updated_at": "2026-12-06T01:59:42Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -150,6 +150,11 @@
     {
       "date": "2026-11-18",
       "amount": 896,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-02",
+      "amount": 2240,
       "shop": "Steam"
     }
   ]

@@ -1,6 +1,6 @@
 {
   "slug": "wanderburg",
-  "updated_at": "2026-11-02T00:07:28Z",
+  "updated_at": "2026-12-06T01:59:42Z",
   "history": [
     {
       "date": "2026-09-08",
@@ -14,6 +14,16 @@
     },
     {
       "date": "2026-10-22",
+      "amount": 975,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-05",
+      "amount": 1500,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-05",
       "amount": 975,
       "shop": "Steam"
     }

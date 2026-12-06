@@ -1,6 +1,6 @@
 {
   "slug": "hitman-world-of-assassination",
-  "updated_at": "2026-12-01T09:40:57Z",
+  "updated_at": "2026-12-06T01:59:42Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -200,6 +200,11 @@
     {
       "date": "2026-11-17",
       "amount": 3040,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-01",
+      "amount": 7600,
       "shop": "Steam"
     }
   ]

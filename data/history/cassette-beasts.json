@@ -1,6 +1,6 @@
 {
   "slug": "cassette-beasts",
-  "updated_at": "2026-10-31T23:53:38Z",
+  "updated_at": "2026-12-06T01:59:42Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -220,6 +220,16 @@
     {
       "date": "2026-10-29",
       "amount": 689,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-05",
+      "amount": 2299,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-05",
+      "amount": 574,
       "shop": "Steam"
     }
   ]

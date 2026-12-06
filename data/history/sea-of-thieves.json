@@ -1,6 +1,6 @@
 {
   "slug": "sea-of-thieves",
-  "updated_at": "2026-11-29T01:47:56Z",
+  "updated_at": "2026-12-06T01:59:42Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -190,6 +190,11 @@
     {
       "date": "2026-11-20",
       "amount": 1886,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-02",
+      "amount": 5390,
       "shop": "Steam"
     }
   ]

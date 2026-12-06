@@ -1,6 +1,6 @@
 {
   "slug": "greedfall-the-dying-world",
-  "updated_at": "2026-10-31T00:17:26Z",
+  "updated_at": "2026-12-06T01:59:42Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -150,6 +150,16 @@
     {
       "date": "2026-10-22",
       "amount": 3290,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-05",
+      "amount": 6580,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-05",
+      "amount": 2303,
       "shop": "Steam"
     }
   ]

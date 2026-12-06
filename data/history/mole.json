@@ -1,0 +1,61 @@
+{
+  "slug": "mole",
+  "updated_at": "2026-12-06T01:59:42Z",
+  "history": [
+    {
+      "date": "2026-06-15",
+      "amount": 1350,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-06-29",
+      "amount": 1500,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-08-01",
+      "amount": 1200,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-08-15",
+      "amount": 1500,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-09-14",
+      "amount": 1200,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-09-26",
+      "amount": 1500,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-02",
+      "amount": 1125,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-08",
+      "amount": 1500,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-26",
+      "amount": 1125,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-05",
+      "amount": 1500,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-05",
+      "amount": 975,
+      "shop": "Steam"
+    }
+  ]
+}

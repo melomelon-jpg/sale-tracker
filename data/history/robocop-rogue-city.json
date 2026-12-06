@@ -1,6 +1,6 @@
 {
   "slug": "robocop-rogue-city",
-  "updated_at": "2026-12-03T20:49:11Z",
+  "updated_at": "2026-12-06T01:59:42Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -185,6 +185,11 @@
     {
       "date": "2026-11-05",
       "amount": 4500,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-05",
+      "amount": 450,
       "shop": "Steam"
     }
   ]

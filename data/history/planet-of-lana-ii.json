@@ -1,0 +1,81 @@
+{
+  "slug": "planet-of-lana-ii",
+  "updated_at": "2026-12-06T01:59:42Z",
+  "history": [
+    {
+      "date": "2026-03-05",
+      "amount": 1980,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-03-19",
+      "amount": 2200,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-04-19",
+      "amount": 1760,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-05-03",
+      "amount": 2200,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-06-04",
+      "amount": 1760,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-06-18",
+      "amount": 2200,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-06-25",
+      "amount": 1650,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-07-09",
+      "amount": 2200,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-07-23",
+      "amount": 1650,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-08-06",
+      "amount": 2200,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-09-11",
+      "amount": 1540,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-09-25",
+      "amount": 2200,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-02",
+      "amount": 1540,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-08",
+      "amount": 2200,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-05",
+      "amount": 1430,
+      "shop": "Steam"
+    }
+  ]
+}

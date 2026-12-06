@@ -1,6 +1,6 @@
 {
   "slug": "like-a-dragon-infinite-wealth",
-  "updated_at": "2026-11-29T01:47:56Z",
+  "updated_at": "2026-12-06T01:59:42Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -190,6 +190,11 @@
     {
       "date": "2026-11-16",
       "amount": 1936,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-30",
+      "amount": 9680,
       "shop": "Steam"
     }
   ]

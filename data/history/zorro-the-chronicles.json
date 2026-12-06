@@ -1,6 +1,6 @@
 {
   "slug": "zorro-the-chronicles",
-  "updated_at": "2026-11-05T01:14:23Z",
+  "updated_at": "2026-12-06T01:59:42Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -189,6 +189,16 @@
     },
     {
       "date": "2026-10-22",
+      "amount": 154,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-05",
+      "amount": 3090,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-05",
       "amount": 154,
       "shop": "Steam"
     }

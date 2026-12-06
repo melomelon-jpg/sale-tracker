@@ -1,6 +1,6 @@
 {
   "slug": "inkbound",
-  "updated_at": "2026-10-22T23:48:30Z",
+  "updated_at": "2026-12-06T01:59:42Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -210,6 +210,16 @@
     {
       "date": "2026-10-22",
       "amount": 850,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-05",
+      "amount": 3400,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-05",
+      "amount": 1020,
       "shop": "Steam"
     }
   ]

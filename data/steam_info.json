@@ -36888,6 +36888,23 @@
     "name": "将軍 対決",
     "review_count": 6197
   },
+  "2085370": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "フルコントローラサポート",
+      "Steamクラウド",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-06T01:59:42Z",
+    "genres": [
+      "RPG",
+      "ストラテジー"
+    ],
+    "jp_support": true,
+    "name": "Classified: France '44",
+    "review_count": 875
+  },
   "2085540": {
     "categories": [
       "シングルプレイヤー",
@@ -58021,6 +58038,27 @@
     "name": "Tengami",
     "review_count": 911
   },
+  "2997230": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "フルコントローラサポート",
+      "ゲームパッド推奨",
+      "DualSenseコントローラーサポート",
+      "DualSenseコントローラーサポート",
+      "Steamクラウド",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-06T01:59:42Z",
+    "genres": [
+      "アクション",
+      "アドベンチャー",
+      "インディー"
+    ],
+    "jp_support": true,
+    "name": "Planet of Lana II",
+    "review_count": 1101
+  },
   "2998650": {
     "categories": [
       "シングルプレイヤー",
@@ -73023,6 +73061,23 @@
     "jp_support": false,
     "name": "Turok 2: Seeds of Evil",
     "review_count": 2387
+  },
+  "4064510": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "Steamクラウド",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-06T01:59:42Z",
+    "genres": [
+      "アドベンチャー",
+      "インディー",
+      "シミュレーション"
+    ],
+    "jp_support": true,
+    "name": "MOLE",
+    "review_count": 4262
   },
   "406550": {
     "categories": [

@@ -1,6 +1,6 @@
 {
   "slug": "sworn",
-  "updated_at": "2026-11-04T00:59:28Z",
+  "updated_at": "2026-12-06T01:59:42Z",
   "history": [
     {
       "date": "2025-02-06",
@@ -125,6 +125,16 @@
     {
       "date": "2026-10-22",
       "amount": 952,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-05",
+      "amount": 2800,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-05",
+      "amount": 700,
       "shop": "Steam"
     }
   ]

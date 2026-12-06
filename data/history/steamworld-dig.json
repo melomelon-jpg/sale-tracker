@@ -1,6 +1,6 @@
 {
   "slug": "steamworld-dig",
-  "updated_at": "2026-11-29T01:47:56Z",
+  "updated_at": "2026-12-06T01:59:42Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -200,6 +200,11 @@
     {
       "date": "2026-10-08",
       "amount": 1010,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-29",
+      "amount": 101,
       "shop": "Steam"
     }
   ]

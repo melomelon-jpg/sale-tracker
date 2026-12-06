@@ -1,6 +1,6 @@
 {
   "slug": "resident-evil-2-1999",
-  "updated_at": "2026-11-03T02:43:59Z",
+  "updated_at": "2026-12-06T01:59:42Z",
   "history": [
     {
       "date": "2026-04-02",
@@ -64,6 +64,16 @@
     },
     {
       "date": "2026-10-21",
+      "amount": 500,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-03",
+      "amount": 1000,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-03",
       "amount": 500,
       "shop": "Steam"
     }
