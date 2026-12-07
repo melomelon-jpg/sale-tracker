@@ -1,6 +1,6 @@
 {
   "slug": "darkest-dungeon",
-  "updated_at": "2026-12-06T01:59:42Z",
+  "updated_at": "2026-12-07T02:12:00Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -195,6 +195,11 @@
     {
       "date": "2026-11-22",
       "amount": 435,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-06",
+      "amount": 2900,
       "shop": "Steam"
     }
   ]

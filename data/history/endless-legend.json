@@ -1,6 +1,6 @@
 {
   "slug": "endless-legend",
-  "updated_at": "2026-11-30T02:22:24Z",
+  "updated_at": "2026-12-07T02:12:00Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -185,6 +185,11 @@
     {
       "date": "2026-11-21",
       "amount": 875,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-05",
+      "amount": 3500,
       "shop": "Steam"
     }
   ]

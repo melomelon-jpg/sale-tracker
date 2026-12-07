@@ -1,6 +1,6 @@
 {
   "slug": "going-under",
-  "updated_at": "2026-10-20T00:03:24Z",
+  "updated_at": "2026-12-07T02:12:00Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -154,6 +154,16 @@
     },
     {
       "date": "2026-10-08",
+      "amount": 410,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-22",
+      "amount": 2050,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-26",
       "amount": 410,
       "shop": "Steam"
     }

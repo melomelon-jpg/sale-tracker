@@ -1,6 +1,6 @@
 {
   "slug": "invisible-inc",
-  "updated_at": "2026-12-03T20:49:11Z",
+  "updated_at": "2026-12-07T02:12:00Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -135,6 +135,11 @@
     {
       "date": "2026-10-08",
       "amount": 1980,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-06",
+      "amount": 495,
       "shop": "Steam"
     }
   ]

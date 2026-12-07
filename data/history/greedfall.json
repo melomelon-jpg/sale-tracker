@@ -1,6 +1,6 @@
 {
   "slug": "greedfall",
-  "updated_at": "2026-12-04T10:29:22Z",
+  "updated_at": "2026-12-07T02:12:00Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -215,6 +215,11 @@
     {
       "date": "2026-11-24",
       "amount": 580,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-04",
+      "amount": 5800,
       "shop": "Steam"
     }
   ]

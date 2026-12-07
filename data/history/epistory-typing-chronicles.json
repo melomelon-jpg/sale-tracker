@@ -1,6 +1,6 @@
 {
   "slug": "epistory-typing-chronicles",
-  "updated_at": "2026-10-21T23:51:29Z",
+  "updated_at": "2026-12-07T02:12:00Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -214,6 +214,16 @@
     },
     {
       "date": "2026-10-10",
+      "amount": 444,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-24",
+      "amount": 1480,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-23",
       "amount": 444,
       "shop": "Steam"
     }

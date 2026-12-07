@@ -1,6 +1,6 @@
 {
   "slug": "hell-clock",
-  "updated_at": "2026-10-20T23:34:33Z",
+  "updated_at": "2026-12-07T02:12:00Z",
   "history": [
     {
       "date": "2025-07-22",
@@ -140,6 +140,16 @@
     {
       "date": "2026-10-19",
       "amount": 1265,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-02",
+      "amount": 2300,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-06",
+      "amount": 1150,
       "shop": "Steam"
     }
   ]

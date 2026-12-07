@@ -1,0 +1,61 @@
+{
+  "slug": "cursemark",
+  "updated_at": "2026-12-07T02:12:00Z",
+  "history": [
+    {
+      "date": "2026-06-08",
+      "amount": 1530,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-06-22",
+      "amount": 1800,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-07-22",
+      "amount": 1440,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-08-05",
+      "amount": 1800,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-09-16",
+      "amount": 1260,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-09-30",
+      "amount": 1800,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-02",
+      "amount": 1260,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-08",
+      "amount": 1800,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-30",
+      "amount": 1350,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-06",
+      "amount": 1800,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-06",
+      "amount": 1170,
+      "shop": "Steam"
+    }
+  ]
+}

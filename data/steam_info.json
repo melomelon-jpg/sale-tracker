@@ -23059,6 +23059,24 @@
     "name": "Warhammer 40,000: ケイオス・ゲート - ディーモンハンターズ",
     "review_count": 11392
   },
+  "1612770": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "Steamワークショップ",
+      "Steamクラウド",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-07T02:12:00Z",
+    "genres": [
+      "インディー",
+      "シミュレーション",
+      "ストラテジー"
+    ],
+    "jp_support": true,
+    "name": "Sweet Transit",
+    "review_count": 1131
+  },
   "1614440": {
     "categories": [
       "シングルプレイヤー",
@@ -61990,6 +62008,33 @@
     "name": "終天教団",
     "review_count": 759
   },
+  "3219180": {
+    "categories": [
+      "シングルプレイヤー",
+      "フルコントローラサポート",
+      "カメラの快適性",
+      "#category_contrast_controls",
+      "カスタム音量調整",
+      "DUALSHOCKコントローラーサポート",
+      "DUALSHOCKコントローラーサポート",
+      "DualSenseコントローラーサポート",
+      "DualSenseコントローラーサポート",
+      "いつでもセーブ可能",
+      "Steamクラウド",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-07T02:12:00Z",
+    "genres": [
+      "アクション",
+      "アドベンチャー",
+      "インディー",
+      "RPG",
+      "早期アクセス"
+    ],
+    "jp_support": true,
+    "name": "罪の呪印",
+    "review_count": 649
+  },
   "3219410": {
     "categories": [
       "シングルプレイヤー",
@@ -75228,6 +75273,26 @@
     "jp_support": true,
     "name": "Momodora: Reverie Under The Moonlight",
     "review_count": 10486
+  },
+  "428660": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "フルコントローラサポート",
+      "Steamトレーディングカード",
+      "Steamクラウド",
+      "テレビでRemote Play",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-07T02:12:00Z",
+    "genres": [
+      "アクション",
+      "アドベンチャー",
+      "インディー"
+    ],
+    "jp_support": true,
+    "name": "Deliver Us The Moon",
+    "review_count": 7610
   },
   "42910": {
     "categories": [

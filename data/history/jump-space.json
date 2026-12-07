@@ -1,6 +1,6 @@
 {
   "slug": "jump-space",
-  "updated_at": "2026-11-30T02:22:24Z",
+  "updated_at": "2026-12-07T02:12:00Z",
   "history": [
     {
       "date": "2025-09-19",
@@ -80,6 +80,11 @@
     {
       "date": "2026-11-23",
       "amount": 1840,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-30",
+      "amount": 2300,
       "shop": "Steam"
     }
   ]

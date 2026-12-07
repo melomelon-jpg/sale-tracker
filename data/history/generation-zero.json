@@ -1,6 +1,6 @@
 {
   "slug": "generation-zero",
-  "updated_at": "2026-10-25T22:58:32Z",
+  "updated_at": "2026-12-07T02:12:00Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -200,6 +200,16 @@
     {
       "date": "2026-10-23",
       "amount": 520,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-06",
+      "amount": 2600,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-06",
+      "amount": 338,
       "shop": "Steam"
     }
   ]

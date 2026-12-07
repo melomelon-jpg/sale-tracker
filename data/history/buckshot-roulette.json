@@ -1,6 +1,6 @@
 {
   "slug": "buckshot-roulette",
-  "updated_at": "2026-10-21T23:51:29Z",
+  "updated_at": "2026-12-07T02:12:00Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -179,6 +179,16 @@
     },
     {
       "date": "2026-10-20",
+      "amount": 175,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-03",
+      "amount": 350,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-06",
       "amount": 175,
       "shop": "Steam"
     }

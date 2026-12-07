@@ -1,6 +1,6 @@
 {
   "slug": "moving-out-2",
-  "updated_at": "2026-08-21T21:53:09Z",
+  "updated_at": "2026-12-07T02:12:00Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -140,6 +140,26 @@
     {
       "date": "2026-08-10",
       "amount": 874,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-08-24",
+      "amount": 3499,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-02",
+      "amount": 874,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-22",
+      "amount": 3499,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-26",
+      "amount": 699,
       "shop": "Steam"
     }
   ]

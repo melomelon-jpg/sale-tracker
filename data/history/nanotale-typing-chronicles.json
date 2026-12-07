@@ -1,6 +1,6 @@
 {
   "slug": "nanotale-typing-chronicles",
-  "updated_at": "2026-10-22T23:48:30Z",
+  "updated_at": "2026-12-07T02:12:00Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -224,6 +224,16 @@
     },
     {
       "date": "2026-10-10",
+      "amount": 512,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-24",
+      "amount": 2050,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-23",
       "amount": 512,
       "shop": "Steam"
     }
