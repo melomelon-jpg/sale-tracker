@@ -1,6 +1,6 @@
 {
   "slug": "puzzle-agent-2",
-  "updated_at": "2026-12-01T09:40:57Z",
+  "updated_at": "2026-12-08T06:57:22Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -230,6 +230,11 @@
     {
       "date": "2026-11-02",
       "amount": 689,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-07",
+      "amount": 275,
       "shop": "Steam"
     }
   ]

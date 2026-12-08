@@ -1,6 +1,6 @@
 {
   "slug": "strange-horticulture",
-  "updated_at": "2026-10-18T22:41:53Z",
+  "updated_at": "2026-12-08T06:57:22Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -220,6 +220,16 @@
     {
       "date": "2026-10-09",
       "amount": 540,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-19",
+      "amount": 1800,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-07",
+      "amount": 450,
       "shop": "Steam"
     }
   ]

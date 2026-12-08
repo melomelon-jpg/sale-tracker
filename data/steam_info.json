@@ -825,6 +825,30 @@
     "name": "ZooKeeper",
     "review_count": null
   },
+  "1028310": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "Steamトレーディングカード",
+      "テキストサイズの調整",
+      "色のオプション",
+      "カスタム音量調整",
+      "マウスのみのオプション",
+      "時間制限付き入力なしでプレイ可能",
+      "いつでもセーブ可能",
+      "Steamクラウド",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-08T06:57:22Z",
+    "genres": [
+      "インディー",
+      "RPG",
+      "シミュレーション"
+    ],
+    "jp_support": true,
+    "name": "BOOK OF HOURS",
+    "review_count": 4898
+  },
   "1028820": {
     "categories": [
       "シングルプレイヤー",
@@ -4559,6 +4583,23 @@
     "jp_support": false,
     "name": "Help Will Come Tomorrow",
     "review_count": 781
+  },
+  "1119700": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "Steamクラウド",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-08T06:57:22Z",
+    "genres": [
+      "インディー",
+      "シミュレーション",
+      "ストラテジー"
+    ],
+    "jp_support": true,
+    "name": "As Far As The Eye",
+    "review_count": 1644
   },
   "1119730": {
     "categories": [
@@ -21022,6 +21063,31 @@
     "jp_support": true,
     "name": "インベントウ - inbento",
     "review_count": 2768
+  },
+  "1569200": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "フルコントローラサポート",
+      "Steamワークショップ",
+      "テキストサイズの調整",
+      "色のオプション",
+      "カスタム音量調整",
+      "難易度の調整",
+      "マウスのみのオプション",
+      "時間制限付き入力なしでプレイ可能",
+      "いつでもセーブ可能",
+      "ステレオサウンド",
+      "Steamクラウド",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-08T06:57:22Z",
+    "genres": [
+      "シミュレーション"
+    ],
+    "jp_support": false,
+    "name": "Brewmaster: Beer Brewing Simulator",
+    "review_count": 1068
   },
   "1569580": {
     "categories": [
@@ -38245,6 +38311,35 @@
     "name": "LEGO® Batman™ 2: DC Super Heroes",
     "review_count": 7619
   },
+  "2133760": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "フルコントローラサポート",
+      "色のオプション",
+      "カスタム音量調整",
+      "マウスのみのオプション",
+      "時間制限付き入力なしでプレイ可能",
+      "DUALSHOCKコントローラーサポート",
+      "DUALSHOCKコントローラーサポート",
+      "DualSenseコントローラーサポート",
+      "DualSenseコントローラーサポート",
+      "ステレオサウンド",
+      "タッチのみのオプション",
+      "Steamクラウド",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-08T06:57:22Z",
+    "genres": [
+      "カジュアル",
+      "インディー",
+      "RPG",
+      "シミュレーション"
+    ],
+    "jp_support": true,
+    "name": "Tiny Bookshop",
+    "review_count": 7415
+  },
   "2134770": {
     "categories": [
       "シングルプレイヤー",
@@ -49510,6 +49605,23 @@
     "name": "AETHUS",
     "review_count": 2065
   },
+  "2542020": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "フルコントローラサポート",
+      "Steamクラウド",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-08T06:57:22Z",
+    "genres": [
+      "アクション",
+      "アドベンチャー"
+    ],
+    "jp_support": true,
+    "name": "Duskfade",
+    "review_count": 957
+  },
   "2542120": {
     "categories": [
       "シングルプレイヤー",
@@ -55512,6 +55624,23 @@
     "name": "スカル アンド ボーンズ",
     "review_count": 4439
   },
+  "2858360": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-08T06:57:22Z",
+    "genres": [
+      "カジュアル",
+      "シミュレーション",
+      "スポーツ",
+      "ストラテジー"
+    ],
+    "jp_support": true,
+    "name": "Critterball Derby",
+    "review_count": null
+  },
   "285900": {
     "categories": [
       "マルチプレイヤー",
@@ -61237,6 +61366,33 @@
     "name": "アサシン クリード シャドウズ",
     "review_count": 34558
   },
+  "3161220": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "カスタム音量調整",
+      "#category_playable_at_your_own_pace",
+      "時間制限付き入力なしでプレイ可能",
+      "いつでもセーブ可能",
+      "部分的コントローラサポート",
+      "Steamクラウド",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-08T06:57:22Z",
+    "genres": [
+      "アクション",
+      "アドベンチャー",
+      "カジュアル",
+      "インディー",
+      "RPG",
+      "シミュレーション",
+      "スポーツ",
+      "無料プレイ"
+    ],
+    "jp_support": true,
+    "name": "Coffee Talk Tokyo",
+    "review_count": 669
+  },
   "3164500": {
     "categories": [
       "シングルプレイヤー",
@@ -63444,6 +63600,27 @@
     "name": "Luna's Wandering Stars",
     "review_count": null
   },
+  "330820": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "フルコントローラサポート",
+      "Steamトレーディングカード",
+      "Steamクラウド",
+      "スマホでRemote Play",
+      "タブレットでRemote Play",
+      "テレビでRemote Play",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-08T06:57:22Z",
+    "genres": [
+      "アドベンチャー",
+      "インディー"
+    ],
+    "jp_support": true,
+    "name": "2064: Read Only Memories",
+    "review_count": 715
+  },
   "330830": {
     "categories": [
       "シングルプレイヤー",
@@ -64194,6 +64371,26 @@
     "jp_support": false,
     "name": "KuloNiku: Bowl Up!",
     "review_count": 2367
+  },
+  "336140": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "Steamトレーディングカード",
+      "キャプション使用可能",
+      "Steamクラウド",
+      "解説モード使用可能",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-08T06:57:22Z",
+    "genres": [
+      "アドベンチャー",
+      "インディー",
+      "RPG"
+    ],
+    "jp_support": false,
+    "name": "Unavowed",
+    "review_count": 2341
   },
   "3363680": {
     "categories": [
@@ -76070,6 +76267,21 @@
     "name": "Tavern Keeper 🍻",
     "review_count": 4644
   },
+  "4369130": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "Steamクラウド",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-08T06:57:22Z",
+    "genres": [
+      "アドベンチャー"
+    ],
+    "jp_support": true,
+    "name": "Chop Chop Inc.",
+    "review_count": 1775
+  },
   "437440": {
     "categories": [
       "シングルプレイヤー",
@@ -80588,6 +80800,26 @@
     "jp_support": false,
     "name": "Pathologic 2",
     "review_count": 9550
+  },
+  "505460": {
+    "categories": [
+      "マルチプレイヤー",
+      "MMO",
+      "PvP",
+      "オンラインPvP",
+      "Valveアンチチート有効"
+    ],
+    "checked_at": "2026-12-08T06:57:22Z",
+    "genres": [
+      "アクション",
+      "インディー",
+      "MM（Massively Multiplayer）",
+      "RPG",
+      "ストラテジー"
+    ],
+    "jp_support": false,
+    "name": "Foxhole",
+    "review_count": 47909
   },
   "505640": {
     "categories": [
@@ -90316,6 +90548,31 @@
     "jp_support": true,
     "name": "Dark Devotion",
     "review_count": 1936
+  },
+  "718670": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "Steamトレーディングカード",
+      "Steamワークショップ",
+      "テキストサイズの調整",
+      "色のオプション",
+      "カスタム音量調整",
+      "マウスのみのオプション",
+      "時間制限付き入力なしでプレイ可能",
+      "Steamクラウド",
+      "タブレットでRemote Play",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-08T06:57:22Z",
+    "genres": [
+      "インディー",
+      "RPG",
+      "シミュレーション"
+    ],
+    "jp_support": true,
+    "name": "Cultist Simulator",
+    "review_count": 10975
   },
   "718850": {
     "categories": [

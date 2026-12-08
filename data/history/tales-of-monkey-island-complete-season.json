@@ -1,6 +1,6 @@
 {
   "slug": "tales-of-monkey-island-complete-season",
-  "updated_at": "2026-10-31T23:53:38Z",
+  "updated_at": "2026-12-08T06:57:22Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -209,6 +209,16 @@
     },
     {
       "date": "2026-10-26",
+      "amount": 608,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-02",
+      "amount": 1520,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-07",
       "amount": 608,
       "shop": "Steam"
     }

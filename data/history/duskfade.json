@@ -1,0 +1,31 @@
+{
+  "slug": "duskfade",
+  "updated_at": "2026-12-08T06:57:22Z",
+  "history": [
+    {
+      "date": "2026-08-13",
+      "amount": 2816,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-08-27",
+      "amount": 3520,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-01",
+      "amount": 2640,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-15",
+      "amount": 3520,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-07",
+      "amount": 2288,
+      "shop": "Steam"
+    }
+  ]
+}

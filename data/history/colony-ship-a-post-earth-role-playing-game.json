@@ -1,6 +1,6 @@
 {
   "slug": "colony-ship-a-post-earth-role-playing-game",
-  "updated_at": "2026-12-03T20:49:11Z",
+  "updated_at": "2026-12-08T06:57:22Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -230,6 +230,11 @@
     {
       "date": "2026-11-07",
       "amount": 4999,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-07",
+      "amount": 1749,
       "shop": "Steam"
     }
   ]

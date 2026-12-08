@@ -1,6 +1,6 @@
 {
   "slug": "gunfire-reborn",
-  "updated_at": "2026-12-03T20:49:11Z",
+  "updated_at": "2026-12-08T06:57:22Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -195,6 +195,11 @@
     {
       "date": "2026-11-02",
       "amount": 2050,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-07",
+      "amount": 1127,
       "shop": "Steam"
     }
   ]

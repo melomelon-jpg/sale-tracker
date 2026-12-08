@@ -2,7 +2,7 @@
   "slug": "ori-and-the-blind-forest-definitive-edition",
   "title": "Ori and the Blind Forest: Definitive Edition",
   "nsuid": "70010000018711",
-  "updated_at": "2026-12-07T02:27:09Z",
+  "updated_at": "2026-12-08T07:18:52Z",
   "history": [
     {
       "date": "2026-08-18",
@@ -521,6 +521,11 @@
     },
     {
       "date": "2026-12-07",
+      "regular": 2052,
+      "current": 2052
+    },
+    {
+      "date": "2026-12-08",
       "regular": 2052,
       "current": 2052
     }

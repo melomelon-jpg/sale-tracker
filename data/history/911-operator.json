@@ -1,6 +1,6 @@
 {
   "slug": "911-operator",
-  "updated_at": "2026-12-01T09:40:57Z",
+  "updated_at": "2026-12-08T06:57:22Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -245,6 +245,11 @@
     {
       "date": "2026-11-04",
       "amount": 1480,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-04",
+      "amount": 296,
       "shop": "Steam"
     }
   ]

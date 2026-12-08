@@ -1,6 +1,6 @@
 {
   "slug": "master-of-4-swords",
-  "updated_at": "2026-11-07T00:33:16Z",
+  "updated_at": "2026-12-08T06:57:22Z",
   "history": [
     {
       "date": "2025-07-17",
@@ -139,6 +139,16 @@
     },
     {
       "date": "2026-10-24",
+      "amount": 225,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-07",
+      "amount": 4500,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-07",
       "amount": 225,
       "shop": "Steam"
     }

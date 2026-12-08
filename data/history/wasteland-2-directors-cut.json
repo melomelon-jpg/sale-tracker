@@ -1,6 +1,6 @@
 {
   "slug": "wasteland-2-directors-cut",
-  "updated_at": "2026-12-01T09:40:57Z",
+  "updated_at": "2026-12-08T06:57:22Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -160,6 +160,11 @@
     {
       "date": "2026-11-20",
       "amount": 772,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-02",
+      "amount": 3090,
       "shop": "Steam"
     }
   ]

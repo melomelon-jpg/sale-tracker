@@ -1,6 +1,6 @@
 {
   "slug": "world-of-goo",
-  "updated_at": "2026-12-01T09:40:57Z",
+  "updated_at": "2026-12-08T06:57:22Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -165,6 +165,11 @@
     {
       "date": "2026-10-22",
       "amount": 1520,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-03",
+      "amount": 912,
       "shop": "Steam"
     }
   ]

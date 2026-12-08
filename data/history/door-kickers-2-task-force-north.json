@@ -1,6 +1,6 @@
 {
   "slug": "door-kickers-2-task-force-north",
-  "updated_at": "2026-12-02T16:31:53Z",
+  "updated_at": "2026-12-08T06:57:22Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -130,6 +130,11 @@
     {
       "date": "2026-11-26",
       "amount": 1680,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-03",
+      "amount": 2800,
       "shop": "Steam"
     }
   ]

@@ -1,6 +1,6 @@
 {
   "slug": "whiteout-frontier",
-  "updated_at": "2026-10-08T00:39:33Z",
+  "updated_at": "2026-12-08T06:57:22Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -189,6 +189,26 @@
     },
     {
       "date": "2026-10-01",
+      "amount": 77,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-08",
+      "amount": 1550,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-12",
+      "amount": 155,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-19",
+      "amount": 1550,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-07",
       "amount": 77,
       "shop": "Steam"
     }

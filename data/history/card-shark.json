@@ -1,6 +1,6 @@
 {
   "slug": "card-shark",
-  "updated_at": "2026-10-09T00:55:08Z",
+  "updated_at": "2026-12-08T06:57:22Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -129,6 +129,16 @@
     },
     {
       "date": "2026-10-01",
+      "amount": 460,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-12",
+      "amount": 2300,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-07",
       "amount": 460,
       "shop": "Steam"
     }

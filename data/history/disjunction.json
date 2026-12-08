@@ -1,6 +1,6 @@
 {
   "slug": "disjunction",
-  "updated_at": "2026-09-21T23:45:58Z",
+  "updated_at": "2026-12-08T06:57:22Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -159,6 +159,26 @@
     },
     {
       "date": "2026-09-11",
+      "amount": 164,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-09-25",
+      "amount": 1640,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-02",
+      "amount": 164,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-08",
+      "amount": 1640,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-07",
       "amount": 164,
       "shop": "Steam"
     }

@@ -1,6 +1,6 @@
 {
   "slug": "dragon-age-origins-ultimate-edition",
-  "updated_at": "2026-12-01T09:40:57Z",
+  "updated_at": "2026-12-08T06:57:22Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -160,6 +160,11 @@
     {
       "date": "2026-11-19",
       "amount": 860,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-03",
+      "amount": 4300,
       "shop": "Steam"
     }
   ]

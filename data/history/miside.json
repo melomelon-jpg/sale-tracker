@@ -1,6 +1,6 @@
 {
   "slug": "miside",
-  "updated_at": "2026-12-01T09:40:57Z",
+  "updated_at": "2026-12-08T06:57:22Z",
   "history": [
     {
       "date": "2024-12-11",
@@ -195,6 +195,11 @@
     {
       "date": "2026-11-05",
       "amount": 1700,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-05",
+      "amount": 1360,
       "shop": "Steam"
     }
   ]

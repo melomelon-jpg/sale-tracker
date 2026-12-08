@@ -1,6 +1,6 @@
 {
   "slug": "coffee-talk",
-  "updated_at": "2026-11-04T00:59:28Z",
+  "updated_at": "2026-12-08T06:57:22Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -189,6 +189,16 @@
     },
     {
       "date": "2026-11-01",
+      "amount": 750,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-07",
+      "amount": 1500,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-07",
       "amount": 750,
       "shop": "Steam"
     }

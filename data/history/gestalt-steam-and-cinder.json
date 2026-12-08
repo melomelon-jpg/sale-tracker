@@ -1,6 +1,6 @@
 {
   "slug": "gestalt-steam-and-cinder",
-  "updated_at": "2026-10-02T00:25:12Z",
+  "updated_at": "2026-12-08T06:57:22Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -139,6 +139,16 @@
     },
     {
       "date": "2026-10-02",
+      "amount": 575,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-08",
+      "amount": 2300,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-07",
       "amount": 575,
       "shop": "Steam"
     }

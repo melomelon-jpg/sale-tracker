@@ -1,6 +1,6 @@
 {
   "slug": "no-more-room-in-hell-2",
-  "updated_at": "2026-08-24T21:57:09Z",
+  "updated_at": "2026-12-08T06:57:22Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -190,6 +190,36 @@
     {
       "date": "2026-08-11",
       "amount": 2210,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-08-25",
+      "amount": 3400,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-01",
+      "amount": 2550,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-08",
+      "amount": 3400,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-19",
+      "amount": 2550,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-02",
+      "amount": 3400,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-07",
+      "amount": 2040,
       "shop": "Steam"
     }
   ]

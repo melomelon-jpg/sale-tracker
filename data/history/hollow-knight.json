@@ -1,6 +1,6 @@
 {
   "slug": "hollow-knight",
-  "updated_at": "2026-12-07T02:12:00Z",
+  "updated_at": "2026-12-08T06:57:22Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -95,6 +95,11 @@
     {
       "date": "2026-07-09",
       "amount": 1700,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-07",
+      "amount": 850,
       "shop": "Steam"
     }
   ]

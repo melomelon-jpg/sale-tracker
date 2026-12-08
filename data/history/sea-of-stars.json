@@ -1,6 +1,6 @@
 {
   "slug": "sea-of-stars",
-  "updated_at": "2026-10-30T00:32:19Z",
+  "updated_at": "2026-12-08T06:57:22Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -169,6 +169,16 @@
     },
     {
       "date": "2026-10-26",
+      "amount": 2000,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-02",
+      "amount": 4000,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-07",
       "amount": 2000,
       "shop": "Steam"
     }

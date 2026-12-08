@@ -1,6 +1,6 @@
 {
   "slug": "aloft",
-  "updated_at": "2026-12-07T02:12:00Z",
+  "updated_at": "2026-12-08T06:57:22Z",
   "history": [
     {
       "date": "2025-01-15",
@@ -180,6 +180,11 @@
     {
       "date": "2026-11-23",
       "amount": 2128,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-07",
+      "amount": 3040,
       "shop": "Steam"
     }
   ]

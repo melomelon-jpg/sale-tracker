@@ -1,6 +1,6 @@
 {
   "slug": "cook-serve-delicious",
-  "updated_at": "2026-12-01T09:40:57Z",
+  "updated_at": "2026-12-08T06:57:22Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -175,6 +175,11 @@
     {
       "date": "2026-11-18",
       "amount": 375,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-02",
+      "amount": 1500,
       "shop": "Steam"
     }
   ]

@@ -1,6 +1,6 @@
 {
   "slug": "mafia-the-old-country",
-  "updated_at": "2026-12-04T10:29:22Z",
+  "updated_at": "2026-12-08T06:57:22Z",
   "history": [
     {
       "date": "2025-05-08",
@@ -90,6 +90,11 @@
     {
       "date": "2026-11-23",
       "amount": 4158,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-04",
+      "amount": 6930,
       "shop": "Steam"
     }
   ]

@@ -1,6 +1,6 @@
 {
   "slug": "silt",
-  "updated_at": "2026-09-22T23:24:47Z",
+  "updated_at": "2026-12-08T06:57:22Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -149,6 +149,26 @@
     },
     {
       "date": "2026-09-11",
+      "amount": 228,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-09-25",
+      "amount": 1520,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-02",
+      "amount": 228,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-08",
+      "amount": 1520,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-07",
       "amount": 228,
       "shop": "Steam"
     }

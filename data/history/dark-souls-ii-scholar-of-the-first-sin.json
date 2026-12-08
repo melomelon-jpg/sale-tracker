@@ -1,6 +1,6 @@
 {
   "slug": "dark-souls-ii-scholar-of-the-first-sin",
-  "updated_at": "2026-12-07T02:12:00Z",
+  "updated_at": "2026-12-08T06:57:22Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -74,12 +74,12 @@
     },
     {
       "date": "2025-11-20",
-      "amount": 2860,
+      "amount": 2310,
       "shop": "Steam"
     },
     {
       "date": "2025-11-20",
-      "amount": 2310,
+      "amount": 2860,
       "shop": "Steam"
     },
     {
@@ -170,6 +170,16 @@
     {
       "date": "2026-11-23",
       "amount": 2860,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-07",
+      "amount": 4620,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-07",
+      "amount": 5720,
       "shop": "Steam"
     }
   ]

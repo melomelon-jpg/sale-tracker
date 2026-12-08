@@ -1,6 +1,6 @@
 {
   "slug": "preserve",
-  "updated_at": "2026-10-20T00:03:24Z",
+  "updated_at": "2026-12-08T06:57:22Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -169,6 +169,16 @@
     },
     {
       "date": "2026-10-18",
+      "amount": 950,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-01",
+      "amount": 1900,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-01",
       "amount": 950,
       "shop": "Steam"
     }

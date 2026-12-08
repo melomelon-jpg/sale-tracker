@@ -1,6 +1,6 @@
 {
   "slug": "closer-the-distance",
-  "updated_at": "2026-10-24T22:48:41Z",
+  "updated_at": "2026-12-08T06:57:22Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -190,6 +190,16 @@
     {
       "date": "2026-10-22",
       "amount": 782,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-05",
+      "amount": 2300,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-07",
+      "amount": 575,
       "shop": "Steam"
     }
   ]

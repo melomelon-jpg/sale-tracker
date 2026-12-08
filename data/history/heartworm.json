@@ -1,6 +1,6 @@
 {
   "slug": "heartworm",
-  "updated_at": "2026-08-18T21:49:39Z",
+  "updated_at": "2026-12-08T06:57:22Z",
   "history": [
     {
       "date": "2025-07-31",
@@ -65,6 +65,36 @@
     {
       "date": "2026-08-17",
       "amount": 1139,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-08-31",
+      "amount": 1700,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-01",
+      "amount": 1020,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-08",
+      "amount": 1700,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-26",
+      "amount": 1020,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-02",
+      "amount": 1700,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-07",
+      "amount": 1020,
       "shop": "Steam"
     }
   ]

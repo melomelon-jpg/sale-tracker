@@ -1,0 +1,46 @@
+{
+  "slug": "chop-chop-inc",
+  "updated_at": "2026-12-08T06:57:22Z",
+  "history": [
+    {
+      "date": "2026-08-07",
+      "amount": 1700,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-09-10",
+      "amount": 1360,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-09-24",
+      "amount": 1700,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-02",
+      "amount": 1292,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-08",
+      "amount": 1700,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-26",
+      "amount": 1275,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-27",
+      "amount": 1700,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-04",
+      "amount": 1190,
+      "shop": "Steam"
+    }
+  ]
+}

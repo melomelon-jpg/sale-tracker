@@ -1,6 +1,6 @@
 {
   "slug": "the-lego-ninjago-movie-video-game",
-  "updated_at": "2026-12-01T09:40:57Z",
+  "updated_at": "2026-12-08T06:57:22Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -180,6 +180,11 @@
     {
       "date": "2026-11-23",
       "amount": 855,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-07",
+      "amount": 5700,
       "shop": "Steam"
     }
   ]

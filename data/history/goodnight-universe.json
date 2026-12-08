@@ -1,6 +1,6 @@
 {
   "slug": "goodnight-universe",
-  "updated_at": "2026-10-24T22:48:41Z",
+  "updated_at": "2026-12-08T06:57:22Z",
   "history": [
     {
       "date": "2025-11-11",
@@ -95,6 +95,16 @@
     {
       "date": "2026-10-22",
       "amount": 1380,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-05",
+      "amount": 2300,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-07",
+      "amount": 1150,
       "shop": "Steam"
     }
   ]

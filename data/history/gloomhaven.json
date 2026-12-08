@@ -1,6 +1,6 @@
 {
   "slug": "gloomhaven",
-  "updated_at": "2026-11-07T00:33:16Z",
+  "updated_at": "2026-12-08T06:57:22Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -179,6 +179,16 @@
     },
     {
       "date": "2026-10-31",
+      "amount": 1036,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-07",
+      "amount": 3700,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-07",
       "amount": 1036,
       "shop": "Steam"
     }

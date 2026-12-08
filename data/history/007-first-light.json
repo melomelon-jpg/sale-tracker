@@ -1,6 +1,6 @@
 {
   "slug": "007-first-light",
-  "updated_at": "2026-12-07T02:12:00Z",
+  "updated_at": "2026-12-08T06:57:22Z",
   "history": [
     {
       "date": "2026-05-27",
@@ -40,6 +40,11 @@
     {
       "date": "2026-11-23",
       "amount": 4455,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-07",
+      "amount": 8910,
       "shop": "Steam"
     }
   ]

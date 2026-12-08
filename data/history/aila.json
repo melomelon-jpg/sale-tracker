@@ -1,6 +1,6 @@
 {
   "slug": "aila",
-  "updated_at": "2026-11-02T00:07:28Z",
+  "updated_at": "2026-12-08T06:57:22Z",
   "history": [
     {
       "date": "2025-11-25",
@@ -74,6 +74,16 @@
     },
     {
       "date": "2026-10-26",
+      "amount": 1700,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-02",
+      "amount": 3400,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-07",
       "amount": 1700,
       "shop": "Steam"
     }
