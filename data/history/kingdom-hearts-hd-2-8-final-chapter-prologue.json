@@ -1,6 +1,6 @@
 {
   "slug": "kingdom-hearts-hd-2-8-final-chapter-prologue",
-  "updated_at": "2026-09-22T23:24:47Z",
+  "updated_at": "2026-12-09T05:15:41Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -150,6 +150,16 @@
     {
       "date": "2026-09-21",
       "amount": 2244,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-08",
+      "amount": 4180,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-08",
+      "amount": 2508,
       "shop": "Steam"
     }
   ]

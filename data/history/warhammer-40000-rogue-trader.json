@@ -1,6 +1,6 @@
 {
   "slug": "warhammer-40000-rogue-trader",
-  "updated_at": "2026-12-03T20:49:11Z",
+  "updated_at": "2026-12-09T05:15:41Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -185,6 +185,11 @@
     {
       "date": "2026-10-08",
       "amount": 6500,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-08",
+      "amount": 1625,
       "shop": "Steam"
     }
   ]

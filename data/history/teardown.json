@@ -1,6 +1,6 @@
 {
   "slug": "teardown",
-  "updated_at": "2026-12-08T06:57:22Z",
+  "updated_at": "2026-12-09T05:15:41Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -185,6 +185,11 @@
     {
       "date": "2026-11-08",
       "amount": 3960,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-08",
+      "amount": 1980,
       "shop": "Steam"
     }
   ]

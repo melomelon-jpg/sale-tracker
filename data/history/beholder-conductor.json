@@ -1,6 +1,6 @@
 {
   "slug": "beholder-conductor",
-  "updated_at": "2026-09-13T21:05:42Z",
+  "updated_at": "2026-12-09T05:15:41Z",
   "history": [
     {
       "date": "2025-04-23",
@@ -145,6 +145,36 @@
     {
       "date": "2026-09-13",
       "amount": 480,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-09-27",
+      "amount": 1600,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-02",
+      "amount": 480,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-08",
+      "amount": 1600,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-27",
+      "amount": 480,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-06",
+      "amount": 1600,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-08",
+      "amount": 400,
       "shop": "Steam"
     }
   ]

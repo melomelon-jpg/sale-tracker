@@ -1,6 +1,6 @@
 {
   "slug": "steamworld-quest-hand-of-gilgamech",
-  "updated_at": "2026-09-12T21:05:57Z",
+  "updated_at": "2026-12-09T05:15:41Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -200,6 +200,26 @@
     {
       "date": "2026-09-11",
       "amount": 385,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-09-25",
+      "amount": 2570,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-02",
+      "amount": 514,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-08",
+      "amount": 2570,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-29",
+      "amount": 257,
       "shop": "Steam"
     }
   ]

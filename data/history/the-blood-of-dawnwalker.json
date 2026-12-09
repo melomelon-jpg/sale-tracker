@@ -1,6 +1,6 @@
 {
   "slug": "the-blood-of-dawnwalker",
-  "updated_at": "2026-12-02T16:31:53Z",
+  "updated_at": "2026-12-09T05:15:41Z",
   "history": [
     {
       "date": "2026-04-28",
@@ -10,6 +10,11 @@
     {
       "date": "2026-11-23",
       "amount": 7832,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-07",
+      "amount": 9790,
       "shop": "Steam"
     }
   ]

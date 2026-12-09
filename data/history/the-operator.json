@@ -1,6 +1,6 @@
 {
   "slug": "the-operator",
-  "updated_at": "2026-10-18T22:41:53Z",
+  "updated_at": "2026-12-09T05:15:41Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -189,6 +189,16 @@
     },
     {
       "date": "2026-10-01",
+      "amount": 1040,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-22",
+      "amount": 1600,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-08",
       "amount": 1040,
       "shop": "Steam"
     }

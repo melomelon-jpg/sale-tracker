@@ -1,0 +1,81 @@
+{
+  "slug": "terratech-legion",
+  "updated_at": "2026-12-09T05:15:41Z",
+  "history": [
+    {
+      "date": "2026-04-30",
+      "amount": 1215,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-05-07",
+      "amount": 1350,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-06-08",
+      "amount": 1080,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-06-15",
+      "amount": 1350,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-06-25",
+      "amount": 1080,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-07-09",
+      "amount": 1350,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-07-15",
+      "amount": 1080,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-07-29",
+      "amount": 1350,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-08-28",
+      "amount": 1080,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-09-11",
+      "amount": 1350,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-01",
+      "amount": 1039,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-08",
+      "amount": 1350,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-16",
+      "amount": 1039,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-30",
+      "amount": 1350,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-02",
+      "amount": 675,
+      "shop": "Steam"
+    }
+  ]
+}

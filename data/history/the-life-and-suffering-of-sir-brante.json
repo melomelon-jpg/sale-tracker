@@ -1,6 +1,6 @@
 {
   "slug": "the-life-and-suffering-of-sir-brante",
-  "updated_at": "2026-10-21T23:51:29Z",
+  "updated_at": "2026-12-09T05:15:41Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -194,6 +194,16 @@
     },
     {
       "date": "2026-10-21",
+      "amount": 615,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-01",
+      "amount": 2050,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-04",
       "amount": 615,
       "shop": "Steam"
     }

@@ -1,6 +1,6 @@
 {
   "slug": "ark-survival-ascended",
-  "updated_at": "2026-10-25T22:58:32Z",
+  "updated_at": "2026-12-09T05:15:41Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -149,6 +149,16 @@
     },
     {
       "date": "2026-10-25",
+      "amount": 1690,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-08",
+      "amount": 6760,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-09",
       "amount": 1690,
       "shop": "Steam"
     }

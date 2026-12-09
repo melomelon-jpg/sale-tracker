@@ -1838,6 +1838,24 @@
     "name": "A Monster's Expedition",
     "review_count": 1580
   },
+  "1053710": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "Steamクラウド",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-09T05:15:41Z",
+    "genres": [
+      "アドベンチャー",
+      "カジュアル",
+      "インディー",
+      "RPG"
+    ],
+    "jp_support": false,
+    "name": "The Red Lantern",
+    "review_count": 975
+  },
   "1054430": {
     "categories": [
       "シングルプレイヤー",
@@ -22380,6 +22398,23 @@
     "name": "Last Generation: Survival",
     "review_count": null
   },
+  "1596730": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "Steamトレーディングカード",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-09T05:15:41Z",
+    "genres": [
+      "カジュアル",
+      "インディー",
+      "シミュレーション"
+    ],
+    "jp_support": false,
+    "name": "Dynopunk",
+    "review_count": 471
+  },
   "1597310": {
     "categories": [
       "シングルプレイヤー",
@@ -42122,6 +42157,26 @@
     "name": "DAEMON MASQUERADE",
     "review_count": 530
   },
+  "2277320": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "Steamトレーディングカード",
+      "部分的コントローラサポート",
+      "Steamクラウド",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-09T05:15:41Z",
+    "genres": [
+      "アドベンチャー",
+      "インディー",
+      "シミュレーション",
+      "ストラテジー"
+    ],
+    "jp_support": true,
+    "name": "Necrosmith 2",
+    "review_count": 1335
+  },
   "2277560": {
     "categories": [
       "シングルプレイヤー",
@@ -51629,6 +51684,30 @@
     "name": "Star Trek: Voyager - Across the Unknown",
     "review_count": 4111
   },
+  "2644360": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "フルコントローラサポート",
+      "Steamトレーディングカード",
+      "DUALSHOCKコントローラーサポート",
+      "DUALSHOCKコントローラーサポート",
+      "DualSenseコントローラーサポート",
+      "DualSenseコントローラーサポート",
+      "Steamクラウド",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-09T05:15:41Z",
+    "genres": [
+      "アクション",
+      "アドベンチャー",
+      "インディー",
+      "RPG"
+    ],
+    "jp_support": true,
+    "name": "Kingsgrave",
+    "review_count": 542
+  },
   "2644470": {
     "categories": [
       "マルチプレイヤー",
@@ -57204,6 +57283,26 @@
     "name": "『Lord of the Rings: Return to Moria™』",
     "review_count": 10204
   },
+  "2936290": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "カメラの快適性",
+      "カスタム音量調整",
+      "時間制限付き入力なしでプレイ可能",
+      "字幕オプション",
+      "Steamクラウド",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-09T05:15:41Z",
+    "genres": [
+      "インディー",
+      "RPG"
+    ],
+    "jp_support": true,
+    "name": "The Life and Suffering of Prince Jerian",
+    "review_count": 1606
+  },
   "294020": {
     "categories": [
       "シングルプレイヤー",
@@ -59117,6 +59216,26 @@
     "jp_support": true,
     "name": "Deadly Days: Roadtrip デッドリーデイズ：ロードトリップ",
     "review_count": 2995
+  },
+  "3027930": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "フルコントローラサポート",
+      "Steamトレーディングカード",
+      "Steamクラウド",
+      "Steamランキング",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-09T05:15:41Z",
+    "genres": [
+      "アクション",
+      "カジュアル",
+      "インディー"
+    ],
+    "jp_support": true,
+    "name": "最強の武術家",
+    "review_count": 3085
   },
   "3028280": {
     "categories": [
@@ -61075,6 +61194,34 @@
     "jp_support": false,
     "name": "Stranded Deep",
     "review_count": 43514
+  },
+  "3132930": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "フルコントローラサポート",
+      "カメラの快適性",
+      "色のオプション",
+      "マウスのみのオプション",
+      "時間制限付き入力なしでプレイ可能",
+      "DUALSHOCKコントローラーサポート",
+      "DUALSHOCKコントローラーサポート",
+      "DualSenseコントローラーサポート",
+      "DualSenseコントローラーサポート",
+      "いつでもセーブ可能",
+      "Steamクラウド",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-09T05:15:41Z",
+    "genres": [
+      "アドベンチャー",
+      "カジュアル",
+      "インディー",
+      "ストラテジー"
+    ],
+    "jp_support": true,
+    "name": "Monument Valley 3",
+    "review_count": 2271
   },
   "3133060": {
     "categories": [
@@ -67613,6 +67760,25 @@
     "jp_support": false,
     "name": "Vagrant Hearts 2",
     "review_count": null
+  },
+  "3596700": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "フルコントローラサポート",
+      "Steamトレーディングカード",
+      "カスタム音量調整",
+      "時間制限付き入力なしでプレイ可能",
+      "Steamクラウド",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-09T05:15:41Z",
+    "genres": [
+      "アクション"
+    ],
+    "jp_support": true,
+    "name": "TerraTech レギオン",
+    "review_count": 2344
   },
   "359840": {
     "categories": [
@@ -75781,6 +75947,25 @@
     "jp_support": true,
     "name": "Slime Rancher",
     "review_count": 138765
+  },
+  "433550": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "Steamトレーディングカード",
+      "部分的コントローラサポート",
+      "Steamクラウド",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-09T05:15:41Z",
+    "genres": [
+      "アクション",
+      "アドベンチャー",
+      "インディー"
+    ],
+    "jp_support": true,
+    "name": "DARQ: Complete Edition",
+    "review_count": 3607
   },
   "4335890": {
     "categories": [
@@ -96566,6 +96751,25 @@
     "jp_support": false,
     "name": "Songbird Symphony ～ソングバードシンフォニー 羽ばたくメロディー～",
     "review_count": 559
+  },
+  "911220": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "Steamトレーディングカード",
+      "部分的コントローラサポート",
+      "Steamクラウド",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-09T05:15:41Z",
+    "genres": [
+      "アクション",
+      "アドベンチャー",
+      "RPG"
+    ],
+    "jp_support": true,
+    "name": "Dusk Diver 酉閃町",
+    "review_count": 549
   },
   "911400": {
     "categories": [

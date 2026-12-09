@@ -1,6 +1,6 @@
 {
   "slug": "stick-fight-the-game",
-  "updated_at": "2026-12-02T16:31:53Z",
+  "updated_at": "2026-12-09T05:15:41Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -215,6 +215,11 @@
     {
       "date": "2026-11-21",
       "amount": 220,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-05",
+      "amount": 550,
       "shop": "Steam"
     }
   ]

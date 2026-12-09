@@ -1,6 +1,6 @@
 {
   "slug": "marathon",
-  "updated_at": "2026-10-15T23:29:43Z",
+  "updated_at": "2026-12-09T05:15:41Z",
   "history": [
     {
       "date": "2026-01-19",
@@ -50,6 +50,16 @@
     {
       "date": "2026-10-01",
       "amount": 2688,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-16",
+      "amount": 4480,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-08",
+      "amount": 2240,
       "shop": "Steam"
     }
   ]

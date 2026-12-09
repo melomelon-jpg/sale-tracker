@@ -1,6 +1,6 @@
 {
   "slug": "pathogenic",
-  "updated_at": "2026-10-29T00:32:53Z",
+  "updated_at": "2026-12-09T05:15:41Z",
   "history": [
     {
       "date": "2026-07-16",
@@ -40,6 +40,16 @@
     {
       "date": "2026-10-15",
       "amount": 840,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-29",
+      "amount": 1200,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-03",
+      "amount": 780,
       "shop": "Steam"
     }
   ]

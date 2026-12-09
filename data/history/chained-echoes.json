@@ -1,6 +1,6 @@
 {
   "slug": "chained-echoes",
-  "updated_at": "2026-12-08T06:57:22Z",
+  "updated_at": "2026-12-09T05:15:41Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -145,6 +145,11 @@
     {
       "date": "2026-10-08",
       "amount": 2980,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-08",
+      "amount": 596,
       "shop": "Steam"
     }
   ]

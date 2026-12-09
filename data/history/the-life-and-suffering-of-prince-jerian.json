@@ -1,0 +1,51 @@
+{
+  "slug": "the-life-and-suffering-of-prince-jerian",
+  "updated_at": "2026-12-09T05:15:41Z",
+  "history": [
+    {
+      "date": "2026-07-20",
+      "amount": 2677,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-08-03",
+      "amount": 3150,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-09-07",
+      "amount": 2520,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-09-14",
+      "amount": 3150,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-01",
+      "amount": 2362,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-08",
+      "amount": 3150,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-21",
+      "amount": 2205,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-01",
+      "amount": 3150,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-04",
+      "amount": 2205,
+      "shop": "Steam"
+    }
+  ]
+}
