@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T05:15:41Z",
+  "updated_at": "2026-12-10T09:09:05Z",
   "items": [
     {
       "id": "018d9584-24d6-7010-b82b-df1f0b154cc7",
@@ -2259,8 +2259,8 @@
       "appid": 2124490,
       "info_fetched": true,
       "lowest": {
-        "amount": 3432,
-        "date": "2026-07-14"
+        "amount": 2402,
+        "date": "2026-11-25"
       }
     },
     {
@@ -5004,8 +5004,8 @@
       "appid": 686060,
       "info_fetched": true,
       "lowest": {
-        "amount": 2550,
-        "date": "2026-06-25"
+        "amount": 2380,
+        "date": "2026-12-05"
       }
     },
     {
@@ -5892,8 +5892,8 @@
       "appid": 2947440,
       "info_fetched": true,
       "lowest": {
-        "amount": 4290,
-        "date": "2026-03-19"
+        "amount": 2402,
+        "date": "2026-11-25"
       }
     },
     {
@@ -12881,8 +12881,8 @@
       "appid": 787480,
       "info_fetched": true,
       "lowest": {
-        "amount": 986,
-        "date": "2024-12-19"
+        "amount": 747,
+        "date": "2026-12-03"
       }
     },
     {
@@ -18427,8 +18427,8 @@
       "appid": 648410,
       "info_fetched": true,
       "lowest": {
-        "amount": 1999,
-        "date": "2026-08-03"
+        "amount": 1749,
+        "date": "2026-12-07"
       }
     },
     {

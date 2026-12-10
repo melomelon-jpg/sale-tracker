@@ -1,6 +1,6 @@
 {
   "slug": "friends-vs-friends",
-  "updated_at": "2026-10-24T22:48:41Z",
+  "updated_at": "2026-12-10T09:09:05Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -239,6 +239,16 @@
     },
     {
       "date": "2026-10-24",
+      "amount": 300,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-07",
+      "amount": 1200,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-09",
       "amount": 300,
       "shop": "Steam"
     }

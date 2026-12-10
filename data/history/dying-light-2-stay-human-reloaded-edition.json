@@ -1,6 +1,6 @@
 {
   "slug": "dying-light-2-stay-human-reloaded-edition",
-  "updated_at": "2026-12-09T05:15:41Z",
+  "updated_at": "2026-12-10T09:09:05Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -195,6 +195,11 @@
     {
       "date": "2026-11-09",
       "amount": 8090,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-09",
+      "amount": 809,
       "shop": "Steam"
     }
   ]

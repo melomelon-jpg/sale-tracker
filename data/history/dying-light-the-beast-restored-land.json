@@ -1,6 +1,6 @@
 {
   "slug": "dying-light-the-beast-restored-land",
-  "updated_at": "2026-12-06T01:59:42Z",
+  "updated_at": "2026-12-10T09:09:05Z",
   "history": [
     {
       "date": "2025-06-07",
@@ -105,6 +105,11 @@
     {
       "date": "2026-11-09",
       "amount": 8090,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-09",
+      "amount": 3640,
       "shop": "Steam"
     }
   ]

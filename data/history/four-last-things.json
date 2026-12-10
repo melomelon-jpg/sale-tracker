@@ -1,6 +1,6 @@
 {
   "slug": "four-last-things",
-  "updated_at": "2026-11-05T01:14:23Z",
+  "updated_at": "2026-12-10T09:09:05Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -199,6 +199,16 @@
     },
     {
       "date": "2026-10-25",
+      "amount": 385,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-08",
+      "amount": 1100,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-09",
       "amount": 385,
       "shop": "Steam"
     }

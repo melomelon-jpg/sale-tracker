@@ -1,6 +1,6 @@
 {
   "slug": "hell-is-us",
-  "updated_at": "2026-12-05T02:44:10Z",
+  "updated_at": "2026-12-10T09:09:05Z",
   "history": [
     {
       "date": "2025-02-13",
@@ -95,6 +95,11 @@
     {
       "date": "2026-11-21",
       "amount": 1974,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-05",
+      "amount": 6580,
       "shop": "Steam"
     }
   ]

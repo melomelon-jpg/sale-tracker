@@ -1,6 +1,6 @@
 {
   "slug": "kings-bounty-ii",
-  "updated_at": "2026-11-07T00:33:16Z",
+  "updated_at": "2026-12-10T09:09:05Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -184,6 +184,16 @@
     },
     {
       "date": "2026-10-31",
+      "amount": 500,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-08",
+      "amount": 3850,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-09",
       "amount": 500,
       "shop": "Steam"
     }

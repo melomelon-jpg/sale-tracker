@@ -1,6 +1,6 @@
 {
   "slug": "city-of-gangsters",
-  "updated_at": "2026-10-20T00:03:24Z",
+  "updated_at": "2026-12-10T09:09:05Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -140,6 +140,16 @@
     {
       "date": "2026-10-19",
       "amount": 680,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-26",
+      "amount": 3400,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-09",
+      "amount": 510,
       "shop": "Steam"
     }
   ]

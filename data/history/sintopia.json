@@ -1,6 +1,6 @@
 {
   "slug": "sintopia",
-  "updated_at": "2026-11-04T00:59:28Z",
+  "updated_at": "2026-12-10T09:09:05Z",
   "history": [
     {
       "date": "2026-04-16",
@@ -55,6 +55,16 @@
     {
       "date": "2026-10-26",
       "amount": 3054,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-09",
+      "amount": 4364,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-09",
+      "amount": 2182,
       "shop": "Steam"
     }
   ]

@@ -21,6 +21,24 @@
     "name": "ゼンジョン",
     "review_count": 1226
   },
+  "1000410": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "DUALSHOCKコントローラーサポート",
+      "DualSenseコントローラーサポート",
+      "部分的コントローラサポート",
+      "Steamクラウド",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-10T09:09:05Z",
+    "genres": [
+      "アクション"
+    ],
+    "jp_support": true,
+    "name": "WRATH: Aeon of Ruin",
+    "review_count": 1997
+  },
   "1000500": {
     "categories": [
       "シングルプレイヤー",
@@ -5070,6 +5088,32 @@
     "name": "Solitaire Victorian Picnic",
     "review_count": null
   },
+  "1128860": {
+    "categories": [
+      "シングルプレイヤー",
+      "マルチプレイヤー",
+      "PvP",
+      "オンラインPvP",
+      "協力プレイ",
+      "オンライン協力プレイ",
+      "クロスプラットフォームマルチプレイヤー",
+      "Steam実績",
+      "Steamトレーディングカード",
+      "Steamワークショップ",
+      "Steamクラウド",
+      "レベル編集可能",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-10T09:09:05Z",
+    "genres": [
+      "アクション",
+      "シミュレーション",
+      "ストラテジー"
+    ],
+    "jp_support": true,
+    "name": "Men of War II",
+    "review_count": 5669
+  },
   "1128920": {
     "categories": [
       "シングルプレイヤー",
@@ -6003,6 +6047,29 @@
     "jp_support": false,
     "name": "Rainbow Pixel - Color by Number",
     "review_count": null
+  },
+  "1148760": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "フルコントローラサポート",
+      "Steamトレーディングカード",
+      "DUALSHOCKコントローラーサポート",
+      "DUALSHOCKコントローラーサポート",
+      "DualSenseコントローラーサポート",
+      "DualSenseコントローラーサポート",
+      "Steamクラウド",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-10T09:09:05Z",
+    "genres": [
+      "インディー",
+      "RPG",
+      "シミュレーション"
+    ],
+    "jp_support": false,
+    "name": "I Was a Teenage Exocolonist",
+    "review_count": 4561
   },
   "1149440": {
     "categories": [
@@ -10296,6 +10363,22 @@
     "name": "Overcooked! All You Can Eat",
     "review_count": 5652
   },
+  "1243850": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "フルコントローラサポート",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-10T09:09:05Z",
+    "genres": [
+      "アドベンチャー",
+      "インディー"
+    ],
+    "jp_support": false,
+    "name": "This Bed We Made",
+    "review_count": 3290
+  },
   "1244090": {
     "categories": [
       "シングルプレイヤー",
@@ -13927,6 +14010,26 @@
     "name": "Last Room",
     "review_count": 1053
   },
+  "1334730": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "フルコントローラサポート",
+      "Steamトレーディングカード",
+      "DUALSHOCKコントローラーサポート",
+      "DualSenseコントローラーサポート",
+      "Steamクラウド",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-10T09:09:05Z",
+    "genres": [
+      "アクション",
+      "インディー"
+    ],
+    "jp_support": true,
+    "name": "Dread Templar",
+    "review_count": 1107
+  },
   "1335530": {
     "categories": [
       "シングルプレイヤー",
@@ -15260,6 +15363,26 @@
     "jp_support": false,
     "name": "Star Puzzle",
     "review_count": null
+  },
+  "1371690": {
+    "categories": [
+      "シングルプレイヤー",
+      "マルチプレイヤー",
+      "協力プレイ",
+      "オンライン協力プレイ",
+      "フルコントローラサポート",
+      "Steamクラウド",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-10T09:09:05Z",
+    "genres": [
+      "アクション",
+      "アドベンチャー",
+      "RPG"
+    ],
+    "jp_support": true,
+    "name": "GRAVEN",
+    "review_count": 1076
   },
   "1371720": {
     "categories": [
@@ -29119,6 +29242,23 @@
     "name": "Microcivilization",
     "review_count": 1430
   },
+  "1823930": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "フルコントローラサポート",
+      "Steamトレーディングカード",
+      "Steamクラウド",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-10T09:09:05Z",
+    "genres": [
+      "アドベンチャー"
+    ],
+    "jp_support": true,
+    "name": "Wavetale",
+    "review_count": 2680
+  },
   "1823950": {
     "categories": [
       "シングルプレイヤー",
@@ -32707,6 +32847,31 @@
     "jp_support": false,
     "name": "Riddle of the mask",
     "review_count": null
+  },
+  "1943950": {
+    "categories": [
+      "シングルプレイヤー",
+      "マルチプレイヤー",
+      "協力プレイ",
+      "オンライン協力プレイ",
+      "Steam実績",
+      "カメラの快適性",
+      "カスタム音量調整",
+      "難易度の調整",
+      "時間制限付き入力なしでプレイ可能",
+      "ステレオサウンド",
+      "部分的コントローラサポート",
+      "Steamクラウド",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-10T09:09:05Z",
+    "genres": [
+      "アクション",
+      "インディー"
+    ],
+    "jp_support": true,
+    "name": "Escape the Backrooms",
+    "review_count": 142945
   },
   "1944430": {
     "categories": [
@@ -36327,6 +36492,27 @@
     "name": "Soulstone Survivors",
     "review_count": 25699
   },
+  "2066520": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "フルコントローラサポート",
+      "DUALSHOCKコントローラーサポート",
+      "DUALSHOCKコントローラーサポート",
+      "DualSenseコントローラーサポート",
+      "DualSenseコントローラーサポート",
+      "Steamクラウド",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-10T09:09:05Z",
+    "genres": [
+      "カジュアル",
+      "シミュレーション"
+    ],
+    "jp_support": true,
+    "name": "Ritual of Raven",
+    "review_count": 334
+  },
   "2067030": {
     "categories": [
       "シングルプレイヤー",
@@ -37550,6 +37736,27 @@
     "jp_support": true,
     "name": "Enotria: The Last Song",
     "review_count": 2184
+  },
+  "2103140": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "フルコントローラサポート",
+      "DUALSHOCKコントローラーサポート",
+      "DUALSHOCKコントローラーサポート",
+      "Steamクラウド",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-10T09:09:05Z",
+    "genres": [
+      "アクション",
+      "アドベンチャー",
+      "インディー",
+      "RPG"
+    ],
+    "jp_support": true,
+    "name": "マジッククラフト Magicraft",
+    "review_count": 15346
   },
   "2103470": {
     "categories": [
@@ -52120,6 +52327,29 @@
     "name": "Supermarket Simulator",
     "review_count": 79302
   },
+  "2671230": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "フルコントローラサポート",
+      "カメラの快適性",
+      "カスタム音量調整",
+      "キーボードのみのオプション",
+      "時間制限付き入力なしでプレイ可能",
+      "DUALSHOCKコントローラーサポート",
+      "DualSenseコントローラーサポート",
+      "Steamクラウド",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-10T09:09:05Z",
+    "genres": [
+      "アクション",
+      "インディー"
+    ],
+    "jp_support": true,
+    "name": "ブレードキメラ",
+    "review_count": 1413
+  },
   "2677660": {
     "categories": [
       "シングルプレイヤー",
@@ -62293,6 +62523,34 @@
     "jp_support": true,
     "name": "Archaeology - Medieval",
     "review_count": null
+  },
+  "3215050": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "フルコントローラサポート",
+      "Steamワークショップ",
+      "カメラの快適性",
+      "色のオプション",
+      "カスタム音量調整",
+      "難易度の調整",
+      "マウスのみのオプション",
+      "時間制限付き入力なしでプレイ可能",
+      "DUALSHOCKコントローラーサポート",
+      "DualSenseコントローラーサポート",
+      "DualSenseコントローラーサポート",
+      "いつでもセーブ可能",
+      "Steamクラウド",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-10T09:09:05Z",
+    "genres": [
+      "シミュレーション",
+      "ストラテジー"
+    ],
+    "jp_support": false,
+    "name": "Surviving Mars: Relaunched",
+    "review_count": 2409
   },
   "3216500": {
     "categories": [
@@ -84623,6 +84881,29 @@
     "jp_support": false,
     "name": "Ninja Stealth 2",
     "review_count": 666
+  },
+  "586140": {
+    "categories": [
+      "シングルプレイヤー",
+      "マルチプレイヤー",
+      "PvP",
+      "オンラインPvP",
+      "共有／分割画面でのPvP",
+      "共有／分割画面",
+      "Steam実績",
+      "フルコントローラサポート",
+      "Steamトレーディングカード",
+      "Steamクラウド",
+      "Remote Play Together",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-10T09:09:05Z",
+    "genres": [
+      "アクション"
+    ],
+    "jp_support": true,
+    "name": "BlazBlue Centralfiction",
+    "review_count": 9654
   },
   "586200": {
     "categories": [

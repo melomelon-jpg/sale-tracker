@@ -1,6 +1,6 @@
 {
   "slug": "the-longing",
-  "updated_at": "2026-10-29T00:32:53Z",
+  "updated_at": "2026-12-10T09:09:05Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -219,6 +219,16 @@
     },
     {
       "date": "2026-10-26",
+      "amount": 1190,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-09",
+      "amount": 1700,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-09",
       "amount": 1190,
       "shop": "Steam"
     }

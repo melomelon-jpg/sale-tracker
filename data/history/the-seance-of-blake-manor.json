@@ -1,6 +1,6 @@
 {
   "slug": "the-seance-of-blake-manor",
-  "updated_at": "2026-11-07T00:33:16Z",
+  "updated_at": "2026-12-10T09:09:05Z",
   "history": [
     {
       "date": "2025-10-27",
@@ -114,6 +114,16 @@
     },
     {
       "date": "2026-10-26",
+      "amount": 1610,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-09",
+      "amount": 2300,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-09",
       "amount": 1610,
       "shop": "Steam"
     }

@@ -1,6 +1,6 @@
 {
   "slug": "gods-trigger",
-  "updated_at": "2026-10-18T22:41:53Z",
+  "updated_at": "2026-12-10T09:09:05Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -185,6 +185,16 @@
     {
       "date": "2026-10-18",
       "amount": 231,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-01",
+      "amount": 1540,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-09",
+      "amount": 154,
       "shop": "Steam"
     }
   ]

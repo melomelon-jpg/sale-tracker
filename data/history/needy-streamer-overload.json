@@ -1,6 +1,6 @@
 {
   "slug": "needy-streamer-overload",
-  "updated_at": "2026-10-28T00:11:45Z",
+  "updated_at": "2026-12-10T09:09:05Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -164,6 +164,16 @@
     },
     {
       "date": "2026-10-26",
+      "amount": 571,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-09",
+      "amount": 1680,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-09",
       "amount": 571,
       "shop": "Steam"
     }

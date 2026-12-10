@@ -1,6 +1,6 @@
 {
   "slug": "the-king-is-watching",
-  "updated_at": "2026-09-23T23:23:25Z",
+  "updated_at": "2026-12-10T09:09:05Z",
   "history": [
     {
       "date": "2025-07-21",
@@ -125,6 +125,26 @@
     {
       "date": "2026-09-13",
       "amount": 1105,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-09-27",
+      "amount": 1700,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-02",
+      "amount": 1020,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-08",
+      "amount": 1700,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-09",
+      "amount": 850,
       "shop": "Steam"
     }
   ]

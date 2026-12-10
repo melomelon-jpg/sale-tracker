@@ -1,0 +1,111 @@
+{
+  "slug": "ritual-of-raven",
+  "updated_at": "2026-12-10T09:09:05Z",
+  "history": [
+    {
+      "date": "2025-07-24",
+      "amount": 1980,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-08-14",
+      "amount": 2200,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-09-15",
+      "amount": 1760,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-10-06",
+      "amount": 2200,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-11-17",
+      "amount": 1430,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-12-01",
+      "amount": 2200,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-12-18",
+      "amount": 1100,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-01-19",
+      "amount": 2200,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-03-01",
+      "amount": 1100,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-03-15",
+      "amount": 2200,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-03-19",
+      "amount": 1100,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-03-26",
+      "amount": 2200,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-04-20",
+      "amount": 1100,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-05-04",
+      "amount": 2200,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-06-11",
+      "amount": 880,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-07-09",
+      "amount": 2200,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-07-27",
+      "amount": 880,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-08-10",
+      "amount": 2200,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-01",
+      "amount": 880,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-22",
+      "amount": 2200,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-09",
+      "amount": 550,
+      "shop": "Steam"
+    }
+  ]
+}

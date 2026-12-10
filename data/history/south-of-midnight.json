@@ -1,6 +1,6 @@
 {
   "slug": "south-of-midnight",
-  "updated_at": "2026-12-03T20:49:11Z",
+  "updated_at": "2026-12-10T09:09:05Z",
   "history": [
     {
       "date": "2025-01-23",
@@ -54,12 +54,12 @@
     },
     {
       "date": "2025-09-24",
-      "amount": 5280,
+      "amount": 4042,
       "shop": "Steam"
     },
     {
       "date": "2025-09-24",
-      "amount": 4042,
+      "amount": 5280,
       "shop": "Steam"
     },
     {
@@ -175,6 +175,16 @@
     {
       "date": "2026-11-09",
       "amount": 4400,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-09",
+      "amount": 3773,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-09",
+      "amount": 3080,
       "shop": "Steam"
     }
   ]

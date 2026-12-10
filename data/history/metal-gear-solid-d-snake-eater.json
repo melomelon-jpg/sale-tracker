@@ -1,6 +1,6 @@
 {
   "slug": "metal-gear-solid-d-snake-eater",
-  "updated_at": "2026-12-09T05:15:41Z",
+  "updated_at": "2026-12-10T09:09:05Z",
   "history": [
     {
       "date": "2025-02-13",
@@ -95,6 +95,11 @@
     {
       "date": "2026-11-25",
       "amount": 2970,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-09",
+      "amount": 4950,
       "shop": "Steam"
     }
   ]

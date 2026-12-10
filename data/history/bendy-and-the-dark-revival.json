@@ -1,6 +1,6 @@
 {
   "slug": "bendy-and-the-dark-revival",
-  "updated_at": "2026-10-29T00:32:53Z",
+  "updated_at": "2026-12-10T09:09:05Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -190,6 +190,16 @@
     {
       "date": "2026-10-19",
       "amount": 230,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-02",
+      "amount": 2300,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-03",
+      "amount": 690,
       "shop": "Steam"
     }
   ]

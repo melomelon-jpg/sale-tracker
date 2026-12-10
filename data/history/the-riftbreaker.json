@@ -1,6 +1,6 @@
 {
   "slug": "the-riftbreaker",
-  "updated_at": "2026-11-08T00:07:53Z",
+  "updated_at": "2026-12-10T09:09:05Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -170,6 +170,16 @@
     {
       "date": "2026-10-29",
       "amount": 1122,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-09",
+      "amount": 3400,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-09",
+      "amount": 850,
       "shop": "Steam"
     }
   ]
