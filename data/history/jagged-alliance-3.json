@@ -1,6 +1,6 @@
 {
   "slug": "jagged-alliance-3",
-  "updated_at": "2026-10-06T01:37:42Z",
+  "updated_at": "2026-12-11T10:45:13Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -160,6 +160,26 @@
     {
       "date": "2026-09-24",
       "amount": 583,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-08",
+      "amount": 5830,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-02",
+      "amount": 1457,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-09",
+      "amount": 5830,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-10",
+      "amount": 1166,
       "shop": "Steam"
     }
   ]

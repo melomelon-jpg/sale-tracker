@@ -369,6 +369,23 @@
     "name": "Into the Radius VR",
     "review_count": 9691
   },
+  "1013140": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "フルコントローラサポート",
+      "Steamトレーディングカード",
+      "Steamクラウド",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-11T10:45:13Z",
+    "genres": [
+      "アクション"
+    ],
+    "jp_support": true,
+    "name": "Outcast - A New Beginning",
+    "review_count": 1261
+  },
   "10150": {
     "categories": [
       "シングルプレイヤー",
@@ -11109,6 +11126,29 @@
     "jp_support": false,
     "name": "The Pale Beyond",
     "review_count": 1907
+  },
+  "1266700": {
+    "categories": [
+      "シングルプレイヤー",
+      "マルチプレイヤー",
+      "協力プレイ",
+      "共有／分割画面での協力プレイ",
+      "共有／分割画面",
+      "Steam実績",
+      "フルコントローラサポート",
+      "Steamトレーディングカード",
+      "Steamクラウド",
+      "Remote Play Together",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-11T10:45:13Z",
+    "genres": [
+      "アクション",
+      "アドベンチャー"
+    ],
+    "jp_support": true,
+    "name": "Destroy All Humans! 2 - Reprobed",
+    "review_count": 2322
   },
   "1266820": {
     "categories": [
@@ -42546,6 +42586,34 @@
     "name": "「蟻の帝国――Empire of the Ants」",
     "review_count": 927
   },
+  "2288340": {
+    "categories": [
+      "シングルプレイヤー",
+      "マルチプレイヤー",
+      "PvP",
+      "オンラインPvP",
+      "協力プレイ",
+      "オンライン協力プレイ",
+      "クロスプラットフォームマルチプレイヤー",
+      "Steam実績",
+      "フルコントローラサポート",
+      "Steamトレーディングカード",
+      "アプリ内購入",
+      "DUALSHOCKコントローラーサポート",
+      "DualSenseコントローラーサポート",
+      "DualSenseコントローラーサポート",
+      "Steamクラウド",
+      "HDR使用可能",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-11T10:45:13Z",
+    "genres": [
+      "アクション"
+    ],
+    "jp_support": true,
+    "name": "ACE COMBAT 8: WINGS OF THEVE",
+    "review_count": 25510
+  },
   "2288350": {
     "categories": [
       "シングルプレイヤー",
@@ -49303,6 +49371,31 @@
     "jp_support": true,
     "name": "Gears of War: Reloaded",
     "review_count": 3441
+  },
+  "2523770": {
+    "categories": [
+      "シングルプレイヤー",
+      "マルチプレイヤー",
+      "協力プレイ",
+      "オンライン協力プレイ",
+      "共有／分割画面での協力プレイ",
+      "共有／分割画面",
+      "Steam実績",
+      "フルコントローラサポート",
+      "ゲームパッド推奨",
+      "DualSenseコントローラーサポート",
+      "Steamクラウド",
+      "Remote Play Together",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-11T10:45:13Z",
+    "genres": [
+      "アクション",
+      "RPG"
+    ],
+    "jp_support": false,
+    "name": "The Lord of the Rings: War in the North™ - Legacy Edition",
+    "review_count": 2320
   },
   "252410": {
     "categories": [
@@ -74298,6 +74391,26 @@
     "name": "Forts",
     "review_count": 21385
   },
+  "411300": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "フルコントローラサポート",
+      "Steamトレーディングカード",
+      "Steamクラウド",
+      "テレビでRemote Play",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-11T10:45:13Z",
+    "genres": [
+      "アクション",
+      "アドベンチャー",
+      "RPG"
+    ],
+    "jp_support": false,
+    "name": "ELEX",
+    "review_count": 12481
+  },
   "4113460": {
     "categories": [
       "シングルプレイヤー",
@@ -75364,6 +75477,25 @@
     "jp_support": true,
     "name": "Project Highrise",
     "review_count": 3901
+  },
+  "423620": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "Steamトレーディングカード",
+      "Steamクラウド",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-11T10:45:13Z",
+    "genres": [
+      "アクション",
+      "インディー",
+      "RPG",
+      "ストラテジー"
+    ],
+    "jp_support": false,
+    "name": "HERO DEFENSE",
+    "review_count": 488
   },
   "424370": {
     "categories": [
@@ -81049,6 +81181,20 @@
     "name": "911 Operator",
     "review_count": 14405
   },
+  "5036570": {
+    "categories": [
+      "シングルプレイヤー",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-11T10:45:13Z",
+    "genres": [
+      "カジュアル",
+      "インディー"
+    ],
+    "jp_support": false,
+    "name": "Jester Trump 2: King's Revenge",
+    "review_count": null
+  },
   "5038210": {
     "categories": [
       "シングルプレイヤー",
@@ -86450,6 +86596,25 @@
     "jp_support": false,
     "name": "The Jackbox Party Pack 4",
     "review_count": 2476
+  },
+  "610370": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "フルコントローラサポート",
+      "Steamトレーディングカード",
+      "DUALSHOCKコントローラーサポート",
+      "Steamクラウド",
+      "テレビでRemote Play",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-11T10:45:13Z",
+    "genres": [
+      "ストラテジー"
+    ],
+    "jp_support": true,
+    "name": "Desperados III",
+    "review_count": 12018
   },
   "610710": {
     "categories": [
@@ -100129,6 +100294,24 @@
     "jp_support": true,
     "name": "ONINAKI",
     "review_count": 335
+  },
+  "987840": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "フルコントローラサポート",
+      "Steamトレーディングカード",
+      "Steamクラウド",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-11T10:45:13Z",
+    "genres": [
+      "RPG",
+      "ストラテジー"
+    ],
+    "jp_support": true,
+    "name": "Expeditions: Rome",
+    "review_count": 5250
   },
   "989440": {
     "categories": [

@@ -1,6 +1,6 @@
 {
   "slug": "the-legend-of-heroes-trails-in-the-sky-second-chapter",
-  "updated_at": "2026-12-04T10:29:22Z",
+  "updated_at": "2026-12-11T10:45:13Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -140,6 +140,11 @@
     {
       "date": "2026-11-24",
       "amount": 2587,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-08",
+      "amount": 3980,
       "shop": "Steam"
     }
   ]

@@ -1,6 +1,6 @@
 {
   "slug": "disney-epic-mickey-rebrushed",
-  "updated_at": "2026-09-30T00:01:06Z",
+  "updated_at": "2026-12-11T10:45:13Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -165,6 +165,16 @@
     {
       "date": "2026-09-24",
       "amount": 2068,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-08",
+      "amount": 5170,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-10",
+      "amount": 1706,
       "shop": "Steam"
     }
   ]

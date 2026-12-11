@@ -1,6 +1,6 @@
 {
   "slug": "the-witcher-enhanced-edition-directors-cut",
-  "updated_at": "2026-12-10T09:09:05Z",
+  "updated_at": "2026-12-11T10:45:13Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -180,6 +180,11 @@
     {
       "date": "2026-11-27",
       "amount": 149,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-11",
+      "amount": 999,
       "shop": "Steam"
     }
   ]

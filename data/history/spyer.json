@@ -1,6 +1,6 @@
 {
   "slug": "spyer",
-  "updated_at": "2026-11-09T00:25:15Z",
+  "updated_at": "2026-12-11T10:45:13Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -219,6 +219,16 @@
     },
     {
       "date": "2026-10-26",
+      "amount": 130,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-09",
+      "amount": 2600,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-09",
       "amount": 130,
       "shop": "Steam"
     }

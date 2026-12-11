@@ -1,0 +1,251 @@
+{
+  "slug": "hero-defense",
+  "updated_at": "2026-12-11T10:45:13Z",
+  "history": [
+    {
+      "date": "2024-12-07",
+      "amount": 170,
+      "shop": "Steam"
+    },
+    {
+      "date": "2024-12-12",
+      "amount": 3400,
+      "shop": "Steam"
+    },
+    {
+      "date": "2024-12-19",
+      "amount": 170,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-01-02",
+      "amount": 3400,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-01-11",
+      "amount": 170,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-01-18",
+      "amount": 3400,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-02-17",
+      "amount": 408,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-03-03",
+      "amount": 3400,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-03-13",
+      "amount": 170,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-03-20",
+      "amount": 3400,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-04-02",
+      "amount": 340,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-04-16",
+      "amount": 3400,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-05-16",
+      "amount": 340,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-05-23",
+      "amount": 3400,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-06-22",
+      "amount": 170,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-07-10",
+      "amount": 3400,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-07-26",
+      "amount": 170,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-08-09",
+      "amount": 3400,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-09-08",
+      "amount": 170,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-09-12",
+      "amount": 3400,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-09-29",
+      "amount": 170,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-10-06",
+      "amount": 3400,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-10-12",
+      "amount": 170,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-10-26",
+      "amount": 3400,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-11-25",
+      "amount": 340,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-12-09",
+      "amount": 3400,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-12-18",
+      "amount": 340,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-01-05",
+      "amount": 3400,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-01-08",
+      "amount": 340,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-01-22",
+      "amount": 3400,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-03-09",
+      "amount": 238,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-03-16",
+      "amount": 3400,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-03-19",
+      "amount": 238,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-03-26",
+      "amount": 3400,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-04-21",
+      "amount": 340,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-05-05",
+      "amount": 3400,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-06-04",
+      "amount": 340,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-06-18",
+      "amount": 3400,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-06-25",
+      "amount": 340,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-07-09",
+      "amount": 3400,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-07-18",
+      "amount": 340,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-08-01",
+      "amount": 3400,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-08-31",
+      "amount": 340,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-09-14",
+      "amount": 3400,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-01",
+      "amount": 340,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-08",
+      "amount": 3400,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-19",
+      "amount": 340,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-02",
+      "amount": 3400,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-02",
+      "amount": 170,
+      "shop": "Steam"
+    }
+  ]
+}

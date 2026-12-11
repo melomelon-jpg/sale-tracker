@@ -1,6 +1,6 @@
 {
   "slug": "battle-chasers-nightwar",
-  "updated_at": "2026-09-15T21:06:14Z",
+  "updated_at": "2026-12-11T10:45:13Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -150,6 +150,26 @@
     {
       "date": "2026-09-14",
       "amount": 596,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-09-21",
+      "amount": 2980,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-01",
+      "amount": 596,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-08",
+      "amount": 2980,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-10",
+      "amount": 745,
       "shop": "Steam"
     }
   ]

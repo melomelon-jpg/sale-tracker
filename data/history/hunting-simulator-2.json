@@ -1,6 +1,6 @@
 {
   "slug": "hunting-simulator-2",
-  "updated_at": "2026-09-22T23:24:47Z",
+  "updated_at": "2026-12-11T10:45:13Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -170,6 +170,31 @@
     {
       "date": "2026-09-09",
       "amount": 237,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-09-23",
+      "amount": 4750,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-01",
+      "amount": 475,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-08",
+      "amount": 4750,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-12",
+      "amount": 2600,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-05",
+      "amount": 130,
       "shop": "Steam"
     }
   ]

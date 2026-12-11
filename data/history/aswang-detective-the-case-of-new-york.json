@@ -1,6 +1,6 @@
 {
   "slug": "aswang-detective-the-case-of-new-york",
-  "updated_at": "2026-10-14T00:03:47Z",
+  "updated_at": "2026-12-11T10:45:13Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -204,6 +204,16 @@
     },
     {
       "date": "2026-10-12",
+      "amount": 117,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-19",
+      "amount": 2350,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-07",
       "amount": 117,
       "shop": "Steam"
     }

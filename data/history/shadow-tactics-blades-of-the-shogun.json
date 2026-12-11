@@ -1,6 +1,6 @@
 {
   "slug": "shadow-tactics-blades-of-the-shogun",
-  "updated_at": "2026-12-07T02:12:00Z",
+  "updated_at": "2026-12-11T10:45:13Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -225,6 +225,11 @@
     {
       "date": "2026-11-25",
       "amount": 540,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-09",
+      "amount": 5400,
       "shop": "Steam"
     }
   ]

@@ -1,6 +1,6 @@
 {
   "slug": "tales-of-arise-beyond-the-dawn-edition",
-  "updated_at": "2026-11-05T01:14:23Z",
+  "updated_at": "2026-12-11T10:45:13Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -155,6 +155,16 @@
     {
       "date": "2026-10-22",
       "amount": 2772,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-05",
+      "amount": 6930,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-10",
+      "amount": 1940,
       "shop": "Steam"
     }
   ]

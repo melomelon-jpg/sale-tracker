@@ -1,6 +1,6 @@
 {
   "slug": "the-hidden-ghost",
-  "updated_at": "2026-11-02T00:07:28Z",
+  "updated_at": "2026-12-11T10:45:13Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -229,6 +229,16 @@
     },
     {
       "date": "2026-10-19",
+      "amount": 545,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-02",
+      "amount": 10900,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-02",
       "amount": 545,
       "shop": "Steam"
     }

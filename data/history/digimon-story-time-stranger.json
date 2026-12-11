@@ -1,6 +1,6 @@
 {
   "slug": "digimon-story-time-stranger",
-  "updated_at": "2026-12-10T09:09:05Z",
+  "updated_at": "2026-12-11T10:45:13Z",
   "history": [
     {
       "date": "2025-06-19",
@@ -95,6 +95,11 @@
     {
       "date": "2026-11-05",
       "amount": 8910,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-10",
+      "amount": 4455,
       "shop": "Steam"
     }
   ]

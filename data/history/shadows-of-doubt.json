@@ -1,6 +1,6 @@
 {
   "slug": "shadows-of-doubt",
-  "updated_at": "2026-12-10T09:09:05Z",
+  "updated_at": "2026-12-11T10:45:13Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -190,6 +190,11 @@
     {
       "date": "2026-11-26",
       "amount": 1400,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-10",
+      "amount": 2800,
       "shop": "Steam"
     }
   ]

@@ -1,6 +1,6 @@
 {
   "slug": "titan-quest-ii",
-  "updated_at": "2026-12-08T06:57:22Z",
+  "updated_at": "2026-12-11T10:45:13Z",
   "history": [
     {
       "date": "2025-08-01",
@@ -110,6 +110,11 @@
     {
       "date": "2026-11-06",
       "amount": 5650,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-10",
+      "amount": 3729,
       "shop": "Steam"
     }
   ]

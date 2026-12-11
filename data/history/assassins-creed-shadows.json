@@ -1,6 +1,6 @@
 {
   "slug": "assassins-creed-shadows",
-  "updated_at": "2026-12-10T09:09:05Z",
+  "updated_at": "2026-12-11T10:45:13Z",
   "history": [
     {
       "date": "2025-01-23",
@@ -125,6 +125,11 @@
     {
       "date": "2026-11-10",
       "amount": 9790,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-10",
+      "amount": 3916,
       "shop": "Steam"
     }
   ]

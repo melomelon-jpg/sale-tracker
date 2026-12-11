@@ -1,6 +1,6 @@
 {
   "slug": "legacy-of-kain-soul-reaver-1-and-2-remastered",
-  "updated_at": "2026-11-02T00:07:28Z",
+  "updated_at": "2026-12-11T10:45:13Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -145,6 +145,16 @@
     {
       "date": "2026-10-26",
       "amount": 1530,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-02",
+      "amount": 3400,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-10",
+      "amount": 850,
       "shop": "Steam"
     }
   ]

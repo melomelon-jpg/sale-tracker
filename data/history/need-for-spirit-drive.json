@@ -1,6 +1,6 @@
 {
   "slug": "need-for-spirit-drive",
-  "updated_at": "2026-11-02T00:07:28Z",
+  "updated_at": "2026-12-11T10:45:13Z",
   "history": [
     {
       "date": "2025-03-22",
@@ -69,6 +69,16 @@
     },
     {
       "date": "2026-10-19",
+      "amount": 154,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-02",
+      "amount": 2570,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-02",
       "amount": 154,
       "shop": "Steam"
     }

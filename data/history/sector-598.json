@@ -1,6 +1,6 @@
 {
   "slug": "sector-598",
-  "updated_at": "2026-10-14T00:03:47Z",
+  "updated_at": "2026-12-11T10:45:13Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -199,6 +199,16 @@
     },
     {
       "date": "2026-10-12",
+      "amount": 77,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-19",
+      "amount": 1550,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-07",
       "amount": 77,
       "shop": "Steam"
     }
