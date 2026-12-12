@@ -1,6 +1,6 @@
 {
   "slug": "roots-of-pacha",
-  "updated_at": "2026-10-22T23:48:30Z",
+  "updated_at": "2026-12-12T10:51:25Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -210,6 +210,16 @@
     {
       "date": "2026-10-22",
       "amount": 1680,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-05",
+      "amount": 2800,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-11",
+      "amount": 1260,
       "shop": "Steam"
     }
   ]

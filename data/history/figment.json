@@ -1,6 +1,6 @@
 {
   "slug": "figment",
-  "updated_at": "2026-12-05T02:44:10Z",
+  "updated_at": "2026-12-12T10:51:25Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -250,6 +250,11 @@
     {
       "date": "2026-11-23",
       "amount": 396,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-07",
+      "amount": 1980,
       "shop": "Steam"
     }
   ]

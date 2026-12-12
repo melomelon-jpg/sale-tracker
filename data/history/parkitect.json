@@ -1,6 +1,6 @@
 {
   "slug": "parkitect",
-  "updated_at": "2026-12-05T02:44:10Z",
+  "updated_at": "2026-12-12T10:51:25Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -185,6 +185,11 @@
     {
       "date": "2026-11-29",
       "amount": 850,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-06",
+      "amount": 3400,
       "shop": "Steam"
     }
   ]

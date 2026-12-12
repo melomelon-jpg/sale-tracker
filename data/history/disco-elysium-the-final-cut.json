@@ -1,6 +1,6 @@
 {
   "slug": "disco-elysium-the-final-cut",
-  "updated_at": "2026-12-11T10:45:13Z",
+  "updated_at": "2026-12-12T10:51:25Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -210,6 +210,11 @@
     {
       "date": "2026-11-27",
       "amount": 1150,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-11",
+      "amount": 4600,
       "shop": "Steam"
     }
   ]

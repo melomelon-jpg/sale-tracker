@@ -1,6 +1,6 @@
 {
   "slug": "esoteric-ebb",
-  "updated_at": "2026-12-07T02:12:00Z",
+  "updated_at": "2026-12-12T10:51:25Z",
   "history": [
     {
       "date": "2026-03-03",
@@ -65,6 +65,11 @@
     {
       "date": "2026-11-23",
       "amount": 1792,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-07",
+      "amount": 2800,
       "shop": "Steam"
     }
   ]

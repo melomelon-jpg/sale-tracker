@@ -1,6 +1,6 @@
 {
   "slug": "bloodstained-ritual-of-the-night",
-  "updated_at": "2026-12-10T09:09:05Z",
+  "updated_at": "2026-12-12T10:51:25Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -155,6 +155,11 @@
     {
       "date": "2026-11-02",
       "amount": 5480,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-10",
+      "amount": 1370,
       "shop": "Steam"
     }
   ]

@@ -1,6 +1,6 @@
 {
   "slug": "gang-beasts",
-  "updated_at": "2026-12-05T02:44:10Z",
+  "updated_at": "2026-12-12T10:51:25Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -195,6 +195,11 @@
     {
       "date": "2026-11-21",
       "amount": 920,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-05",
+      "amount": 2300,
       "shop": "Steam"
     }
   ]

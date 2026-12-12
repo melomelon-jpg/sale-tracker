@@ -1,6 +1,6 @@
 {
   "slug": "darksiders-ii-deathinitive-edition",
-  "updated_at": "2026-12-06T01:59:42Z",
+  "updated_at": "2026-12-12T10:51:25Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -165,6 +165,11 @@
     {
       "date": "2026-11-09",
       "amount": 2980,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-10",
+      "amount": 447,
       "shop": "Steam"
     }
   ]

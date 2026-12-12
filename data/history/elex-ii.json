@@ -1,6 +1,6 @@
 {
   "slug": "elex-ii",
-  "updated_at": "2026-09-29T00:46:29Z",
+  "updated_at": "2026-12-12T10:51:25Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -169,6 +169,16 @@
     },
     {
       "date": "2026-09-24",
+      "amount": 1637,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-08",
+      "amount": 6550,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-10",
       "amount": 1637,
       "shop": "Steam"
     }

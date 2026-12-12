@@ -1,0 +1,61 @@
+{
+  "slug": "tides-of-tomorrow",
+  "updated_at": "2026-12-12T10:51:25Z",
+  "history": [
+    {
+      "date": "2026-04-22",
+      "amount": 3511,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-05-06",
+      "amount": 4389,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-06-18",
+      "amount": 3511,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-07-09",
+      "amount": 4389,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-08-10",
+      "amount": 3511,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-08-17",
+      "amount": 4389,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-09-24",
+      "amount": 2896,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-08",
+      "amount": 4389,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-02",
+      "amount": 2896,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-09",
+      "amount": 4389,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-10",
+      "amount": 2194,
+      "shop": "Steam"
+    }
+  ]
+}
