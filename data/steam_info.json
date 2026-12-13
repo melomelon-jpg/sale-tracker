@@ -13202,6 +13202,27 @@
     "name": "Bears In Space",
     "review_count": 478
   },
+  "1309710": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "フルコントローラサポート",
+      "ゲームパッド推奨",
+      "DualSenseコントローラーサポート",
+      "DualSenseコントローラーサポート",
+      "Steamクラウド",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-13T08:57:43Z",
+    "genres": [
+      "アドベンチャー",
+      "RPG",
+      "ストラテジー"
+    ],
+    "jp_support": true,
+    "name": "The Stone of Madness",
+    "review_count": 205
+  },
   "1309950": {
     "categories": [
       "シングルプレイヤー",
@@ -61658,6 +61679,26 @@
     "jp_support": false,
     "name": "Conarium",
     "review_count": 1910
+  },
+  "3138780": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "DUALSHOCKコントローラーサポート",
+      "DUALSHOCKコントローラーサポート",
+      "DualSenseコントローラーサポート",
+      "DualSenseコントローラーサポート",
+      "部分的コントローラサポート",
+      "Steamクラウド",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-13T08:57:43Z",
+    "genres": [
+      "シミュレーション"
+    ],
+    "jp_support": true,
+    "name": "Do No Harm",
+    "review_count": 923
   },
   "314160": {
     "categories": [

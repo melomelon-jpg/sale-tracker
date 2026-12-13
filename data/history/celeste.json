@@ -1,6 +1,6 @@
 {
   "slug": "celeste",
-  "updated_at": "2026-12-06T01:59:42Z",
+  "updated_at": "2026-12-13T08:57:43Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -190,6 +190,11 @@
     {
       "date": "2026-11-23",
       "amount": 575,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-07",
+      "amount": 2300,
       "shop": "Steam"
     }
   ]
