@@ -1,6 +1,6 @@
 {
   "slug": "enclave",
-  "updated_at": "2026-12-07T02:12:00Z",
+  "updated_at": "2026-12-14T09:17:34Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -215,6 +215,11 @@
     {
       "date": "2026-11-01",
       "amount": 1200,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-07",
+      "amount": 600,
       "shop": "Steam"
     }
   ]

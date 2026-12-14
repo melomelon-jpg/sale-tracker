@@ -1,6 +1,6 @@
 {
   "slug": "guacamelee-super-turbo-championship-edition",
-  "updated_at": "2026-12-13T08:57:43Z",
+  "updated_at": "2026-12-14T09:17:34Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -235,6 +235,11 @@
     {
       "date": "2026-11-29",
       "amount": 475,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-13",
+      "amount": 1900,
       "shop": "Steam"
     }
   ]

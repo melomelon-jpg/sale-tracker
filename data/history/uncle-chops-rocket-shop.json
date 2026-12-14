@@ -1,6 +1,6 @@
 {
   "slug": "uncle-chops-rocket-shop",
-  "updated_at": "2026-08-19T21:55:00Z",
+  "updated_at": "2026-12-14T09:17:34Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -114,6 +114,26 @@
     },
     {
       "date": "2026-08-18",
+      "amount": 1035,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-09-01",
+      "amount": 2300,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-01",
+      "amount": 1035,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-08",
+      "amount": 2300,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-03",
       "amount": 1035,
       "shop": "Steam"
     }

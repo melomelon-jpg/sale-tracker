@@ -1,6 +1,6 @@
 {
   "slug": "melty-blood-type-lumina",
-  "updated_at": "2026-10-31T23:53:38Z",
+  "updated_at": "2026-12-14T09:17:34Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -165,6 +165,16 @@
     {
       "date": "2026-10-30",
       "amount": 2244,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-13",
+      "amount": 7480,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-13",
+      "amount": 748,
       "shop": "Steam"
     }
   ]

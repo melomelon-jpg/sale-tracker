@@ -1,6 +1,6 @@
 {
   "slug": "deponia",
-  "updated_at": "2026-12-07T02:12:00Z",
+  "updated_at": "2026-12-14T09:17:34Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -230,6 +230,11 @@
     {
       "date": "2026-11-25",
       "amount": 98,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-09",
+      "amount": 980,
       "shop": "Steam"
     }
   ]

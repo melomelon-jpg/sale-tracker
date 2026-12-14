@@ -1,6 +1,6 @@
 {
   "slug": "descenders",
-  "updated_at": "2026-09-25T23:44:47Z",
+  "updated_at": "2026-12-14T09:17:34Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -169,6 +169,26 @@
     },
     {
       "date": "2026-09-25",
+      "amount": 642,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-08",
+      "amount": 2569,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-03",
+      "amount": 642,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-13",
+      "amount": 2569,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-13",
       "amount": 642,
       "shop": "Steam"
     }

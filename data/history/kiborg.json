@@ -1,6 +1,6 @@
 {
   "slug": "kiborg",
-  "updated_at": "2026-11-12T02:04:59Z",
+  "updated_at": "2026-12-14T09:17:34Z",
   "history": [
     {
       "date": "2025-04-30",
@@ -149,6 +149,16 @@
     },
     {
       "date": "2026-10-30",
+      "amount": 1620,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-13",
+      "amount": 2700,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-13",
       "amount": 1620,
       "shop": "Steam"
     }

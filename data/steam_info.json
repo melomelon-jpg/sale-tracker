@@ -18656,6 +18656,27 @@
     "name": "Last Train Home",
     "review_count": 4595
   },
+  "1470730": {
+    "categories": [
+      "シングルプレイヤー",
+      "マルチプレイヤー",
+      "協力プレイ",
+      "共有／分割画面での協力プレイ",
+      "共有／分割画面",
+      "部分的コントローラサポート",
+      "Remote Play Together",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-14T09:17:34Z",
+    "genres": [
+      "アクション",
+      "アドベンチャー",
+      "インディー"
+    ],
+    "jp_support": false,
+    "name": "Russian Reality",
+    "review_count": null
+  },
   "1471650": {
     "categories": [
       "シングルプレイヤー",
@@ -89853,6 +89874,31 @@
     "jp_support": false,
     "name": "Zombie Waiting",
     "review_count": null
+  },
+  "681280": {
+    "categories": [
+      "シングルプレイヤー",
+      "マルチプレイヤー",
+      "PvP",
+      "オンラインPvP",
+      "Steam実績",
+      "フルコントローラサポート",
+      "Steamトレーディングカード",
+      "Steamクラウド",
+      "データ",
+      "Steamランキング",
+      "テレビでRemote Play",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-14T09:17:34Z",
+    "genres": [
+      "アクション",
+      "レース",
+      "スポーツ"
+    ],
+    "jp_support": true,
+    "name": "Descenders",
+    "review_count": 20542
   },
   "681980": {
     "categories": [
