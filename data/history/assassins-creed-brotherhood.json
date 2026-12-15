@@ -1,6 +1,6 @@
 {
   "slug": "assassins-creed-brotherhood",
-  "updated_at": "2026-11-09T00:25:15Z",
+  "updated_at": "2026-12-15T15:12:17Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -139,6 +139,16 @@
     },
     {
       "date": "2026-11-01",
+      "amount": 486,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-10",
+      "amount": 1944,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-10",
       "amount": 486,
       "shop": "Steam"
     }

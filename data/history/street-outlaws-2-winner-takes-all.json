@@ -1,6 +1,6 @@
 {
   "slug": "street-outlaws-2-winner-takes-all",
-  "updated_at": "2026-11-11T00:58:01Z",
+  "updated_at": "2026-12-15T15:12:17Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -109,6 +109,16 @@
     },
     {
       "date": "2026-10-29",
+      "amount": 257,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-11",
+      "amount": 5150,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-14",
       "amount": 257,
       "shop": "Steam"
     }

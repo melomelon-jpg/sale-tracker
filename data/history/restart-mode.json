@@ -1,6 +1,6 @@
 {
   "slug": "restart-mode",
-  "updated_at": "2026-09-18T22:57:28Z",
+  "updated_at": "2026-12-15T15:12:17Z",
   "history": [
     {
       "date": "2025-12-16",
@@ -75,6 +75,36 @@
     {
       "date": "2026-09-05",
       "amount": 96,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-09-19",
+      "amount": 1200,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-01",
+      "amount": 96,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-08",
+      "amount": 1200,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-19",
+      "amount": 96,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-02",
+      "amount": 1200,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-02",
+      "amount": 84,
       "shop": "Steam"
     }
   ]

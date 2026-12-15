@@ -1,0 +1,101 @@
+{
+  "slug": "little-rocket-lab",
+  "updated_at": "2026-12-15T15:12:17Z",
+  "history": [
+    {
+      "date": "2025-10-07",
+      "amount": 1499,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-10-21",
+      "amount": 1999,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-12-04",
+      "amount": 1499,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-01-05",
+      "amount": 1999,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-02-20",
+      "amount": 1499,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-03-06",
+      "amount": 1999,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-03-19",
+      "amount": 1399,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-03-26",
+      "amount": 1999,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-05-28",
+      "amount": 1399,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-06-07",
+      "amount": 1999,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-06-25",
+      "amount": 1299,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-07-09",
+      "amount": 1999,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-07-20",
+      "amount": 1399,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-07-27",
+      "amount": 1999,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-09-25",
+      "amount": 1299,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-08",
+      "amount": 1999,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-03",
+      "amount": 1299,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-13",
+      "amount": 1999,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-14",
+      "amount": 1199,
+      "shop": "Steam"
+    }
+  ]
+}

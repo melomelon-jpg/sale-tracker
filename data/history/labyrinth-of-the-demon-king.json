@@ -1,6 +1,6 @@
 {
   "slug": "labyrinth-of-the-demon-king",
-  "updated_at": "2026-11-08T00:07:53Z",
+  "updated_at": "2026-12-15T15:12:17Z",
   "history": [
     {
       "date": "2025-05-13",
@@ -124,6 +124,16 @@
     },
     {
       "date": "2026-10-26",
+      "amount": 1610,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-09",
+      "amount": 2300,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-14",
       "amount": 1610,
       "shop": "Steam"
     }

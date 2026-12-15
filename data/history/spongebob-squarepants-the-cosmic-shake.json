@@ -1,6 +1,6 @@
 {
   "slug": "spongebob-squarepants-the-cosmic-shake",
-  "updated_at": "2026-09-24T23:42:38Z",
+  "updated_at": "2026-12-15T15:12:17Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -169,6 +169,26 @@
     },
     {
       "date": "2026-09-24",
+      "amount": 1292,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-08",
+      "amount": 5170,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-02",
+      "amount": 1292,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-09",
+      "amount": 5170,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-10",
       "amount": 1292,
       "shop": "Steam"
     }

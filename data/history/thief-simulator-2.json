@@ -1,6 +1,6 @@
 {
   "slug": "thief-simulator-2",
-  "updated_at": "2026-10-31T23:53:38Z",
+  "updated_at": "2026-12-15T15:12:17Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -240,6 +240,16 @@
     {
       "date": "2026-10-31",
       "amount": 437,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-14",
+      "amount": 2300,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-14",
+      "amount": 414,
       "shop": "Steam"
     }
   ]

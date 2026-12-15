@@ -1,6 +1,6 @@
 {
   "slug": "amid-evil",
-  "updated_at": "2026-09-23T23:23:25Z",
+  "updated_at": "2026-12-15T15:12:17Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -130,6 +130,26 @@
     {
       "date": "2026-09-17",
       "amount": 920,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-09-24",
+      "amount": 2300,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-02",
+      "amount": 782,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-08",
+      "amount": 2300,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-14",
+      "amount": 690,
       "shop": "Steam"
     }
   ]

@@ -1,6 +1,6 @@
 {
   "slug": "distraint-deluxe-edition",
-  "updated_at": "2026-12-08T06:57:22Z",
+  "updated_at": "2026-12-15T15:12:17Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -180,6 +180,11 @@
     {
       "date": "2026-11-25",
       "amount": 92,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-09",
+      "amount": 580,
       "shop": "Steam"
     }
   ]

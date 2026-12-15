@@ -1,6 +1,6 @@
 {
   "slug": "zero-parades-for-dead-spies",
-  "updated_at": "2026-12-08T06:57:22Z",
+  "updated_at": "2026-12-15T15:12:17Z",
   "history": [
     {
       "date": "2026-05-21",
@@ -50,6 +50,11 @@
     {
       "date": "2026-11-27",
       "amount": 3984,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-11",
+      "amount": 4980,
       "shop": "Steam"
     }
   ]

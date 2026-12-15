@@ -1,6 +1,6 @@
 {
   "slug": "encodya",
-  "updated_at": "2026-10-25T22:58:32Z",
+  "updated_at": "2026-12-15T15:12:17Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -195,6 +195,16 @@
     {
       "date": "2026-10-25",
       "amount": 269,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-08",
+      "amount": 2699,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-08",
+      "amount": 161,
       "shop": "Steam"
     }
   ]

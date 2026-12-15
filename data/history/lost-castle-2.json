@@ -1,6 +1,6 @@
 {
   "slug": "lost-castle-2",
-  "updated_at": "2026-09-22T23:24:47Z",
+  "updated_at": "2026-12-15T15:12:17Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -164,6 +164,16 @@
     },
     {
       "date": "2026-09-22",
+      "amount": 1400,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-08",
+      "amount": 2000,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-14",
       "amount": 1400,
       "shop": "Steam"
     }

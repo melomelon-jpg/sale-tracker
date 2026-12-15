@@ -1,6 +1,6 @@
 {
   "slug": "control-resonant",
-  "updated_at": "2026-12-08T06:57:22Z",
+  "updated_at": "2026-12-15T15:12:17Z",
   "history": [
     {
       "date": "2026-06-02",
@@ -15,6 +15,11 @@
     {
       "date": "2026-11-10",
       "amount": 7990,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-10",
+      "amount": 6392,
       "shop": "Steam"
     }
   ]

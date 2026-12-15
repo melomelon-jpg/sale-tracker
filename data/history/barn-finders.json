@@ -1,6 +1,6 @@
 {
   "slug": "barn-finders",
-  "updated_at": "2026-10-18T22:41:53Z",
+  "updated_at": "2026-12-15T15:12:17Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -200,6 +200,16 @@
     {
       "date": "2026-10-18",
       "amount": 615,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-25",
+      "amount": 2050,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-08",
+      "amount": 717,
       "shop": "Steam"
     }
   ]

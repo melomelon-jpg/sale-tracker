@@ -1,6 +1,6 @@
 {
   "slug": "steamworld-heist",
-  "updated_at": "2026-12-08T06:57:22Z",
+  "updated_at": "2026-12-15T15:12:17Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -225,6 +225,11 @@
     {
       "date": "2026-11-29",
       "amount": 152,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-13",
+      "amount": 1520,
       "shop": "Steam"
     }
   ]

@@ -2344,6 +2344,23 @@
     "name": "UNSIGHTED",
     "review_count": 1863
   },
+  "1062160": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "Steamクラウド",
+      "レベル編集可能",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-15T15:12:17Z",
+    "genres": [
+      "インディー",
+      "シミュレーション"
+    ],
+    "jp_support": true,
+    "name": "Poly Bridge 2",
+    "review_count": 7890
+  },
   "1062340": {
     "categories": [
       "シングルプレイヤー",
@@ -8496,6 +8513,26 @@
     "name": "The Dark Pictures Anthology: Little Hope",
     "review_count": 7275
   },
+  "1194700": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "被追跡コントローラサポート",
+      "VR限定",
+      "Steamトレーディングカード",
+      "Steamクラウド",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-15T15:12:17Z",
+    "genres": [
+      "カジュアル",
+      "インディー",
+      "シミュレーション"
+    ],
+    "jp_support": true,
+    "name": "House Flipper VR",
+    "review_count": 262
+  },
   "1194810": {
     "categories": [
       "シングルプレイヤー",
@@ -11761,6 +11798,23 @@
     "jp_support": true,
     "name": "REMNANT II®",
     "review_count": 45958
+  },
+  "1282150": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "フルコントローラサポート",
+      "Steamトレーディングカード",
+      "Steamクラウド",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-15T15:12:17Z",
+    "genres": [
+      "アクション"
+    ],
+    "jp_support": true,
+    "name": "スポンジ・ボブ：ザ コズミック シェイク",
+    "review_count": 3221
   },
   "1282730": {
     "categories": [
@@ -47730,6 +47784,28 @@
     "name": "ビガングスターズ (Vegangsters)",
     "review_count": null
   },
+  "2451100": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "フルコントローラサポート",
+      "DUALSHOCKコントローラーサポート",
+      "DUALSHOCKコントローラーサポート",
+      "DualSenseコントローラーサポート",
+      "DualSenseコントローラーサポート",
+      "Steamクラウド",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-15T15:12:17Z",
+    "genres": [
+      "アドベンチャー",
+      "RPG",
+      "シミュレーション"
+    ],
+    "jp_support": true,
+    "name": "Little Rocket Lab",
+    "review_count": 1322
+  },
   "2453160": {
     "categories": [
       "シングルプレイヤー",
@@ -67558,6 +67634,22 @@
     "name": "Many Nights a Whisper",
     "review_count": 686
   },
+  "354380": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "Steamトレーディングカード",
+      "部分的コントローラサポート"
+    ],
+    "checked_at": "2026-12-15T15:12:17Z",
+    "genres": [
+      "アクション",
+      "アドベンチャー"
+    ],
+    "jp_support": true,
+    "name": "Assassin’s Creed® Chronicles: China",
+    "review_count": 3697
+  },
   "35450": {
     "categories": [
       "マルチプレイヤー",
@@ -77229,6 +77321,21 @@
     "jp_support": true,
     "name": "Pharaoh Rebirth+",
     "review_count": 330
+  },
+  "441350": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "部分的コントローラサポート",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-15T15:12:17Z",
+    "genres": [
+      "アクション"
+    ],
+    "jp_support": true,
+    "name": "Assault Suit Leynos",
+    "review_count": 195
   },
   "441380": {
     "categories": [
@@ -87485,6 +87592,25 @@
     "jp_support": false,
     "name": "TT Isle of Man: Ride on the Edge",
     "review_count": 1053
+  },
+  "626660": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "フルコントローラサポート",
+      "Steamトレーディングカード",
+      "Steamクラウド",
+      "テレビでRemote Play",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-15T15:12:17Z",
+    "genres": [
+      "アドベンチャー",
+      "インディー"
+    ],
+    "jp_support": false,
+    "name": "Flipping Death",
+    "review_count": 231
   },
   "626690": {
     "categories": [
