@@ -1,6 +1,6 @@
 {
   "slug": "nemesis-lockdown",
-  "updated_at": "2026-10-20T00:03:24Z",
+  "updated_at": "2026-12-16T09:23:47Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -164,6 +164,16 @@
     },
     {
       "date": "2026-10-19",
+      "amount": 840,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-02",
+      "amount": 2800,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-04",
       "amount": 840,
       "shop": "Steam"
     }

@@ -1,6 +1,6 @@
 {
   "slug": "layers-of-fear-2016",
-  "updated_at": "2026-12-09T05:15:41Z",
+  "updated_at": "2026-12-16T09:23:47Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -80,6 +80,11 @@
     {
       "date": "2026-11-25",
       "amount": 198,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-09",
+      "amount": 1980,
       "shop": "Steam"
     }
   ]

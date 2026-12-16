@@ -1,6 +1,6 @@
 {
   "slug": "collectors-cove",
-  "updated_at": "2026-08-19T21:55:00Z",
+  "updated_at": "2026-12-16T09:23:47Z",
   "history": [
     {
       "date": "2026-03-12",
@@ -35,6 +35,26 @@
     {
       "date": "2026-08-06",
       "amount": 1610,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-08-20",
+      "amount": 2300,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-01",
+      "amount": 1610,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-22",
+      "amount": 2300,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-03",
+      "amount": 1495,
       "shop": "Steam"
     }
   ]

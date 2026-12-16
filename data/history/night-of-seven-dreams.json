@@ -1,6 +1,6 @@
 {
   "slug": "night-of-seven-dreams",
-  "updated_at": "2026-11-09T00:25:15Z",
+  "updated_at": "2026-12-16T09:23:47Z",
   "history": [
     {
       "date": "2026-07-14",
@@ -49,6 +49,16 @@
     },
     {
       "date": "2026-10-26",
+      "amount": 102,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-09",
+      "amount": 2050,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-15",
       "amount": 102,
       "shop": "Steam"
     }

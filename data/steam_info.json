@@ -13910,6 +13910,23 @@
     "name": "SpiderHeck",
     "review_count": 3972
   },
+  "1329880": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "部分的コントローラサポート",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-16T09:23:47Z",
+    "genres": [
+      "アドベンチャー",
+      "RPG",
+      "シミュレーション"
+    ],
+    "jp_support": false,
+    "name": "Wild West Legacy",
+    "review_count": 1719
+  },
   "1330000": {
     "categories": [
       "シングルプレイヤー",
@@ -16626,6 +16643,26 @@
     "jp_support": false,
     "name": "12 Labours of Hercules XI: Painted Adventure",
     "review_count": null
+  },
+  "1403310": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "フルコントローラサポート",
+      "Steamトレーディングカード",
+      "Steamクラウド",
+      "データ",
+      "Steamランキング",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-16T09:23:47Z",
+    "genres": [
+      "カジュアル",
+      "シミュレーション"
+    ],
+    "jp_support": true,
+    "name": "ガーデン・シミュレーター",
+    "review_count": 364
   },
   "1403440": {
     "categories": [
@@ -21872,6 +21909,32 @@
     "jp_support": true,
     "name": "シチズン・スリーパー",
     "review_count": 8198
+  },
+  "1579340": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "フルコントローラサポート",
+      "Steamトレーディングカード",
+      "カスタム音量調整",
+      "難易度の調整",
+      "時間制限付き入力なしでプレイ可能",
+      "ステレオサウンド",
+      "字幕オプション",
+      "Steamクラウド",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-16T09:23:47Z",
+    "genres": [
+      "アクション",
+      "アドベンチャー",
+      "インディー",
+      "RPG",
+      "ストラテジー"
+    ],
+    "jp_support": true,
+    "name": "Survive the Fall",
+    "review_count": 611
   },
   "1579380": {
     "categories": [
@@ -27259,6 +27322,25 @@
     "name": "デモンゲイズ エクストラ",
     "review_count": 142
   },
+  "1734320": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-16T09:23:47Z",
+    "genres": [
+      "アクション",
+      "アドベンチャー",
+      "カジュアル",
+      "インディー",
+      "RPG",
+      "ストラテジー"
+    ],
+    "jp_support": true,
+    "name": "Brutal Orchestra",
+    "review_count": 1914
+  },
   "1734890": {
     "categories": [
       "シングルプレイヤー",
@@ -32081,6 +32163,36 @@
     "jp_support": false,
     "name": "FUMES",
     "review_count": 2744
+  },
+  "1920480": {
+    "categories": [
+      "シングルプレイヤー",
+      "マルチプレイヤー",
+      "協力プレイ",
+      "オンライン協力プレイ",
+      "共有／分割画面での協力プレイ",
+      "共有／分割画面",
+      "クロスプラットフォームマルチプレイヤー",
+      "Steam実績",
+      "フルコントローラサポート",
+      "ゲームパッド推奨",
+      "DUALSHOCKコントローラーサポート",
+      "DUALSHOCKコントローラーサポート",
+      "DualSenseコントローラーサポート",
+      "DualSenseコントローラーサポート",
+      "Steamクラウド",
+      "Remote Play Together",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-16T09:23:47Z",
+    "genres": [
+      "アクション",
+      "アドベンチャー",
+      "RPG"
+    ],
+    "jp_support": true,
+    "name": "熱血硬派くにおくん外伝 リバーシティガールズ2",
+    "review_count": 1575
   },
   "1920780": {
     "categories": [
@@ -50829,6 +50941,25 @@
     "name": "Hyper Light Drifter",
     "review_count": 15473
   },
+  "258520": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "フルコントローラサポート",
+      "Steamトレーディングカード",
+      "Steamクラウド",
+      "テレビでRemote Play",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-16T09:23:47Z",
+    "genres": [
+      "アドベンチャー",
+      "インディー"
+    ],
+    "jp_support": false,
+    "name": "The Vanishing of Ethan Carter",
+    "review_count": 6878
+  },
   "2585830": {
     "categories": [
       "シングルプレイヤー",
@@ -62854,6 +62985,29 @@
     "jp_support": true,
     "name": "終天教団",
     "review_count": 759
+  },
+  "3216520": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "カスタム音量調整",
+      "マウスのみのオプション",
+      "#category_playable_at_your_own_pace",
+      "時間制限付き入力なしでプレイ可能",
+      "いつでもセーブ可能",
+      "ステレオサウンド",
+      "Steamクラウド",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-16T09:23:47Z",
+    "genres": [
+      "カジュアル",
+      "インディー",
+      "シミュレーション"
+    ],
+    "jp_support": true,
+    "name": "Sandcastle  |  サンドキャッスル",
+    "review_count": 169
   },
   "3219180": {
     "categories": [
@@ -76720,6 +76874,35 @@
     "name": "Masked Shooters 2",
     "review_count": 618
   },
+  "434460": {
+    "categories": [
+      "シングルプレイヤー",
+      "マルチプレイヤー",
+      "PvP",
+      "オンラインPvP",
+      "共有／分割画面でのPvP",
+      "協力プレイ",
+      "共有／分割画面での協力プレイ",
+      "共有／分割画面",
+      "Steam実績",
+      "フルコントローラサポート",
+      "Steamトレーディングカード",
+      "Steamクラウド",
+      "Steamランキング",
+      "Remote Play Together",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-16T09:23:47Z",
+    "genres": [
+      "アクション",
+      "インディー",
+      "レース",
+      "ストラテジー"
+    ],
+    "jp_support": false,
+    "name": "Rock of Ages 2: Bigger & Boulder™",
+    "review_count": 2853
+  },
   "4345370": {
     "categories": [
       "シングルプレイヤー",
@@ -89827,6 +90010,25 @@
     "name": "We Were Here Too",
     "review_count": 8984
   },
+  "678900": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "フルコントローラサポート",
+      "Steamトレーディングカード",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-16T09:23:47Z",
+    "genres": [
+      "アドベンチャー",
+      "カジュアル",
+      "RPG",
+      "シミュレーション"
+    ],
+    "jp_support": true,
+    "name": "Farmer's Dynasty - Final Harvest Edition",
+    "review_count": 3509
+  },
   "678950": {
     "categories": [
       "シングルプレイヤー",
@@ -99719,6 +99921,22 @@
     "jp_support": false,
     "name": "The Blind Prophet",
     "review_count": 433
+  },
+  "968970": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "フルコントローラサポート",
+      "Steamトレーディングカード",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-16T09:23:47Z",
+    "genres": [
+      "シミュレーション"
+    ],
+    "jp_support": true,
+    "name": "Lumberjack's Dynasty",
+    "review_count": 2372
   },
   "969990": {
     "categories": [

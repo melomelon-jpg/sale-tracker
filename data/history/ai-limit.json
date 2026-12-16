@@ -1,6 +1,6 @@
 {
   "slug": "ai-limit",
-  "updated_at": "2026-12-09T05:15:41Z",
+  "updated_at": "2026-12-16T09:23:47Z",
   "history": [
     {
       "date": "2025-01-10",
@@ -155,6 +155,11 @@
     {
       "date": "2026-11-25",
       "amount": 3074,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-09",
+      "amount": 4730,
       "shop": "Steam"
     }
   ]

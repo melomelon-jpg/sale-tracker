@@ -1,6 +1,6 @@
 {
   "slug": "victory-heat-rally",
-  "updated_at": "2026-11-13T01:37:28Z",
+  "updated_at": "2026-12-16T09:23:47Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -199,6 +199,16 @@
     },
     {
       "date": "2026-11-01",
+      "amount": 1380,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-15",
+      "amount": 2300,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-15",
       "amount": 1380,
       "shop": "Steam"
     }

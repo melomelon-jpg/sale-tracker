@@ -1,6 +1,6 @@
 {
   "slug": "battletech",
-  "updated_at": "2026-10-31T00:17:26Z",
+  "updated_at": "2026-12-16T09:23:47Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -140,6 +140,16 @@
     {
       "date": "2026-10-26",
       "amount": 1347,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-02",
+      "amount": 5390,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-10",
+      "amount": 1078,
       "shop": "Steam"
     }
   ]
