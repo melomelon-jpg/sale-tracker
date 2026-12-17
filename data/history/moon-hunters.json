@@ -1,6 +1,6 @@
 {
   "slug": "moon-hunters",
-  "updated_at": "2026-12-10T09:09:05Z",
+  "updated_at": "2026-12-17T01:40:20Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -215,6 +215,11 @@
     {
       "date": "2026-12-07",
       "amount": 190,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-14",
+      "amount": 1900,
       "shop": "Steam"
     }
   ]

@@ -1,6 +1,6 @@
 {
   "slug": "stone-4-souls",
-  "updated_at": "2026-11-14T01:10:20Z",
+  "updated_at": "2026-12-17T01:40:20Z",
   "history": [
     {
       "date": "2025-05-17",
@@ -164,6 +164,16 @@
     },
     {
       "date": "2026-10-31",
+      "amount": 120,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-14",
+      "amount": 1200,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-14",
       "amount": 120,
       "shop": "Steam"
     }

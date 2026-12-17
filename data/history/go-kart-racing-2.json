@@ -1,6 +1,6 @@
 {
   "slug": "go-kart-racing-2",
-  "updated_at": "2026-11-04T00:59:28Z",
+  "updated_at": "2026-12-17T01:40:20Z",
   "history": [
     {
       "date": "2025-01-29",
@@ -194,6 +194,16 @@
     },
     {
       "date": "2026-10-21",
+      "amount": 119,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-04",
+      "amount": 1700,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-07",
       "amount": 119,
       "shop": "Steam"
     }

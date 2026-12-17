@@ -1,6 +1,6 @@
 {
   "slug": "cronos-the-new-dawn",
-  "updated_at": "2026-12-15T15:12:17Z",
+  "updated_at": "2026-12-17T01:40:20Z",
   "history": [
     {
       "date": "2025-07-31",
@@ -125,6 +125,11 @@
     {
       "date": "2026-12-03",
       "amount": 3590,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-16",
+      "amount": 7180,
       "shop": "Steam"
     }
   ]

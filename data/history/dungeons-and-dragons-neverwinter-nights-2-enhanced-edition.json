@@ -1,9 +1,44 @@
 {
   "slug": "dungeons-and-dragons-neverwinter-nights-2-enhanced-edition",
-  "updated_at": "2026-08-16T10:40:49Z",
+  "updated_at": "2026-12-17T01:40:20Z",
   "history": [
     {
-      "date": "2026-05-15",
+      "date": "2025-06-08",
+      "amount": 3060,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-07-15",
+      "amount": 3400,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-09-25",
+      "amount": 2550,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-10-06",
+      "amount": 3400,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-12-18",
+      "amount": 2550,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-01-05",
+      "amount": 3400,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-03-19",
+      "amount": 2550,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-03-26",
       "amount": 3400,
       "shop": "Steam"
     },
@@ -25,6 +60,31 @@
     {
       "date": "2026-07-09",
       "amount": 3400,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-09-14",
+      "amount": 1700,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-09-21",
+      "amount": 3400,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-01",
+      "amount": 1700,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-08",
+      "amount": 3400,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-10",
+      "amount": 850,
       "shop": "Steam"
     }
   ]

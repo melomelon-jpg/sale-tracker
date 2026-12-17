@@ -1,6 +1,6 @@
 {
   "slug": "fishing-star-world-tour",
-  "updated_at": "2026-09-22T23:24:47Z",
+  "updated_at": "2026-12-17T01:40:20Z",
   "history": [
     {
       "date": "2026-04-15",
@@ -30,6 +30,26 @@
     {
       "date": "2026-09-16",
       "amount": 273,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-09-23",
+      "amount": 2730,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-23",
+      "amount": 273,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-01",
+      "amount": 2730,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-16",
+      "amount": 163,
       "shop": "Steam"
     }
   ]

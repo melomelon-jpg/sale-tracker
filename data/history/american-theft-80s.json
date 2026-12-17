@@ -1,6 +1,6 @@
 {
   "slug": "american-theft-80s",
-  "updated_at": "2026-11-14T01:10:20Z",
+  "updated_at": "2026-12-17T01:40:20Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -234,6 +234,16 @@
     },
     {
       "date": "2026-10-31",
+      "amount": 184,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-14",
+      "amount": 2300,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-14",
       "amount": 184,
       "shop": "Steam"
     }

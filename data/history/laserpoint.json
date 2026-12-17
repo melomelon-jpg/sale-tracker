@@ -1,6 +1,6 @@
 {
   "slug": "laserpoint",
-  "updated_at": "2026-08-20T21:57:37Z",
+  "updated_at": "2026-12-17T01:40:20Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -195,6 +195,36 @@
     {
       "date": "2026-08-17",
       "amount": 145,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-08-24",
+      "amount": 1450,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-01",
+      "amount": 145,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-08",
+      "amount": 1450,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-02",
+      "amount": 145,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-09",
+      "amount": 1450,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-12",
+      "amount": 101,
       "shop": "Steam"
     }
   ]

@@ -1,0 +1,106 @@
+{
+  "slug": "sfera",
+  "updated_at": "2026-12-17T01:40:20Z",
+  "history": [
+    {
+      "date": "2025-07-01",
+      "amount": 800,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-07-14",
+      "amount": 1000,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-07-28",
+      "amount": 1200,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-09-29",
+      "amount": 840,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-10-06",
+      "amount": 1200,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-12-18",
+      "amount": 600,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-01-05",
+      "amount": 1200,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-04-29",
+      "amount": 600,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-05-06",
+      "amount": 1200,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-05-30",
+      "amount": 790,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-06-25",
+      "amount": 158,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-07-09",
+      "amount": 790,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-09-06",
+      "amount": 94,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-09-20",
+      "amount": 790,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-01",
+      "amount": 94,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-08",
+      "amount": 790,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-20",
+      "amount": 94,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-03",
+      "amount": 790,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-06",
+      "amount": 600,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-06",
+      "amount": 60,
+      "shop": "Steam"
+    }
+  ]
+}

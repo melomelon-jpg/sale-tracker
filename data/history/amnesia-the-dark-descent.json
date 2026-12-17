@@ -1,6 +1,6 @@
 {
   "slug": "amnesia-the-dark-descent",
-  "updated_at": "2026-12-16T09:23:47Z",
+  "updated_at": "2026-12-17T01:40:20Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -205,6 +205,11 @@
     {
       "date": "2026-12-02",
       "amount": 460,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-16",
+      "amount": 2300,
       "shop": "Steam"
     }
   ]

@@ -1,6 +1,6 @@
 {
   "slug": "vampire-crawlers-the-turbo-wildcard-from-vampire-survivors",
-  "updated_at": "2026-12-10T09:09:05Z",
+  "updated_at": "2026-12-17T01:40:20Z",
   "history": [
     {
       "date": "2026-04-21",
@@ -45,6 +45,11 @@
     {
       "date": "2026-10-25",
       "amount": 1200,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-15",
+      "amount": 960,
       "shop": "Steam"
     }
   ]

@@ -1,6 +1,6 @@
 {
   "slug": "dragon-ball-fighterz",
-  "updated_at": "2026-11-08T00:07:53Z",
+  "updated_at": "2026-12-17T01:40:20Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -179,6 +179,16 @@
     },
     {
       "date": "2026-11-05",
+      "amount": 1267,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-10",
+      "amount": 7920,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-10",
       "amount": 1267,
       "shop": "Steam"
     }

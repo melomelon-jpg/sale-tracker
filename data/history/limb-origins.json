@@ -1,6 +1,6 @@
 {
   "slug": "limb-origins",
-  "updated_at": "2026-11-10T03:05:42Z",
+  "updated_at": "2026-12-17T01:40:20Z",
   "history": [
     {
       "date": "2025-03-26",
@@ -164,6 +164,16 @@
     },
     {
       "date": "2026-11-03",
+      "amount": 119,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-10",
+      "amount": 1700,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-10",
       "amount": 119,
       "shop": "Steam"
     }

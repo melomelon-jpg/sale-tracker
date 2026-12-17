@@ -1,6 +1,6 @@
 {
   "slug": "zombie-vikings",
-  "updated_at": "2026-11-09T00:25:15Z",
+  "updated_at": "2026-12-17T01:40:20Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -214,6 +214,16 @@
     },
     {
       "date": "2026-10-26",
+      "amount": 118,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-09",
+      "amount": 1180,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-09",
       "amount": 118,
       "shop": "Steam"
     }

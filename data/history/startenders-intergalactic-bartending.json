@@ -1,6 +1,6 @@
 {
   "slug": "startenders-intergalactic-bartending",
-  "updated_at": "2026-11-09T00:25:15Z",
+  "updated_at": "2026-12-17T01:40:20Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -169,6 +169,16 @@
     },
     {
       "date": "2026-10-26",
+      "amount": 152,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-09",
+      "amount": 1520,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-09",
       "amount": 152,
       "shop": "Steam"
     }

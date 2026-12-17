@@ -1,6 +1,6 @@
 {
   "slug": "hoversteppers",
-  "updated_at": "2026-09-11T21:05:57Z",
+  "updated_at": "2026-12-17T01:40:20Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -194,6 +194,36 @@
     },
     {
       "date": "2026-09-03",
+      "amount": 108,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-09-17",
+      "amount": 1200,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-01",
+      "amount": 108,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-08",
+      "amount": 1200,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-17",
+      "amount": 108,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-31",
+      "amount": 1200,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-03",
       "amount": 108,
       "shop": "Steam"
     }

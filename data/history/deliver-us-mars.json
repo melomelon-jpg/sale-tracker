@@ -1,6 +1,6 @@
 {
   "slug": "deliver-us-mars",
-  "updated_at": "2026-09-30T00:01:06Z",
+  "updated_at": "2026-12-17T01:40:20Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -210,6 +210,16 @@
     {
       "date": "2026-09-17",
       "amount": 927,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-08",
+      "amount": 3090,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-03",
+      "amount": 772,
       "shop": "Steam"
     }
   ]

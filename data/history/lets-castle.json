@@ -1,6 +1,6 @@
 {
   "slug": "lets-castle",
-  "updated_at": "2026-08-21T21:53:09Z",
+  "updated_at": "2026-12-17T01:40:20Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -179,6 +179,36 @@
     },
     {
       "date": "2026-08-17",
+      "amount": 129,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-08-31",
+      "amount": 1299,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-01",
+      "amount": 129,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-08",
+      "amount": 1299,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-12",
+      "amount": 129,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-26",
+      "amount": 1299,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-12",
       "amount": 129,
       "shop": "Steam"
     }

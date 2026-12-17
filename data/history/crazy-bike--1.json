@@ -1,6 +1,6 @@
 {
   "slug": "crazy-bike--1",
-  "updated_at": "2026-11-05T01:14:23Z",
+  "updated_at": "2026-12-17T01:40:20Z",
   "history": [
     {
       "date": "2026-03-16",
@@ -49,6 +49,16 @@
     },
     {
       "date": "2026-10-22",
+      "amount": 140,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-05",
+      "amount": 1400,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-05",
       "amount": 140,
       "shop": "Steam"
     }

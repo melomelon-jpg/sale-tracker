@@ -1,6 +1,6 @@
 {
   "slug": "il-2-sturmovik-battle-of-stalingrad",
-  "updated_at": "2026-11-15T00:36:21Z",
+  "updated_at": "2026-12-17T01:40:20Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -199,6 +199,16 @@
     },
     {
       "date": "2026-11-01",
+      "amount": 825,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-15",
+      "amount": 5500,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-16",
       "amount": 825,
       "shop": "Steam"
     }

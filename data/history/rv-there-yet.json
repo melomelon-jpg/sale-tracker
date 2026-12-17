@@ -1,6 +1,6 @@
 {
   "slug": "rv-there-yet",
-  "updated_at": "2026-10-31T23:53:38Z",
+  "updated_at": "2026-12-17T01:40:20Z",
   "history": [
     {
       "date": "2025-10-21",
@@ -74,6 +74,16 @@
     },
     {
       "date": "2026-10-29",
+      "amount": 552,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-05",
+      "amount": 920,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-10",
       "amount": 552,
       "shop": "Steam"
     }

@@ -1249,6 +1249,24 @@
     "name": "グランディア HDリマスター",
     "review_count": 1704
   },
+  "1035110": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "フルコントローラサポート",
+      "Steamトレーディングカード",
+      "Steamクラウド",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-17T01:40:20Z",
+    "genres": [
+      "アドベンチャー",
+      "インディー"
+    ],
+    "jp_support": false,
+    "name": "Moonrise Fall",
+    "review_count": null
+  },
   "1035760": {
     "categories": [
       "シングルプレイヤー",
@@ -1388,6 +1406,29 @@
     "jp_support": true,
     "name": "Dandy Ace",
     "review_count": 1055
+  },
+  "1037910": {
+    "categories": [
+      "シングルプレイヤー",
+      "マルチプレイヤー",
+      "協力プレイ",
+      "共有／分割画面での協力プレイ",
+      "共有／分割画面",
+      "Steam実績",
+      "フルコントローラサポート",
+      "Steamクラウド",
+      "Remote Play Together",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-17T01:40:20Z",
+    "genres": [
+      "アクション",
+      "アドベンチャー",
+      "インディー"
+    ],
+    "jp_support": true,
+    "name": "Paw Paw Paw",
+    "review_count": 186
   },
   "1037930": {
     "categories": [
@@ -10524,6 +10565,30 @@
     "name": "Thrive 王冠の重み",
     "review_count": 376
   },
+  "1245480": {
+    "categories": [
+      "シングルプレイヤー",
+      "マルチプレイヤー",
+      "PvP",
+      "オンラインPvP",
+      "Steam実績",
+      "フルコントローラサポート",
+      "アプリ内購入",
+      "DUALSHOCKコントローラーサポート",
+      "DUALSHOCKコントローラーサポート",
+      "DualSenseコントローラーサポート",
+      "DualSenseコントローラーサポート",
+      "Steamクラウド",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-17T01:40:20Z",
+    "genres": [
+      "アクション"
+    ],
+    "jp_support": true,
+    "name": "SYNDUALITY Echo of Ada",
+    "review_count": 3380
+  },
   "1245560": {
     "categories": [
       "シングルプレイヤー",
@@ -10895,6 +10960,23 @@
     "jp_support": false,
     "name": "RADARjAM",
     "review_count": null
+  },
+  "1259140": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "フルコントローラサポート",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-17T01:40:20Z",
+    "genres": [
+      "アドベンチャー",
+      "カジュアル",
+      "インディー"
+    ],
+    "jp_support": false,
+    "name": "Ashina: The Red Witch",
+    "review_count": 174
   },
   "1259420": {
     "categories": [
@@ -11308,6 +11390,22 @@
     "jp_support": true,
     "name": "Starship Troopers: Extermination",
     "review_count": 29737
+  },
+  "1269500": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "Steamトレーディングカード",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-17T01:40:20Z",
+    "genres": [
+      "アドベンチャー",
+      "インディー"
+    ],
+    "jp_support": false,
+    "name": "Crowalt: Traces of the Lost Colony",
+    "review_count": 103
   },
   "1270460": {
     "categories": [
@@ -14941,6 +15039,30 @@
     "jp_support": false,
     "name": "トム・クランシーシリーズ スプリンターセル",
     "review_count": 3904
+  },
+  "1356040": {
+    "categories": [
+      "シングルプレイヤー",
+      "マルチプレイヤー",
+      "協力プレイ",
+      "共有／分割画面での協力プレイ",
+      "共有／分割画面",
+      "Steam実績",
+      "フルコントローラサポート",
+      "Steamトレーディングカード",
+      "Steamクラウド",
+      "Remote Play Together",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-17T01:40:20Z",
+    "genres": [
+      "アクション",
+      "アドベンチャー",
+      "RPG"
+    ],
+    "jp_support": false,
+    "name": "Ampersat",
+    "review_count": 127
   },
   "1356240": {
     "categories": [
@@ -18913,6 +19035,33 @@
     "name": "Wordle 4",
     "review_count": 415
   },
+  "1477070": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "フルコントローラサポート",
+      "Steamワークショップ",
+      "Steamワークショップ",
+      "DUALSHOCKコントローラーサポート",
+      "DUALSHOCKコントローラーサポート",
+      "DualSenseコントローラーサポート",
+      "DualSenseコントローラーサポート",
+      "Steamクラウド",
+      "レベル編集可能",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-17T01:40:20Z",
+    "genres": [
+      "アドベンチャー",
+      "カジュアル",
+      "インディー",
+      "RPG",
+      "ストラテジー"
+    ],
+    "jp_support": true,
+    "name": "Depersonalization",
+    "review_count": 6110
+  },
   "1478030": {
     "categories": [
       "シングルプレイヤー",
@@ -19306,6 +19455,23 @@
     "jp_support": true,
     "name": "Eternal Strands",
     "review_count": 1630
+  },
+  "1491510": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "Steamクラウド",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-17T01:40:20Z",
+    "genres": [
+      "インディー",
+      "シミュレーション",
+      "ストラテジー"
+    ],
+    "jp_support": true,
+    "name": "Recon Control",
+    "review_count": null
   },
   "1492070": {
     "categories": [
@@ -19915,6 +20081,20 @@
     ],
     "jp_support": false,
     "name": "World Turtles",
+    "review_count": null
+  },
+  "1514460": {
+    "categories": [
+      "シングルプレイヤー",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-17T01:40:20Z",
+    "genres": [
+      "アドベンチャー",
+      "インディー"
+    ],
+    "jp_support": false,
+    "name": "Perseverance: Part 3",
     "review_count": null
   },
   "1515210": {
@@ -23360,6 +23540,21 @@
     "jp_support": true,
     "name": "グノーシア",
     "review_count": 4777
+  },
+  "1608590": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-17T01:40:20Z",
+    "genres": [
+      "インディー",
+      "RPG"
+    ],
+    "jp_support": true,
+    "name": "Thyria",
+    "review_count": 114
   },
   "1608640": {
     "categories": [
@@ -33987,6 +34182,24 @@
     "name": "オクトパストラベラー II",
     "review_count": 13247
   },
+  "1972820": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "フルコントローラサポート",
+      "Steamトレーディングカード",
+      "Steamクラウド",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-17T01:40:20Z",
+    "genres": [
+      "アクション",
+      "アドベンチャー"
+    ],
+    "jp_support": true,
+    "name": "Suicide Guy Deluxe Plus",
+    "review_count": 501
+  },
   "1975360": {
     "categories": [
       "シングルプレイヤー",
@@ -37139,6 +37352,30 @@
     "jp_support": true,
     "name": "STAR WARS ゼロ・カンパニー™",
     "review_count": null
+  },
+  "2076010": {
+    "categories": [
+      "シングルプレイヤー",
+      "マルチプレイヤー",
+      "PvP",
+      "オンラインPvP",
+      "共有／分割画面でのPvP",
+      "共有／分割画面",
+      "Steam実績",
+      "フルコントローラサポート",
+      "ゲームパッド推奨",
+      "DUALSHOCKコントローラーサポート",
+      "Steamクラウド",
+      "Steamランキング",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-17T01:40:20Z",
+    "genres": [
+      "アクション"
+    ],
+    "jp_support": true,
+    "name": "UNDER NIGHT IN-BIRTH II Sys:Celes",
+    "review_count": 2024
   },
   "207610": {
     "categories": [
@@ -53806,6 +54043,24 @@
     "name": "Öoo",
     "review_count": 6386
   },
+  "2722610": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steamクラウド",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-17T01:40:20Z",
+    "genres": [
+      "アクション",
+      "アドベンチャー",
+      "インディー",
+      "RPG",
+      "シミュレーション"
+    ],
+    "jp_support": false,
+    "name": "Grand Emprise 2: Portals Apart",
+    "review_count": null
+  },
   "2725260": {
     "categories": [
       "シングルプレイヤー",
@@ -56675,6 +56930,26 @@
     "name": "Slay the Spire 2",
     "review_count": 205647
   },
+  "2869030": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "フルコントローラサポート",
+      "Steamクラウド",
+      "Steamランキング",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-17T01:40:20Z",
+    "genres": [
+      "アクション",
+      "アドベンチャー",
+      "カジュアル",
+      "インディー"
+    ],
+    "jp_support": false,
+    "name": "Boss Breaker",
+    "review_count": null
+  },
   "287290": {
     "categories": [
       "シングルプレイヤー",
@@ -58943,6 +59218,25 @@
     "name": "GET EVEN",
     "review_count": 933
   },
+  "2999680": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "部分的コントローラサポート",
+      "Steamクラウド",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-17T01:40:20Z",
+    "genres": [
+      "アクション",
+      "アドベンチャー",
+      "インディー",
+      "シミュレーション"
+    ],
+    "jp_support": false,
+    "name": "Lost Estate Agent",
+    "review_count": null
+  },
   "2999760": {
     "categories": [
       "シングルプレイヤー",
@@ -59851,6 +60145,22 @@
     "name": "Drag and Drop Medieval",
     "review_count": null
   },
+  "3028290": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "フルコントローラサポート",
+      "Steamトレーディングカード",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-17T01:40:20Z",
+    "genres": [
+      "アクション"
+    ],
+    "jp_support": true,
+    "name": "F*ck the HELL out",
+    "review_count": 128
+  },
   "3028300": {
     "categories": [
       "シングルプレイヤー",
@@ -60448,6 +60758,22 @@
     "jp_support": false,
     "name": "Blue Estate The Game",
     "review_count": 1505
+  },
+  "3054690": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "Steamクラウド",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-17T01:40:20Z",
+    "genres": [
+      "RPG",
+      "ストラテジー"
+    ],
+    "jp_support": true,
+    "name": "NORSE: Oath of Blood",
+    "review_count": 2624
   },
   "305620": {
     "categories": [
@@ -62870,6 +63196,20 @@
     ],
     "jp_support": true,
     "name": "レッツ城",
+    "review_count": null
+  },
+  "3210730": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-17T01:40:20Z",
+    "genres": [
+      "カジュアル"
+    ],
+    "jp_support": true,
+    "name": "101 Cute Dogs: Find & Paint",
     "review_count": null
   },
   "3214780": {
@@ -71048,6 +71388,23 @@
     "name": "Fallout 4",
     "review_count": 289546
   },
+  "3774950": {
+    "categories": [
+      "シングルプレイヤー",
+      "マルチプレイヤー",
+      "協力プレイ",
+      "オンライン協力プレイ",
+      "Steam実績",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-17T01:40:20Z",
+    "genres": [
+      "カジュアル"
+    ],
+    "jp_support": true,
+    "name": "100 Cats Lost In Space Find & Color",
+    "review_count": null
+  },
   "3778260": {
     "categories": [
       "シングルプレイヤー",
@@ -72417,6 +72774,19 @@
     ],
     "jp_support": false,
     "name": "Empty Space: The Creator",
+    "review_count": null
+  },
+  "3903620": {
+    "categories": [
+      "シングルプレイヤー",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-17T01:40:20Z",
+    "genres": [
+      "アクション"
+    ],
+    "jp_support": false,
+    "name": "ただの夜",
     "review_count": null
   },
   "3904000": {
@@ -74183,6 +74553,23 @@
     "jp_support": false,
     "name": "Turok 2: Seeds of Evil",
     "review_count": 2387
+  },
+  "4063580": {
+    "categories": [
+      "シングルプレイヤー",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-17T01:40:20Z",
+    "genres": [
+      "アドベンチャー",
+      "カジュアル",
+      "インディー",
+      "シミュレーション",
+      "スポーツ"
+    ],
+    "jp_support": false,
+    "name": "Farm Racing",
+    "review_count": null
   },
   "4064510": {
     "categories": [
@@ -76409,6 +76796,23 @@
     "jp_support": true,
     "name": "Deliver Us The Moon",
     "review_count": 7610
+  },
+  "429060": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "Steamトレーディングカード",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-17T01:40:20Z",
+    "genres": [
+      "カジュアル",
+      "インディー",
+      "ストラテジー"
+    ],
+    "jp_support": false,
+    "name": "Zombie Wars: Invasion",
+    "review_count": 130
   },
   "42910": {
     "categories": [
@@ -79015,6 +79419,24 @@
     "jp_support": true,
     "name": "Darksiders Warmastered Edition",
     "review_count": 13831
+  },
+  "4630130": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "Steamワークショップ",
+      "カメラの快適性",
+      "時間制限付き入力なしでプレイ可能",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-17T01:40:20Z",
+    "genres": [
+      "インディー",
+      "ストラテジー"
+    ],
+    "jp_support": false,
+    "name": "Ceniza - Tower Defense",
+    "review_count": null
   },
   "463530": {
     "categories": [
@@ -86831,6 +87253,30 @@
     "name": "Grimoire Chronicles",
     "review_count": 101
   },
+  "608380": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "Steamトレーディングカード",
+      "ゲームパッド推奨",
+      "DUALSHOCKコントローラーサポート",
+      "DUALSHOCKコントローラーサポート",
+      "DualSenseコントローラーサポート",
+      "DualSenseコントローラーサポート",
+      "部分的コントローラサポート",
+      "Steamクラウド",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-17T01:40:20Z",
+    "genres": [
+      "アクション",
+      "アドベンチャー",
+      "インディー"
+    ],
+    "jp_support": true,
+    "name": "SFERA",
+    "review_count": null
+  },
   "608660": {
     "categories": [
       "シングルプレイヤー",
@@ -87549,6 +87995,30 @@
     "name": "while True: learn()",
     "review_count": 7404
   },
+  "619540": {
+    "categories": [
+      "シングルプレイヤー",
+      "マルチプレイヤー",
+      "協力プレイ",
+      "オンライン協力プレイ",
+      "Steam実績",
+      "Steamトレーディングカード",
+      "Steamクラウド",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-17T01:40:20Z",
+    "genres": [
+      "アクション",
+      "アドベンチャー",
+      "カジュアル",
+      "インディー",
+      "RPG",
+      "ストラテジー"
+    ],
+    "jp_support": true,
+    "name": "Darkwater",
+    "review_count": 1032
+  },
   "619780": {
     "categories": [
       "シングルプレイヤー",
@@ -87817,6 +88287,22 @@
     "jp_support": true,
     "name": "Sword Art Online: Fatal Bullet",
     "review_count": 15458
+  },
+  "628580": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "Steamトレーディングカード",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-17T01:40:20Z",
+    "genres": [
+      "カジュアル",
+      "インディー"
+    ],
+    "jp_support": false,
+    "name": "Miniballist",
+    "review_count": null
   },
   "628670": {
     "categories": [
@@ -92074,6 +92560,28 @@
     "jp_support": false,
     "name": "First Feudal",
     "review_count": 592
+  },
+  "734550": {
+    "categories": [
+      "マルチプレイヤー",
+      "PvP",
+      "オンラインPvP",
+      "協力プレイ",
+      "オンライン協力プレイ",
+      "Steamトレーディングカード",
+      "アプリ内購入",
+      "部分的コントローラサポート",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-17T01:40:20Z",
+    "genres": [
+      "アクション",
+      "MM（Massively Multiplayer）",
+      "レース"
+    ],
+    "jp_support": false,
+    "name": "Wheel Riders Online OBT",
+    "review_count": null
   },
   "735550": {
     "categories": [
@@ -97886,6 +98394,23 @@
     "name": "恐怖の世界",
     "review_count": 8962
   },
+  "914010": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "Steamクラウド",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-17T01:40:20Z",
+    "genres": [
+      "カジュアル",
+      "インディー",
+      "シミュレーション"
+    ],
+    "jp_support": false,
+    "name": "Train Station Renovation",
+    "review_count": 1998
+  },
   "914020": {
     "categories": [
       "シングルプレイヤー",
@@ -100782,6 +101307,21 @@
     "jp_support": false,
     "name": "Recompile",
     "review_count": 146
+  },
+  "986790": {
+    "categories": [
+      "シングルプレイヤー",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-17T01:40:20Z",
+    "genres": [
+      "アクション",
+      "インディー",
+      "早期アクセス"
+    ],
+    "jp_support": false,
+    "name": "Cyber City Escape",
+    "review_count": null
   },
   "987720": {
     "categories": [

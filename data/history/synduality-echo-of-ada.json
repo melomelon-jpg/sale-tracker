@@ -1,6 +1,6 @@
 {
   "slug": "synduality-echo-of-ada",
-  "updated_at": "2026-10-23T23:42:20Z",
+  "updated_at": "2026-12-17T01:40:20Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -135,6 +135,16 @@
     {
       "date": "2026-10-22",
       "amount": 2079,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-05",
+      "amount": 5940,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-10",
+      "amount": 594,
       "shop": "Steam"
     }
   ]
