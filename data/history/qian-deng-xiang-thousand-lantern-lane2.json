@@ -1,6 +1,6 @@
 {
   "slug": "qian-deng-xiang-thousand-lantern-lane2",
-  "updated_at": "2026-11-02T00:07:28Z",
+  "updated_at": "2026-12-18T00:05:39Z",
   "history": [
     {
       "date": "2025-03-08",
@@ -74,6 +74,16 @@
     },
     {
       "date": "2026-10-26",
+      "amount": 1100,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-02",
+      "amount": 22000,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
       "amount": 1100,
       "shop": "Steam"
     }

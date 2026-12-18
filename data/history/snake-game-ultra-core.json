@@ -1,6 +1,6 @@
 {
   "slug": "snake-game-ultra-core",
-  "updated_at": "2026-10-21T23:51:29Z",
+  "updated_at": "2026-12-18T00:05:39Z",
   "history": [
     {
       "date": "2025-02-21",
@@ -164,6 +164,16 @@
     },
     {
       "date": "2026-10-09",
+      "amount": 170,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-23",
+      "amount": 3400,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
       "amount": 170,
       "shop": "Steam"
     }

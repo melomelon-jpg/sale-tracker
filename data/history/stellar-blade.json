@@ -1,6 +1,6 @@
 {
   "slug": "stellar-blade",
-  "updated_at": "2026-12-17T01:40:20Z",
+  "updated_at": "2026-12-18T00:05:39Z",
   "history": [
     {
       "date": "2025-05-15",
@@ -90,6 +90,11 @@
     {
       "date": "2026-12-01",
       "amount": 7980,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
+      "amount": 5346,
       "shop": "Steam"
     }
   ]

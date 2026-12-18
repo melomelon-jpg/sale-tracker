@@ -24267,6 +24267,31 @@
     "name": "Gungrave G.O.R.E",
     "review_count": 753
   },
+  "1631270": {
+    "categories": [
+      "シングルプレイヤー",
+      "マルチプレイヤー",
+      "協力プレイ",
+      "オンライン協力プレイ",
+      "カスタム音量調整",
+      "時間制限付き入力なしでプレイ可能",
+      "いつでもセーブ可能",
+      "ステレオサウンド",
+      "Steamクラウド",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-18T00:05:39Z",
+    "genres": [
+      "アクション",
+      "アドベンチャー",
+      "インディー",
+      "シミュレーション",
+      "早期アクセス"
+    ],
+    "jp_support": true,
+    "name": "StarRupture",
+    "review_count": 13148
+  },
   "1631700": {
     "categories": [
       "シングルプレイヤー",
@@ -35178,6 +35203,32 @@
     "jp_support": false,
     "name": "Worms Revolution",
     "review_count": 5659
+  },
+  "2001760": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "フルコントローラサポート",
+      "カスタム音量調整",
+      "難易度の調整",
+      "ゲームパッド推奨",
+      "DUALSHOCKコントローラーサポート",
+      "DualSenseコントローラーサポート",
+      "DualSenseコントローラーサポート",
+      "ステレオサウンド",
+      "字幕オプション",
+      "Steamクラウド",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-18T00:05:39Z",
+    "genres": [
+      "アクション",
+      "アドベンチャー",
+      "RPG"
+    ],
+    "jp_support": true,
+    "name": "Beast of Reincarnation",
+    "review_count": 4428
   },
   "200260": {
     "categories": [
@@ -55177,6 +55228,31 @@
     "name": "3 Stars of Destiny",
     "review_count": null
   },
+  "2787320": {
+    "categories": [
+      "シングルプレイヤー",
+      "マルチプレイヤー",
+      "協力プレイ",
+      "オンライン協力プレイ",
+      "共有／分割画面での協力プレイ",
+      "共有／分割画面",
+      "クロスプラットフォームマルチプレイヤー",
+      "Steam実績",
+      "フルコントローラサポート",
+      "DUALSHOCKコントローラーサポート",
+      "DualSenseコントローラーサポート",
+      "Steamクラウド",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-18T00:05:39Z",
+    "genres": [
+      "アクション",
+      "アドベンチャー"
+    ],
+    "jp_support": true,
+    "name": "リベンジ・オブ・ザ・サベージプラネット / Revenge of the Savage Planet",
+    "review_count": 2918
+  },
   "2790190": {
     "categories": [
       "シングルプレイヤー",
@@ -74856,6 +74932,41 @@
     "name": "Space Overlords",
     "review_count": null
   },
+  "4078430": {
+    "categories": [
+      "シングルプレイヤー",
+      "マルチプレイヤー",
+      "PvP",
+      "オンラインPvP",
+      "クロスプラットフォームマルチプレイヤー",
+      "Steam実績",
+      "フルコントローラサポート",
+      "テキストサイズの調整",
+      "カメラの快適性",
+      "カスタム音量調整",
+      "ゲームパッド推奨",
+      "キーボードのみのオプション",
+      "DUALSHOCKコントローラーサポート",
+      "DUALSHOCKコントローラーサポート",
+      "DualSenseコントローラーサポート",
+      "DualSenseコントローラーサポート",
+      "ステレオサウンド",
+      "サラウンドサウンド",
+      "Steamクラウド",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-18T00:05:39Z",
+    "genres": [
+      "アクション",
+      "アドベンチャー",
+      "レース",
+      "シミュレーション",
+      "スポーツ"
+    ],
+    "jp_support": true,
+    "name": "スター・ウォーズ：ギャラクティック・レーサー™",
+    "review_count": 9490
+  },
   "40800": {
     "categories": [
       "シングルプレイヤー",
@@ -83744,6 +83855,24 @@
     "name": "Sally Face - Episode One",
     "review_count": 25442
   },
+  "5428510": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "いつでもセーブ可能",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-18T00:05:39Z",
+    "genres": [
+      "アクション",
+      "アドベンチャー",
+      "インディー",
+      "シミュレーション"
+    ],
+    "jp_support": false,
+    "name": "Nowhere to Land",
+    "review_count": null
+  },
   "543240": {
     "categories": [
       "シングルプレイヤー",
@@ -84167,6 +84296,21 @@
     "jp_support": false,
     "name": "Warhammer 40,000: Space Marine - Anniversary Edition",
     "review_count": 18345
+  },
+  "5515700": {
+    "categories": [
+      "シングルプレイヤー",
+      "#category_playable_at_your_own_pace",
+      "時間制限付き入力なしでプレイ可能",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-18T00:05:39Z",
+    "genres": [
+      "アドベンチャー"
+    ],
+    "jp_support": false,
+    "name": "江湖血路",
+    "review_count": null
   },
   "551730": {
     "categories": [

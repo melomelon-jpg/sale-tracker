@@ -1,6 +1,6 @@
 {
   "slug": "cities-skylines-ii",
-  "updated_at": "2026-12-15T15:12:17Z",
+  "updated_at": "2026-12-18T00:05:39Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -160,6 +160,11 @@
     {
       "date": "2026-11-19",
       "amount": 6990,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
+      "amount": 4893,
       "shop": "Steam"
     }
   ]

@@ -1,6 +1,6 @@
 {
   "slug": "the-binding-of-isaac",
-  "updated_at": "2026-12-17T01:40:20Z",
+  "updated_at": "2026-12-18T00:05:39Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -255,6 +255,11 @@
     {
       "date": "2026-11-27",
       "amount": 498,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
+      "amount": 114,
       "shop": "Steam"
     }
   ]

@@ -1,6 +1,6 @@
 {
   "slug": "2026-us-election-simulator",
-  "updated_at": "2026-11-18T02:40:54Z",
+  "updated_at": "2026-12-18T00:05:39Z",
   "history": [
     {
       "date": "2026-06-19",
@@ -45,6 +45,16 @@
     {
       "date": "2026-11-10",
       "amount": 260,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-24",
+      "amount": 2600,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
+      "amount": 130,
       "shop": "Steam"
     }
   ]

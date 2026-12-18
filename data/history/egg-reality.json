@@ -1,6 +1,6 @@
 {
   "slug": "egg-reality",
-  "updated_at": "2026-12-16T09:23:47Z",
+  "updated_at": "2026-12-18T00:05:39Z",
   "history": [
     {
       "date": "2025-10-09",
@@ -29,6 +29,16 @@
     },
     {
       "date": "2026-12-03",
+      "amount": 545,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-16",
+      "amount": 10900,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
       "amount": 545,
       "shop": "Steam"
     }

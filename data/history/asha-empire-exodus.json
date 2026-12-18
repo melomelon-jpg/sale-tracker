@@ -1,6 +1,6 @@
 {
   "slug": "asha-empire-exodus",
-  "updated_at": "2026-10-08T00:39:33Z",
+  "updated_at": "2026-12-18T00:05:39Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -224,6 +224,36 @@
     },
     {
       "date": "2026-10-01",
+      "amount": 170,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-08",
+      "amount": 3400,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-26",
+      "amount": 2040,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-02",
+      "amount": 3400,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-07",
+      "amount": 2040,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-14",
+      "amount": 3400,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
       "amount": 170,
       "shop": "Steam"
     }

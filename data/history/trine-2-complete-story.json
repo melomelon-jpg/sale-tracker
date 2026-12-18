@@ -1,6 +1,6 @@
 {
   "slug": "trine-2-complete-story",
-  "updated_at": "2026-12-17T01:40:20Z",
+  "updated_at": "2026-12-18T00:05:39Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -220,6 +220,11 @@
     {
       "date": "2026-12-12",
       "amount": 1980,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
+      "amount": 198,
       "shop": "Steam"
     }
   ]

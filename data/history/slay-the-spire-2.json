@@ -1,6 +1,6 @@
 {
   "slug": "slay-the-spire-2",
-  "updated_at": "2026-12-17T01:40:20Z",
+  "updated_at": "2026-12-18T00:05:39Z",
   "history": [
     {
       "date": "2026-03-05",
@@ -15,6 +15,11 @@
     {
       "date": "2026-11-26",
       "amount": 2800,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
+      "amount": 2240,
       "shop": "Steam"
     }
   ]

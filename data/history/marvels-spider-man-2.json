@@ -1,6 +1,6 @@
 {
   "slug": "marvels-spider-man-2",
-  "updated_at": "2026-12-17T01:40:20Z",
+  "updated_at": "2026-12-18T00:05:39Z",
   "history": [
     {
       "date": "2025-01-30",
@@ -105,6 +105,11 @@
     {
       "date": "2026-12-01",
       "amount": 7590,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
+      "amount": 5085,
       "shop": "Steam"
     }
   ]

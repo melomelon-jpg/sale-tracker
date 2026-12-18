@@ -1,6 +1,6 @@
 {
   "slug": "injustice-gods-among-us-ultimate-edition",
-  "updated_at": "2026-12-17T01:40:20Z",
+  "updated_at": "2026-12-18T00:05:39Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -175,6 +175,11 @@
     {
       "date": "2026-12-07",
       "amount": 1980,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
+      "amount": 297,
       "shop": "Steam"
     }
   ]

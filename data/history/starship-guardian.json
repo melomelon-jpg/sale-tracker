@@ -1,6 +1,6 @@
 {
   "slug": "starship-guardian",
-  "updated_at": "2026-12-15T15:12:17Z",
+  "updated_at": "2026-12-18T00:05:39Z",
   "history": [
     {
       "date": "2025-09-14",
@@ -19,6 +19,16 @@
     },
     {
       "date": "2026-12-01",
+      "amount": 545,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-15",
+      "amount": 10900,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
       "amount": 545,
       "shop": "Steam"
     }

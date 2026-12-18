@@ -1,0 +1,36 @@
+{
+  "slug": "beast-of-reincarnation",
+  "updated_at": "2026-12-18T00:05:39Z",
+  "history": [
+    {
+      "date": "2026-04-20",
+      "amount": 7980,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-09-23",
+      "amount": 6384,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-08",
+      "amount": 7980,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-19",
+      "amount": 5985,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-03",
+      "amount": 7980,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
+      "amount": 5586,
+      "shop": "Steam"
+    }
+  ]
+}

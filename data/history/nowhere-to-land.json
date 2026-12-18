@@ -1,0 +1,21 @@
+{
+  "slug": "nowhere-to-land",
+  "updated_at": "2026-12-18T00:05:39Z",
+  "history": [
+    {
+      "date": "2026-11-13",
+      "amount": 1398,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-26",
+      "amount": 2331,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
+      "amount": 116,
+      "shop": "Steam"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "slug": "tactical-ghost",
-  "updated_at": "2026-12-14T09:17:34Z",
+  "updated_at": "2026-12-18T00:05:39Z",
   "history": [
     {
       "date": "2025-06-21",
@@ -154,6 +154,16 @@
     },
     {
       "date": "2026-12-07",
+      "amount": 77,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-14",
+      "amount": 1550,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
       "amount": 77,
       "shop": "Steam"
     }

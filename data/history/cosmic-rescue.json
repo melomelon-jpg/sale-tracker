@@ -1,6 +1,6 @@
 {
   "slug": "cosmic-rescue",
-  "updated_at": "2026-12-05T02:44:10Z",
+  "updated_at": "2026-12-18T00:05:39Z",
   "history": [
     {
       "date": "2025-10-08",
@@ -29,6 +29,16 @@
     },
     {
       "date": "2026-11-21",
+      "amount": 545,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-05",
+      "amount": 10900,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
       "amount": 545,
       "shop": "Steam"
     }

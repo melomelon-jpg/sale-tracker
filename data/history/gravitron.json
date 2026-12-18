@@ -1,6 +1,6 @@
 {
   "slug": "gravitron",
-  "updated_at": "2026-11-09T00:25:15Z",
+  "updated_at": "2026-12-18T00:05:39Z",
   "history": [
     {
       "date": "2026-08-06",
@@ -34,6 +34,16 @@
     },
     {
       "date": "2026-11-02",
+      "amount": 60,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-09",
+      "amount": 1200,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
       "amount": 60,
       "shop": "Steam"
     }

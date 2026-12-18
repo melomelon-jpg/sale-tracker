@@ -1,6 +1,6 @@
 {
   "slug": "everest-real-climbing-simulator",
-  "updated_at": "2026-12-07T02:12:00Z",
+  "updated_at": "2026-12-18T00:05:39Z",
   "history": [
     {
       "date": "2026-01-21",
@@ -99,6 +99,16 @@
     },
     {
       "date": "2026-11-23",
+      "amount": 675,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-07",
+      "amount": 13500,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
       "amount": 675,
       "shop": "Steam"
     }

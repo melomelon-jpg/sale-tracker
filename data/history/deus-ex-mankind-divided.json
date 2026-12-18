@@ -1,6 +1,6 @@
 {
   "slug": "deus-ex-mankind-divided",
-  "updated_at": "2026-12-17T01:40:20Z",
+  "updated_at": "2026-12-18T00:05:39Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -170,6 +170,11 @@
     {
       "date": "2026-12-03",
       "amount": 4160,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
+      "amount": 416,
       "shop": "Steam"
     }
   ]

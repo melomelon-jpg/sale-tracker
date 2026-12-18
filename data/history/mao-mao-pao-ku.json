@@ -1,6 +1,6 @@
 {
   "slug": "mao-mao-pao-ku",
-  "updated_at": "2026-12-06T01:59:42Z",
+  "updated_at": "2026-12-18T00:05:39Z",
   "history": [
     {
       "date": "2026-08-05",
@@ -34,6 +34,16 @@
     },
     {
       "date": "2026-11-22",
+      "amount": 132,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-06",
+      "amount": 2650,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
       "amount": 132,
       "shop": "Steam"
     }

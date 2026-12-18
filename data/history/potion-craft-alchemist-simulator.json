@@ -1,6 +1,6 @@
 {
   "slug": "potion-craft-alchemist-simulator",
-  "updated_at": "2026-12-16T09:23:47Z",
+  "updated_at": "2026-12-18T00:05:39Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -215,6 +215,11 @@
     {
       "date": "2026-11-16",
       "amount": 2300,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
+      "amount": 920,
       "shop": "Steam"
     }
   ]
