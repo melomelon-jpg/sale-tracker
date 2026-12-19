@@ -1,6 +1,6 @@
 {
   "slug": "overcooked-2",
-  "updated_at": "2026-12-14T09:17:34Z",
+  "updated_at": "2026-12-19T00:01:52Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -165,6 +165,11 @@
     {
       "date": "2026-11-19",
       "amount": 2570,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
+      "amount": 642,
       "shop": "Steam"
     }
   ]

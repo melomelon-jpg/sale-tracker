@@ -1,6 +1,6 @@
 {
   "slug": "final-fantasy-vii-rebirth",
-  "updated_at": "2026-12-15T15:12:17Z",
+  "updated_at": "2026-12-19T00:01:52Z",
   "history": [
     {
       "date": "2024-12-13",
@@ -145,6 +145,11 @@
     {
       "date": "2026-12-02",
       "amount": 6578,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
+      "amount": 986,
       "shop": "Steam"
     }
   ]

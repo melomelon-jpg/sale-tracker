@@ -1,0 +1,21 @@
+{
+  "slug": "bunnyhop",
+  "updated_at": "2026-12-19T00:01:52Z",
+  "history": [
+    {
+      "date": "2026-08-29",
+      "amount": 393,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-09-12",
+      "amount": 655,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-18",
+      "amount": 262,
+      "shop": "Steam"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "slug": "v-rising",
-  "updated_at": "2026-12-16T09:23:47Z",
+  "updated_at": "2026-12-19T00:01:52Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -175,6 +175,11 @@
     {
       "date": "2026-11-02",
       "amount": 3400,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
+      "amount": 1360,
       "shop": "Steam"
     }
   ]

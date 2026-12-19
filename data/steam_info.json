@@ -51229,6 +51229,32 @@
     "name": "Hyper Light Drifter",
     "review_count": 15473
   },
+  "2584270": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "フルコントローラサポート",
+      "テキストサイズの調整",
+      "#category_contrast_controls",
+      "カスタム音量調整",
+      "時間制限付き入力なしでプレイ可能",
+      "DUALSHOCKコントローラーサポート",
+      "DualSenseコントローラーサポート",
+      "DualSenseコントローラーサポート",
+      "ステレオサウンド",
+      "字幕オプション",
+      "Steamクラウド",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-19T00:01:52Z",
+    "genres": [
+      "アクション",
+      "RPG"
+    ],
+    "jp_support": true,
+    "name": "Mortal Shell II",
+    "review_count": 22885
+  },
   "258520": {
     "categories": [
       "シングルプレイヤー",
@@ -81925,6 +81951,27 @@
     "jp_support": false,
     "name": "Urlaubsflug Simulator – Holiday Flight Simulator",
     "review_count": 117
+  },
+  "5001890": {
+    "categories": [
+      "シングルプレイヤー",
+      "フルコントローラサポート",
+      "DUALSHOCKコントローラーサポート",
+      "DUALSHOCKコントローラーサポート",
+      "DualSenseコントローラーサポート",
+      "DualSenseコントローラーサポート",
+      "Steamクラウド",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-19T00:01:52Z",
+    "genres": [
+      "アドベンチャー",
+      "カジュアル",
+      "インディー"
+    ],
+    "jp_support": false,
+    "name": "Bunnyhop",
+    "review_count": null
   },
   "500440": {
     "categories": [

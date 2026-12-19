@@ -1,6 +1,6 @@
 {
   "slug": "escape-from-duckov",
-  "updated_at": "2026-12-12T10:51:25Z",
+  "updated_at": "2026-12-19T00:01:52Z",
   "history": [
     {
       "date": "2025-10-16",
@@ -90,6 +90,11 @@
     {
       "date": "2026-12-03",
       "amount": 1800,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
+      "amount": 1350,
       "shop": "Steam"
     }
   ]

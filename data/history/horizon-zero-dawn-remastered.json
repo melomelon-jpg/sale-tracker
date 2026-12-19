@@ -1,6 +1,6 @@
 {
   "slug": "horizon-zero-dawn-remastered",
-  "updated_at": "2026-11-30T02:22:24Z",
+  "updated_at": "2026-12-19T00:01:52Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -99,6 +99,16 @@
     },
     {
       "date": "2026-11-19",
+      "amount": 2740,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-01",
+      "amount": 5480,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
       "amount": 2740,
       "shop": "Steam"
     }

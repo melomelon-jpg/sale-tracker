@@ -1,6 +1,6 @@
 {
   "slug": "final-fantasy-tactics-the-ivalice-chronicles",
-  "updated_at": "2026-12-16T09:23:47Z",
+  "updated_at": "2026-12-19T00:01:52Z",
   "history": [
     {
       "date": "2025-06-05",
@@ -85,6 +85,11 @@
     {
       "date": "2026-12-02",
       "amount": 5800,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
+      "amount": 3480,
       "shop": "Steam"
     }
   ]

@@ -1,6 +1,6 @@
 {
   "slug": "baldurs-gate-ii-enhanced-edition",
-  "updated_at": "2026-12-12T10:51:25Z",
+  "updated_at": "2026-12-19T00:01:52Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -95,6 +95,11 @@
     {
       "date": "2026-10-08",
       "amount": 2300,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
+      "amount": 460,
       "shop": "Steam"
     }
   ]

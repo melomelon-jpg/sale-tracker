@@ -1,6 +1,6 @@
 {
   "slug": "potionomics",
-  "updated_at": "2026-12-12T10:51:25Z",
+  "updated_at": "2026-12-19T00:01:52Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -125,6 +125,11 @@
     {
       "date": "2026-10-08",
       "amount": 2980,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
+      "amount": 1788,
       "shop": "Steam"
     }
   ]

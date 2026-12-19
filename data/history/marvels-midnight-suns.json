@@ -1,6 +1,6 @@
 {
   "slug": "marvels-midnight-suns",
-  "updated_at": "2026-11-09T00:25:15Z",
+  "updated_at": "2026-12-19T00:01:52Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -170,6 +170,16 @@
     {
       "date": "2026-10-26",
       "amount": 1237,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-09",
+      "amount": 8250,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
+      "amount": 825,
       "shop": "Steam"
     }
   ]
