@@ -1,6 +1,6 @@
 {
   "slug": "easy-delivery-co",
-  "updated_at": "2026-12-09T05:15:41Z",
+  "updated_at": "2026-12-19T23:40:48Z",
   "history": [
     {
       "date": "2025-09-18",
@@ -125,6 +125,16 @@
     {
       "date": "2026-11-25",
       "amount": 1049,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-09",
+      "amount": 1499,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
+      "amount": 899,
       "shop": "Steam"
     }
   ]

@@ -1,6 +1,6 @@
 {
   "slug": "dome-keeper",
-  "updated_at": "2026-12-05T02:44:10Z",
+  "updated_at": "2026-12-19T23:40:48Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -235,6 +235,16 @@
     {
       "date": "2026-11-23",
       "amount": 500,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-07",
+      "amount": 2000,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
+      "amount": 200,
       "shop": "Steam"
     }
   ]

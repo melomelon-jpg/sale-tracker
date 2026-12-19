@@ -1,6 +1,6 @@
 {
   "slug": "pathfinder-wrath-of-the-righteous-enhanced-edition",
-  "updated_at": "2026-12-14T09:17:34Z",
+  "updated_at": "2026-12-19T23:40:48Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -190,6 +190,11 @@
     {
       "date": "2026-11-09",
       "amount": 2599,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
+      "amount": 519,
       "shop": "Steam"
     }
   ]

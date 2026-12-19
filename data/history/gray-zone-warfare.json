@@ -1,6 +1,6 @@
 {
   "slug": "gray-zone-warfare",
-  "updated_at": "2026-11-04T00:59:28Z",
+  "updated_at": "2026-12-19T23:40:48Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -69,6 +69,16 @@
     },
     {
       "date": "2026-10-22",
+      "amount": 3510,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-05",
+      "amount": 5400,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
       "amount": 3510,
       "shop": "Steam"
     }

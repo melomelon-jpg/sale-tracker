@@ -1,6 +1,6 @@
 {
   "slug": "highfleet",
-  "updated_at": "2026-11-26T03:19:53Z",
+  "updated_at": "2026-12-19T23:40:48Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -170,6 +170,16 @@
     {
       "date": "2026-11-25",
       "amount": 1390,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-09",
+      "amount": 3090,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
+      "amount": 1359,
       "shop": "Steam"
     }
   ]
