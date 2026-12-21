@@ -1,6 +1,6 @@
 {
   "slug": "pax-dei",
-  "updated_at": "2026-10-31T23:53:38Z",
+  "updated_at": "2026-12-21T00:04:31Z",
   "history": [
     {
       "date": "2025-10-16",
@@ -104,6 +104,16 @@
     },
     {
       "date": "2026-10-22",
+      "amount": 1900,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-05",
+      "amount": 3800,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
       "amount": 1900,
       "shop": "Steam"
     }

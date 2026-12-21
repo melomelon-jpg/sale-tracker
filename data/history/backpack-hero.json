@@ -1,6 +1,6 @@
 {
   "slug": "backpack-hero",
-  "updated_at": "2026-12-09T05:15:41Z",
+  "updated_at": "2026-12-21T00:04:31Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -189,6 +189,16 @@
     },
     {
       "date": "2026-11-27",
+      "amount": 1150,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-11",
+      "amount": 2300,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
       "amount": 1150,
       "shop": "Steam"
     }

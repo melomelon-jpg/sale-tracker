@@ -1,6 +1,6 @@
 {
   "slug": "the-talos-principle-2",
-  "updated_at": "2026-12-14T09:17:34Z",
+  "updated_at": "2026-12-21T00:04:31Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -170,6 +170,11 @@
     {
       "date": "2026-10-28",
       "amount": 5100,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
+      "amount": 1275,
       "shop": "Steam"
     }
   ]

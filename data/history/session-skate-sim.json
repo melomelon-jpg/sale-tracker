@@ -1,6 +1,6 @@
 {
   "slug": "session-skate-sim",
-  "updated_at": "2026-11-10T03:05:42Z",
+  "updated_at": "2026-12-21T00:04:31Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -179,6 +179,16 @@
     },
     {
       "date": "2026-10-29",
+      "amount": 1025,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-12",
+      "amount": 4100,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
       "amount": 1025,
       "shop": "Steam"
     }

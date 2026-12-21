@@ -1,6 +1,6 @@
 {
   "slug": "dmc-devil-may-cry",
-  "updated_at": "2026-12-15T15:12:17Z",
+  "updated_at": "2026-12-21T00:04:31Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -175,6 +175,11 @@
     {
       "date": "2026-12-03",
       "amount": 3046,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
+      "amount": 761,
       "shop": "Steam"
     }
   ]

@@ -1,6 +1,6 @@
 {
   "slug": "steelrising",
-  "updated_at": "2026-12-02T16:31:53Z",
+  "updated_at": "2026-12-21T00:04:31Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -184,6 +184,16 @@
     },
     {
       "date": "2026-11-21",
+      "amount": 385,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-05",
+      "amount": 3850,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
       "amount": 385,
       "shop": "Steam"
     }

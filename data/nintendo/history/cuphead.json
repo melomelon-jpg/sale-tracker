@@ -2,7 +2,7 @@
   "slug": "cuphead",
   "title": "Cuphead",
   "nsuid": "70010000016331",
-  "updated_at": "2026-12-19T23:53:18Z",
+  "updated_at": "2026-12-21T00:19:39Z",
   "history": [
     {
       "date": "2026-08-18",
@@ -605,6 +605,11 @@
     },
     {
       "date": "2026-12-19",
+      "regular": 1980,
+      "current": 1980
+    },
+    {
+      "date": "2026-12-21",
       "regular": 1980,
       "current": 1980
     }

@@ -1,6 +1,6 @@
 {
   "slug": "turmoil",
-  "updated_at": "2026-11-29T01:47:56Z",
+  "updated_at": "2026-12-21T00:04:31Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -250,6 +250,16 @@
     {
       "date": "2026-11-27",
       "amount": 510,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-07",
+      "amount": 1500,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
+      "amount": 525,
       "shop": "Steam"
     }
   ]

@@ -1,6 +1,6 @@
 {
   "slug": "dungeons-of-hinterberg",
-  "updated_at": "2026-11-19T02:10:25Z",
+  "updated_at": "2026-12-21T00:04:31Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -169,6 +169,16 @@
     },
     {
       "date": "2026-11-05",
+      "amount": 747,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-19",
+      "amount": 2990,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
       "amount": 747,
       "shop": "Steam"
     }

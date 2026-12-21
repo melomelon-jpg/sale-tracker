@@ -1,6 +1,6 @@
 {
   "slug": "eastward",
-  "updated_at": "2026-12-14T09:17:34Z",
+  "updated_at": "2026-12-21T00:04:31Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -185,6 +185,11 @@
     {
       "date": "2026-11-16",
       "amount": 2800,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
+      "amount": 1400,
       "shop": "Steam"
     }
   ]

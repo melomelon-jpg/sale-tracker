@@ -1,6 +1,6 @@
 {
   "slug": "gas-station-simulator",
-  "updated_at": "2026-12-16T09:23:47Z",
+  "updated_at": "2026-12-21T00:04:31Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -210,6 +210,16 @@
     {
       "date": "2026-12-10",
       "amount": 1012,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
+      "amount": 1012,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
+      "amount": 2250,
       "shop": "Steam"
     }
   ]

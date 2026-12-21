@@ -1,6 +1,6 @@
 {
   "slug": "gloomwood",
-  "updated_at": "2026-12-14T09:17:34Z",
+  "updated_at": "2026-12-21T00:04:31Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -205,6 +205,11 @@
     {
       "date": "2026-11-02",
       "amount": 2300,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
+      "amount": 1725,
       "shop": "Steam"
     }
   ]

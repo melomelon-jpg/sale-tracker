@@ -2,7 +2,7 @@
   "slug": "stardew-valley",
   "title": "Stardew Valley",
   "nsuid": "70010000005423",
-  "updated_at": "2026-12-19T23:53:21Z",
+  "updated_at": "2026-12-21T00:19:43Z",
   "history": [
     {
       "date": "2026-08-18",
@@ -581,6 +581,11 @@
     },
     {
       "date": "2026-12-19",
+      "regular": 1480,
+      "current": 1480
+    },
+    {
+      "date": "2026-12-21",
       "regular": 1480,
       "current": 1480
     }
