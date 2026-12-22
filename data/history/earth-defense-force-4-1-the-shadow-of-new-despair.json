@@ -1,6 +1,6 @@
 {
   "slug": "earth-defense-force-4-1-the-shadow-of-new-despair",
-  "updated_at": "2026-11-09T00:25:15Z",
+  "updated_at": "2026-12-22T02:30:40Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -179,6 +179,16 @@
     },
     {
       "date": "2026-11-02",
+      "amount": 985,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-09",
+      "amount": 2189,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
       "amount": 985,
       "shop": "Steam"
     }

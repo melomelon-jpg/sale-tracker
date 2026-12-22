@@ -1,6 +1,6 @@
 {
   "slug": "capcom-fighting-collection-2",
-  "updated_at": "2026-11-30T02:22:24Z",
+  "updated_at": "2026-12-22T02:30:40Z",
   "history": [
     {
       "date": "2025-02-05",
@@ -109,6 +109,16 @@
     },
     {
       "date": "2026-11-20",
+      "amount": 2495,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-03",
+      "amount": 4990,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
       "amount": 2495,
       "shop": "Steam"
     }

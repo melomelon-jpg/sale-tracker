@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T00:04:31Z",
+  "updated_at": "2026-12-22T02:30:40Z",
   "items": [
     {
       "id": "018d9584-24d6-7010-b82b-df1f0b154cc7",
@@ -1264,8 +1264,8 @@
       "appid": 2668510,
       "info_fetched": true,
       "lowest": {
-        "amount": 3410,
-        "date": "2025-11-20"
+        "amount": 2728,
+        "date": "2026-12-07"
       }
     },
     {
@@ -4310,8 +4310,8 @@
       "appid": 1895880,
       "info_fetched": true,
       "lowest": {
-        "amount": 3036,
-        "date": "2025-11-20"
+        "amount": 2504,
+        "date": "2026-12-17"
       }
     },
     {
@@ -8658,8 +8658,8 @@
       "appid": 2215200,
       "info_fetched": true,
       "lowest": {
-        "amount": 6144,
-        "date": "2026-10-01"
+        "amount": 5266,
+        "date": "2026-12-17"
       }
     },
     {

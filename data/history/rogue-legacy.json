@@ -1,6 +1,6 @@
 {
   "slug": "rogue-legacy",
-  "updated_at": "2026-12-15T15:12:17Z",
+  "updated_at": "2026-12-22T02:30:40Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -105,6 +105,11 @@
     {
       "date": "2026-12-05",
       "amount": 1700,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
+      "amount": 170,
       "shop": "Steam"
     }
   ]

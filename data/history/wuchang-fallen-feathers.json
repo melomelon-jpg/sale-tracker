@@ -1,6 +1,6 @@
 {
   "slug": "wuchang-fallen-feathers",
-  "updated_at": "2026-11-30T02:22:24Z",
+  "updated_at": "2026-12-22T02:30:40Z",
   "history": [
     {
       "date": "2025-04-29",
@@ -79,6 +79,16 @@
     },
     {
       "date": "2026-11-19",
+      "amount": 5082,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-03",
+      "amount": 7260,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
       "amount": 5082,
       "shop": "Steam"
     }

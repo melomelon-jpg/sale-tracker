@@ -1,9 +1,79 @@
 {
   "slug": "ghost-of-a-tale",
-  "updated_at": "2026-08-16T10:40:49Z",
+  "updated_at": "2026-12-22T02:30:40Z",
   "history": [
     {
-      "date": "2026-05-15",
+      "date": "2024-12-07",
+      "amount": 2300,
+      "shop": "Steam"
+    },
+    {
+      "date": "2024-12-20",
+      "amount": 345,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-01-02",
+      "amount": 2300,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-03-13",
+      "amount": 345,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-03-20",
+      "amount": 2300,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-06-26",
+      "amount": 345,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-07-10",
+      "amount": 2300,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-09-29",
+      "amount": 230,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-10-06",
+      "amount": 2300,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-10-27",
+      "amount": 230,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-11-03",
+      "amount": 2300,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-03-19",
+      "amount": 460,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-03-26",
+      "amount": 2300,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-04-20",
+      "amount": 230,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-04-27",
       "amount": 2300,
       "shop": "Steam"
     },
@@ -15,6 +85,11 @@
     {
       "date": "2026-07-09",
       "amount": 2300,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
+      "amount": 230,
       "shop": "Steam"
     }
   ]
