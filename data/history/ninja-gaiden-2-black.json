@@ -1,6 +1,6 @@
 {
   "slug": "ninja-gaiden-2-black",
-  "updated_at": "2026-11-19T02:10:25Z",
+  "updated_at": "2026-12-23T00:56:31Z",
   "history": [
     {
       "date": "2025-01-23",
@@ -159,6 +159,16 @@
     },
     {
       "date": "2026-11-17",
+      "amount": 2552,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-01",
+      "amount": 6380,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
       "amount": 2552,
       "shop": "Steam"
     }

@@ -1,6 +1,6 @@
 {
   "slug": "everybodys-gone-to-the-rapture",
-  "updated_at": "2026-11-25T03:54:20Z",
+  "updated_at": "2026-12-23T00:56:31Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -109,6 +109,16 @@
     },
     {
       "date": "2026-11-19",
+      "amount": 547,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-01",
+      "amount": 2189,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
       "amount": 547,
       "shop": "Steam"
     }

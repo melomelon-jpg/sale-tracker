@@ -1,6 +1,6 @@
 {
   "slug": "company-of-heroes-opposing-fronts",
-  "updated_at": "2026-12-16T09:23:47Z",
+  "updated_at": "2026-12-23T00:56:31Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -205,6 +205,11 @@
     {
       "date": "2026-11-19",
       "amount": 2350,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
+      "amount": 470,
       "shop": "Steam"
     }
   ]

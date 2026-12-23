@@ -1,6 +1,6 @@
 {
   "slug": "kingdom-new-lands",
-  "updated_at": "2026-12-16T09:23:47Z",
+  "updated_at": "2026-12-23T00:56:31Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -210,6 +210,11 @@
     {
       "date": "2026-12-07",
       "amount": 1700,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
+      "amount": 170,
       "shop": "Steam"
     }
   ]

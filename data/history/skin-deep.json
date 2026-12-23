@@ -1,6 +1,6 @@
 {
   "slug": "skin-deep",
-  "updated_at": "2026-12-01T09:40:57Z",
+  "updated_at": "2026-12-23T00:56:31Z",
   "history": [
     {
       "date": "2025-04-30",
@@ -134,6 +134,16 @@
     },
     {
       "date": "2026-11-21",
+      "amount": 1175,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-05",
+      "amount": 2350,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
       "amount": 1175,
       "shop": "Steam"
     }

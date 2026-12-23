@@ -1,6 +1,6 @@
 {
   "slug": "haste",
-  "updated_at": "2026-12-16T09:23:47Z",
+  "updated_at": "2026-12-23T00:56:31Z",
   "history": [
     {
       "date": "2025-04-01",
@@ -190,6 +190,11 @@
     {
       "date": "2026-12-05",
       "amount": 2300,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
+      "amount": 1380,
       "shop": "Steam"
     }
   ]

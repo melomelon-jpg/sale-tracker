@@ -1,6 +1,6 @@
 {
   "slug": "dungeon-clawler",
-  "updated_at": "2026-09-07T21:06:24Z",
+  "updated_at": "2026-12-23T00:56:31Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -205,6 +205,46 @@
     {
       "date": "2026-09-06",
       "amount": 750,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-09-20",
+      "amount": 1500,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-01",
+      "amount": 975,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-08",
+      "amount": 1500,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-20",
+      "amount": 975,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-24",
+      "amount": 1500,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-23",
+      "amount": 975,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-05",
+      "amount": 1500,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
+      "amount": 975,
       "shop": "Steam"
     }
   ]

@@ -1,6 +1,6 @@
 {
   "slug": "solar-ash",
-  "updated_at": "2026-12-01T09:40:57Z",
+  "updated_at": "2026-12-23T00:56:31Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -185,6 +185,16 @@
     {
       "date": "2026-11-21",
       "amount": 1287,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-05",
+      "amount": 5150,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
+      "amount": 1030,
       "shop": "Steam"
     }
   ]
