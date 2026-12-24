@@ -5486,6 +5486,31 @@
     "name": "Ember Knights",
     "review_count": 6002
   },
+  "1135240": {
+    "categories": [
+      "シングルプレイヤー",
+      "マルチプレイヤー",
+      "PvP",
+      "オンラインPvP",
+      "LAN PvP",
+      "協力プレイ",
+      "オンライン協力プレイ",
+      "LAN協力プレイ",
+      "Steamワークショップ",
+      "Steamクラウド",
+      "レベル編集可能",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-24T01:03:02Z",
+    "genres": [
+      "アクション",
+      "シミュレーション",
+      "ストラテジー"
+    ],
+    "jp_support": false,
+    "name": "Men of War: Assault Squad 2 - Cold War",
+    "review_count": 1139
+  },
   "1135300": {
     "categories": [
       "シングルプレイヤー",
@@ -10656,6 +10681,22 @@
     "name": "9th Company: Roots Of Terror",
     "review_count": 222
   },
+  "1248060": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-24T01:03:02Z",
+    "genres": [
+      "インディー",
+      "シミュレーション",
+      "ストラテジー"
+    ],
+    "jp_support": false,
+    "name": "Realpolitiks II",
+    "review_count": 540
+  },
   "1249040": {
     "categories": [
       "シングルプレイヤー",
@@ -14863,6 +14904,28 @@
     "jp_support": true,
     "name": "IMMORTALITY",
     "review_count": 1786
+  },
+  "1351000": {
+    "categories": [
+      "シングルプレイヤー",
+      "マルチプレイヤー",
+      "協力プレイ",
+      "オンライン協力プレイ",
+      "Steam実績",
+      "フルコントローラサポート",
+      "DUALSHOCKコントローラーサポート",
+      "DualSenseコントローラーサポート",
+      "Steamクラウド",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-24T01:03:02Z",
+    "genres": [
+      "アクション",
+      "アドベンチャー"
+    ],
+    "jp_support": true,
+    "name": "Gangs of Sherwood",
+    "review_count": 195
   },
   "1351080": {
     "categories": [
@@ -20758,6 +20821,27 @@
     "name": "仙剣奇侠伝―守り合い―",
     "review_count": 15534
   },
+  "1543430": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "Steamトレーディングカード",
+      "DUALSHOCKコントローラーサポート",
+      "DualSenseコントローラーサポート",
+      "部分的コントローラサポート",
+      "Steamクラウド",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-24T01:03:02Z",
+    "genres": [
+      "アドベンチャー",
+      "インディー",
+      "RPG"
+    ],
+    "jp_support": false,
+    "name": "Terrain of Magical Expertise",
+    "review_count": 107
+  },
   "1545360": {
     "categories": [
       "シングルプレイヤー",
@@ -22330,6 +22414,24 @@
     "jp_support": false,
     "name": "High On Life",
     "review_count": 20386
+  },
+  "1583850": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "フルコントローラサポート",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-24T01:03:02Z",
+    "genres": [
+      "アクション",
+      "アドベンチャー",
+      "インディー",
+      "シミュレーション"
+    ],
+    "jp_support": false,
+    "name": "Asleep: Act 1",
+    "review_count": 324
   },
   "1584940": {
     "categories": [
@@ -72585,6 +72687,35 @@
     "name": "Ori and the Blind Forest: Definitive Edition",
     "review_count": 62542
   },
+  "3874000": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "フルコントローラサポート",
+      "カスタム音量調整",
+      "キーボードのみのオプション",
+      "マウスのみのオプション",
+      "時間制限付き入力なしでプレイ可能",
+      "DUALSHOCKコントローラーサポート",
+      "DUALSHOCKコントローラーサポート",
+      "DualSenseコントローラーサポート",
+      "DualSenseコントローラーサポート",
+      "いつでもセーブ可能",
+      "Steamクラウド",
+      "データ",
+      "Steamランキング",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-24T01:03:02Z",
+    "genres": [
+      "カジュアル",
+      "インディー",
+      "ストラテジー"
+    ],
+    "jp_support": true,
+    "name": "Fortune Seller",
+    "review_count": null
+  },
   "3877940": {
     "categories": [
       "シングルプレイヤー",
@@ -74208,6 +74339,25 @@
     ],
     "jp_support": false,
     "name": "Argonauts Agency: Wrath of Olympus",
+    "review_count": null
+  },
+  "4015730": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "カスタム音量調整",
+      "時間制限付き入力なしでプレイ可能",
+      "Steamクラウド",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-24T01:03:02Z",
+    "genres": [
+      "アクション",
+      "カジュアル",
+      "インディー"
+    ],
+    "jp_support": true,
+    "name": "Bunny Hopper",
     "review_count": null
   },
   "401680": {
@@ -81792,6 +81942,23 @@
     ],
     "jp_support": false,
     "name": "JESTER TRUMP",
+    "review_count": null
+  },
+  "4974620": {
+    "categories": [
+      "シングルプレイヤー",
+      "部分的コントローラサポート",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-24T01:03:02Z",
+    "genres": [
+      "アクション",
+      "アドベンチャー",
+      "インディー",
+      "シミュレーション"
+    ],
+    "jp_support": false,
+    "name": "As Long As She Forgot",
     "review_count": null
   },
   "497730": {
@@ -99917,6 +100084,22 @@
     "jp_support": false,
     "name": "Puzzle Agent 2",
     "review_count": 598
+  },
+  "946990": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-24T01:03:02Z",
+    "genres": [
+      "インディー",
+      "シミュレーション",
+      "ストラテジー"
+    ],
+    "jp_support": false,
+    "name": "Secret Government",
+    "review_count": 250
   },
   "9480": {
     "categories": [

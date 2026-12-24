@@ -1,9 +1,49 @@
 {
   "slug": "1775-rebellion",
-  "updated_at": "2026-08-16T10:40:49Z",
+  "updated_at": "2026-12-24T01:03:02Z",
   "history": [
     {
-      "date": "2026-05-15",
+      "date": "2024-12-07",
+      "amount": 2480,
+      "shop": "Steam"
+    },
+    {
+      "date": "2024-12-19",
+      "amount": 1240,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-01-02",
+      "amount": 2480,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-03-13",
+      "amount": 1240,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-03-20",
+      "amount": 2480,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-06-26",
+      "amount": 1240,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-07-10",
+      "amount": 2480,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-12-28",
+      "amount": 1240,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-01-05",
       "amount": 2480,
       "shop": "Steam"
     },
@@ -20,6 +60,26 @@
     {
       "date": "2026-08-14",
       "amount": 1984,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-08-21",
+      "amount": 2480,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-26",
+      "amount": 1240,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-10",
+      "amount": 2480,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
+      "amount": 1240,
       "shop": "Steam"
     }
   ]

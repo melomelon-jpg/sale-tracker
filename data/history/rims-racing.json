@@ -1,6 +1,6 @@
 {
   "slug": "rims-racing",
-  "updated_at": "2026-11-26T03:19:53Z",
+  "updated_at": "2026-12-24T01:03:02Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -189,6 +189,16 @@
     },
     {
       "date": "2026-11-23",
+      "amount": 130,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-07",
+      "amount": 2600,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
       "amount": 130,
       "shop": "Steam"
     }

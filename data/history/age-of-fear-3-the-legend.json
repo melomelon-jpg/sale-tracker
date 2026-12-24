@@ -1,9 +1,169 @@
 {
   "slug": "age-of-fear-3-the-legend",
-  "updated_at": "2026-08-16T10:40:49Z",
+  "updated_at": "2026-12-24T01:03:02Z",
   "history": [
     {
-      "date": "2026-05-15",
+      "date": "2024-12-07",
+      "amount": 3000,
+      "shop": "Steam"
+    },
+    {
+      "date": "2024-12-19",
+      "amount": 1500,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-01-02",
+      "amount": 3000,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-01-03",
+      "amount": 1500,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-01-17",
+      "amount": 3000,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-02-16",
+      "amount": 1050,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-03-02",
+      "amount": 3000,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-03-13",
+      "amount": 1050,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-03-20",
+      "amount": 3000,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-04-01",
+      "amount": 1050,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-04-15",
+      "amount": 3000,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-05-15",
+      "amount": 1050,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-05-29",
+      "amount": 3000,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-06-27",
+      "amount": 1050,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-07-10",
+      "amount": 3000,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-07-11",
+      "amount": 1050,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-07-25",
+      "amount": 3000,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-08-24",
+      "amount": 1050,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-09-07",
+      "amount": 3000,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-09-29",
+      "amount": 1050,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-10-06",
+      "amount": 3000,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-10-07",
+      "amount": 1050,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-10-21",
+      "amount": 3000,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-11-20",
+      "amount": 1050,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-12-04",
+      "amount": 3000,
+      "shop": "Steam"
+    },
+    {
+      "date": "2025-12-18",
+      "amount": 1050,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-01-19",
+      "amount": 3000,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-02-18",
+      "amount": 1050,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-03-04",
+      "amount": 3000,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-03-19",
+      "amount": 1050,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-03-26",
+      "amount": 3000,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-04-03",
+      "amount": 1050,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-04-17",
       "amount": 3000,
       "shop": "Steam"
     },
@@ -25,6 +185,41 @@
     {
       "date": "2026-07-23",
       "amount": 3000,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-08-22",
+      "amount": 1050,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-09-05",
+      "amount": 3000,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-01",
+      "amount": 1050,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-22",
+      "amount": 3000,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-21",
+      "amount": 1050,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-05",
+      "amount": 3000,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
+      "amount": 1050,
       "shop": "Steam"
     }
   ]

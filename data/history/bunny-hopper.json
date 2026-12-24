@@ -1,0 +1,26 @@
+{
+  "slug": "bunny-hopper",
+  "updated_at": "2026-12-24T01:03:02Z",
+  "history": [
+    {
+      "date": "2026-10-20",
+      "amount": 458,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-03",
+      "amount": 705,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-05",
+      "amount": 352,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
+      "amount": 176,
+      "shop": "Steam"
+    }
+  ]
+}

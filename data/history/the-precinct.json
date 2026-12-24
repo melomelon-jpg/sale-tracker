@@ -1,6 +1,6 @@
 {
   "slug": "the-precinct",
-  "updated_at": "2026-12-17T01:40:20Z",
+  "updated_at": "2026-12-24T01:03:02Z",
   "history": [
     {
       "date": "2025-05-13",
@@ -160,6 +160,11 @@
     {
       "date": "2026-11-16",
       "amount": 3980,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
+      "amount": 2587,
       "shop": "Steam"
     }
   ]

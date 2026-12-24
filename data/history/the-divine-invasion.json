@@ -1,6 +1,6 @@
 {
   "slug": "the-divine-invasion",
-  "updated_at": "2026-10-12T00:08:10Z",
+  "updated_at": "2026-12-24T01:03:02Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -220,6 +220,31 @@
     {
       "date": "2026-10-08",
       "amount": 242,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-22",
+      "amount": 2699,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-23",
+      "amount": 2400,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-23",
+      "amount": 264,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-07",
+      "amount": 2400,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
+      "amount": 264,
       "shop": "Steam"
     }
   ]

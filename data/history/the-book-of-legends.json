@@ -1,6 +1,6 @@
 {
   "slug": "the-book-of-legends",
-  "updated_at": "2026-11-23T01:19:03Z",
+  "updated_at": "2026-12-24T01:03:02Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -204,6 +204,16 @@
     },
     {
       "date": "2026-11-18",
+      "amount": 108,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-02",
+      "amount": 1200,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
       "amount": 108,
       "shop": "Steam"
     }
