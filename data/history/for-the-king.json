@@ -1,6 +1,6 @@
 {
   "slug": "for-the-king",
-  "updated_at": "2026-11-19T02:10:25Z",
+  "updated_at": "2026-12-25T01:00:13Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -175,6 +175,26 @@
     {
       "date": "2026-11-05",
       "amount": 205,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-19",
+      "amount": 2050,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-04",
+      "amount": 7901,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
+      "amount": 3497,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
+      "amount": 307,
       "shop": "Steam"
     }
   ]
