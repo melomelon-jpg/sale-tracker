@@ -1,6 +1,6 @@
 {
   "slug": "calico",
-  "updated_at": "2026-10-17T22:48:42Z",
+  "updated_at": "2026-12-26T00:48:11Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -160,6 +160,16 @@
     {
       "date": "2026-10-13",
       "amount": 366,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-24",
+      "amount": 1220,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
+      "amount": 305,
       "shop": "Steam"
     }
   ]
