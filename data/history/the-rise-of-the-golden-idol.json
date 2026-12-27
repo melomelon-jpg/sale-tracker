@@ -1,6 +1,6 @@
 {
   "slug": "the-rise-of-the-golden-idol",
-  "updated_at": "2026-11-24T05:05:40Z",
+  "updated_at": "2026-12-27T00:17:43Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -154,6 +154,16 @@
     },
     {
       "date": "2026-11-18",
+      "amount": 1610,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-25",
+      "amount": 2300,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
       "amount": 1610,
       "shop": "Steam"
     }

@@ -1,6 +1,6 @@
 {
   "slug": "together-after-dark",
-  "updated_at": "2026-09-02T21:06:03Z",
+  "updated_at": "2026-12-27T00:17:43Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -229,6 +229,46 @@
     },
     {
       "date": "2026-08-28",
+      "amount": 210,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-09-11",
+      "amount": 350,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-01",
+      "amount": 210,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-08",
+      "amount": 350,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-26",
+      "amount": 210,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-02",
+      "amount": 350,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-07",
+      "amount": 210,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-14",
+      "amount": 350,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
       "amount": 210,
       "shop": "Steam"
     }

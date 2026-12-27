@@ -1,6 +1,6 @@
 {
   "slug": "star-wars-zero-company",
-  "updated_at": "2026-12-13T08:57:43Z",
+  "updated_at": "2026-12-27T00:17:43Z",
   "history": [
     {
       "date": "2026-06-06",
@@ -15,6 +15,11 @@
     {
       "date": "2026-12-03",
       "amount": 6900,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
+      "amount": 4830,
       "shop": "Steam"
     }
   ]

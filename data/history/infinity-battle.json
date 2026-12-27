@@ -1,0 +1,31 @@
+{
+  "slug": "infinity-battle",
+  "updated_at": "2026-12-27T00:17:43Z",
+  "history": [
+    {
+      "date": "2026-01-18",
+      "amount": 6540,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-02-01",
+      "amount": 10900,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-06-25",
+      "amount": 1090,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-07-09",
+      "amount": 10900,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-26",
+      "amount": 545,
+      "shop": "Steam"
+    }
+  ]
+}

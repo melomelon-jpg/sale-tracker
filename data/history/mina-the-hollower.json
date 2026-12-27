@@ -1,6 +1,6 @@
 {
   "slug": "mina-the-hollower",
-  "updated_at": "2026-12-13T08:57:43Z",
+  "updated_at": "2026-12-27T00:17:43Z",
   "history": [
     {
       "date": "2026-05-29",
@@ -15,6 +15,11 @@
     {
       "date": "2026-11-05",
       "amount": 2480,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
+      "amount": 1984,
       "shop": "Steam"
     }
   ]

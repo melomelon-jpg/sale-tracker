@@ -2,7 +2,7 @@
   "slug": "hollow-knight",
   "title": "Hollow Knight",
   "nsuid": "70010000003209",
-  "updated_at": "2026-12-26T01:04:34Z",
+  "updated_at": "2026-12-27T00:33:23Z",
   "history": [
     {
       "date": "2026-08-18",
@@ -611,6 +611,11 @@
     },
     {
       "date": "2026-12-26",
+      "regular": 1480,
+      "current": 1480
+    },
+    {
+      "date": "2026-12-27",
       "regular": 1480,
       "current": 1480
     }

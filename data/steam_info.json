@@ -75661,6 +75661,19 @@
     "name": "スーパーダンガンロンパ2 さよなら絶望学園",
     "review_count": 30876
   },
+  "4143370": {
+    "categories": [
+      "シングルプレイヤー",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-27T00:17:43Z",
+    "genres": [
+      "インディー"
+    ],
+    "jp_support": false,
+    "name": "Infinity Battle",
+    "review_count": null
+  },
   "414700": {
     "categories": [
       "シングルプレイヤー",
@@ -77413,6 +77426,21 @@
     ],
     "jp_support": false,
     "name": "Drift Into Eternity",
+    "review_count": null
+  },
+  "4323380": {
+    "categories": [
+      "シングルプレイヤー",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-27T00:17:43Z",
+    "genres": [
+      "カジュアル",
+      "インディー",
+      "シミュレーション"
+    ],
+    "jp_support": false,
+    "name": "This Game Costs 200 Dollars",
     "review_count": null
   },
   "433340": {
