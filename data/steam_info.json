@@ -73771,6 +73771,19 @@
     "name": "RV There Yet?",
     "review_count": 71633
   },
+  "3949180": {
+    "categories": [
+      "シングルプレイヤー",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-28T00:29:22Z",
+    "genres": [
+      "インディー"
+    ],
+    "jp_support": false,
+    "name": "Splood",
+    "review_count": null
+  },
   "39510": {
     "categories": [
       "シングルプレイヤー",
@@ -75672,6 +75685,21 @@
     ],
     "jp_support": false,
     "name": "Infinity Battle",
+    "review_count": null
+  },
+  "4143390": {
+    "categories": [
+      "シングルプレイヤー",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-28T00:29:22Z",
+    "genres": [
+      "カジュアル",
+      "インディー",
+      "ストラテジー"
+    ],
+    "jp_support": false,
+    "name": "Monster Hard Defence",
     "review_count": null
   },
   "414700": {

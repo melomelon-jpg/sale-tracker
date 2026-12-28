@@ -1,0 +1,31 @@
+{
+  "slug": "monster-hard-defence",
+  "updated_at": "2026-12-28T00:29:22Z",
+  "history": [
+    {
+      "date": "2026-01-02",
+      "amount": 6540,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-01-16",
+      "amount": 10900,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-06-25",
+      "amount": 6540,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-07-09",
+      "amount": 10900,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-27",
+      "amount": 545,
+      "shop": "Steam"
+    }
+  ]
+}
