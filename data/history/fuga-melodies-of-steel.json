@@ -1,6 +1,6 @@
 {
   "slug": "fuga-melodies-of-steel",
-  "updated_at": "2026-11-05T01:14:23Z",
+  "updated_at": "2026-12-29T03:23:39Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -154,6 +154,16 @@
     },
     {
       "date": "2026-10-29",
+      "amount": 1870,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-08",
+      "amount": 3740,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
       "amount": 1870,
       "shop": "Steam"
     }

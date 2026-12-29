@@ -1,6 +1,6 @@
 {
   "slug": "void-crew",
-  "updated_at": "2026-11-28T03:01:30Z",
+  "updated_at": "2026-12-29T03:23:39Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -225,6 +225,16 @@
     {
       "date": "2026-11-24",
       "amount": 2100,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-04",
+      "amount": 4200,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
+      "amount": 1680,
       "shop": "Steam"
     }
   ]

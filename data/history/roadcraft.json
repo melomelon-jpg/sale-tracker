@@ -1,6 +1,6 @@
 {
   "slug": "roadcraft",
-  "updated_at": "2026-11-28T03:01:30Z",
+  "updated_at": "2026-12-29T03:23:39Z",
   "history": [
     {
       "date": "2025-01-28",
@@ -169,6 +169,16 @@
     },
     {
       "date": "2026-11-24",
+      "amount": 3490,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-04",
+      "amount": 6980,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
       "amount": 3490,
       "shop": "Steam"
     }

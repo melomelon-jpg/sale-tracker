@@ -1,6 +1,6 @@
 {
   "slug": "assetto-corsa",
-  "updated_at": "2026-11-29T01:47:56Z",
+  "updated_at": "2026-12-29T03:23:39Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -159,6 +159,16 @@
     },
     {
       "date": "2026-11-19",
+      "amount": 512,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-03",
+      "amount": 2050,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
       "amount": 512,
       "shop": "Steam"
     }

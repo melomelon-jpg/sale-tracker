@@ -1,6 +1,6 @@
 {
   "slug": "streets-of-rogue",
-  "updated_at": "2026-11-15T00:36:21Z",
+  "updated_at": "2026-12-29T03:23:39Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -199,6 +199,16 @@
     },
     {
       "date": "2026-11-09",
+      "amount": 460,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-16",
+      "amount": 2300,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
       "amount": 460,
       "shop": "Steam"
     }

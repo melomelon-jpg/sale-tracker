@@ -1,6 +1,6 @@
 {
   "slug": "code-vein-ii",
-  "updated_at": "2026-11-10T03:05:42Z",
+  "updated_at": "2026-12-29T03:23:39Z",
   "history": [
     {
       "date": "2025-09-25",
@@ -60,6 +60,16 @@
     {
       "date": "2026-10-29",
       "amount": 4455,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-12",
+      "amount": 8910,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-10",
+      "amount": 3742,
       "shop": "Steam"
     }
   ]

@@ -1,6 +1,6 @@
 {
   "slug": "patapon-1-and-2-replay",
-  "updated_at": "2026-10-17T22:48:42Z",
+  "updated_at": "2026-12-29T03:23:39Z",
   "history": [
     {
       "date": "2025-07-11",
@@ -89,6 +89,16 @@
     },
     {
       "date": "2026-10-01",
+      "amount": 1980,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-22",
+      "amount": 3960,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-10",
       "amount": 1980,
       "shop": "Steam"
     }

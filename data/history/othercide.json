@@ -1,6 +1,6 @@
 {
   "slug": "othercide",
-  "updated_at": "2026-10-30T00:32:19Z",
+  "updated_at": "2026-12-29T03:23:39Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -209,6 +209,16 @@
     },
     {
       "date": "2026-10-26",
+      "amount": 498,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-09",
+      "amount": 4980,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
       "amount": 498,
       "shop": "Steam"
     }

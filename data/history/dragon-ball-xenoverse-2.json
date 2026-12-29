@@ -1,6 +1,6 @@
 {
   "slug": "dragon-ball-xenoverse-2",
-  "updated_at": "2026-11-04T00:59:28Z",
+  "updated_at": "2026-12-29T03:23:39Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -164,6 +164,16 @@
     },
     {
       "date": "2026-10-22",
+      "amount": 742,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-05",
+      "amount": 2970,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-10",
       "amount": 742,
       "shop": "Steam"
     }
