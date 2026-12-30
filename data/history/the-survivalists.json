@@ -1,6 +1,6 @@
 {
   "slug": "the-survivalists",
-  "updated_at": "2026-11-22T00:51:00Z",
+  "updated_at": "2026-12-30T01:45:00Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -144,6 +144,16 @@
     },
     {
       "date": "2026-11-21",
+      "amount": 257,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-05",
+      "amount": 2570,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
       "amount": 257,
       "shop": "Steam"
     }

@@ -2,7 +2,7 @@
   "slug": "octopath-traveler",
   "title": "OCTOPATH TRAVELER",
   "nsuid": "70010000001596",
-  "updated_at": "2026-12-29T03:37:00Z",
+  "updated_at": "2026-12-30T01:57:20Z",
   "history": [
     {
       "date": "2026-08-18",
@@ -706,6 +706,13 @@
     },
     {
       "date": "2026-12-29",
+      "regular": 5478,
+      "current": 3286,
+      "on_sale": true,
+      "sale_end": "2027-01-11T14:59:59Z"
+    },
+    {
+      "date": "2026-12-30",
       "regular": 5478,
       "current": 3286,
       "on_sale": true,

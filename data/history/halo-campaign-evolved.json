@@ -1,6 +1,6 @@
 {
   "slug": "halo-campaign-evolved",
-  "updated_at": "2026-11-21T01:55:02Z",
+  "updated_at": "2026-12-30T01:45:00Z",
   "history": [
     {
       "date": "2026-06-07",
@@ -19,6 +19,16 @@
     },
     {
       "date": "2026-11-20",
+      "amount": 4740,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-02",
+      "amount": 7900,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
       "amount": 4740,
       "shop": "Steam"
     }
