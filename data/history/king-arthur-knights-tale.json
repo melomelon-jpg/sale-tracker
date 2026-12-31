@@ -1,6 +1,6 @@
 {
   "slug": "king-arthur-knights-tale",
-  "updated_at": "2026-12-07T02:12:00Z",
+  "updated_at": "2026-12-31T01:27:47Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -139,6 +139,16 @@
     },
     {
       "date": "2026-11-24",
+      "amount": 1470,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-08",
+      "amount": 4900,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
       "amount": 1470,
       "shop": "Steam"
     }

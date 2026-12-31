@@ -1,6 +1,6 @@
 {
   "slug": "fate-samurai-remnant",
-  "updated_at": "2026-10-14T23:35:22Z",
+  "updated_at": "2026-12-31T01:27:47Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -154,6 +154,16 @@
     },
     {
       "date": "2026-10-13",
+      "amount": 3217,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-27",
+      "amount": 4950,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
       "amount": 3217,
       "shop": "Steam"
     }

@@ -15665,6 +15665,24 @@
     "name": "Trek to Yomi",
     "review_count": 1981
   },
+  "1370120": {
+    "categories": [
+      "シングルプレイヤー",
+      "カスタム音量調整",
+      "時間制限付き入力なしでプレイ可能",
+      "ステレオサウンド",
+      "字幕オプション",
+      "Steamクラウド",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-31T01:27:47Z",
+    "genres": [
+      "シミュレーション"
+    ],
+    "jp_support": true,
+    "name": "Construction Simulator 3 - Pocket Edition",
+    "review_count": null
+  },
   "1371600": {
     "categories": [
       "シングルプレイヤー",
@@ -64569,6 +64587,30 @@
     "jp_support": false,
     "name": "Worms W.M.D",
     "review_count": 10435
+  },
+  "327220": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "フルコントローラサポート",
+      "Steamトレーディングカード",
+      "DUALSHOCKコントローラーサポート",
+      "DUALSHOCKコントローラーサポート",
+      "DualSenseコントローラーサポート",
+      "DualSenseコントローラーサポート",
+      "Steamクラウド",
+      "スマホでRemote Play",
+      "タブレットでRemote Play",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2026-12-31T01:27:47Z",
+    "genres": [
+      "アドベンチャー",
+      "インディー"
+    ],
+    "jp_support": false,
+    "name": "Anna's Quest",
+    "review_count": 1883
   },
   "3274580": {
     "categories": [

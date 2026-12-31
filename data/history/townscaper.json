@@ -1,6 +1,6 @@
 {
   "slug": "townscaper",
-  "updated_at": "2026-12-04T10:29:22Z",
+  "updated_at": "2026-12-31T01:27:47Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -194,6 +194,16 @@
     },
     {
       "date": "2026-11-21",
+      "amount": 245,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-05",
+      "amount": 700,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
       "amount": 245,
       "shop": "Steam"
     }
