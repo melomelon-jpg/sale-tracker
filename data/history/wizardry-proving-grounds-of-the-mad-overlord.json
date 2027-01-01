@@ -1,6 +1,6 @@
 {
   "slug": "wizardry-proving-grounds-of-the-mad-overlord",
-  "updated_at": "2026-11-18T02:40:54Z",
+  "updated_at": "2027-01-01T01:45:41Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -220,6 +220,16 @@
     {
       "date": "2026-11-10",
       "amount": 1194,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-24",
+      "amount": 3980,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
+      "amount": 995,
       "shop": "Steam"
     }
   ]

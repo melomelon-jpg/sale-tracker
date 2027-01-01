@@ -1,6 +1,6 @@
 {
   "slug": "tekken-7",
-  "updated_at": "2026-11-05T01:14:23Z",
+  "updated_at": "2027-01-01T01:45:41Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -139,6 +139,16 @@
     },
     {
       "date": "2026-10-22",
+      "amount": 660,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-05",
+      "amount": 4400,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-10",
       "amount": 660,
       "shop": "Steam"
     }

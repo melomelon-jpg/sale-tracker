@@ -1,6 +1,6 @@
 {
   "slug": "the-house-of-the-dead-remake",
-  "updated_at": "2026-08-19T21:55:00Z",
+  "updated_at": "2027-01-01T01:45:41Z",
   "history": [
     {
       "date": "2024-12-07",
@@ -154,6 +154,46 @@
     },
     {
       "date": "2026-08-08",
+      "amount": 259,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-08-22",
+      "amount": 2599,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-01",
+      "amount": 259,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-08",
+      "amount": 2599,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-10-26",
+      "amount": 233,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-02",
+      "amount": 2599,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-07",
+      "amount": 259,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-14",
+      "amount": 2599,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
       "amount": 259,
       "shop": "Steam"
     }

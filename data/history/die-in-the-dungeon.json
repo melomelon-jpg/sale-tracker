@@ -1,6 +1,6 @@
 {
   "slug": "die-in-the-dungeon",
-  "updated_at": "2026-12-09T05:15:41Z",
+  "updated_at": "2027-01-01T01:45:41Z",
   "history": [
     {
       "date": "2025-02-21",
@@ -159,6 +159,16 @@
     },
     {
       "date": "2026-11-26",
+      "amount": 935,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-10",
+      "amount": 1700,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
       "amount": 935,
       "shop": "Steam"
     }
