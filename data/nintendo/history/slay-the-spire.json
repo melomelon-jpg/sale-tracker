@@ -2,7 +2,7 @@
   "slug": "slay-the-spire",
   "title": "Slay the Spire",
   "nsuid": "70010000012390",
-  "updated_at": "2027-01-01T01:59:49Z",
+  "updated_at": "2027-01-02T02:00:29Z",
   "history": [
     {
       "date": "2026-08-18",
@@ -691,6 +691,11 @@
     },
     {
       "date": "2027-01-01",
+      "regular": 2570,
+      "current": 2570
+    },
+    {
+      "date": "2027-01-02",
       "regular": 2570,
       "current": 2570
     }

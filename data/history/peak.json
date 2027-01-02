@@ -1,6 +1,6 @@
 {
   "slug": "peak",
-  "updated_at": "2026-11-15T00:36:21Z",
+  "updated_at": "2027-01-02T01:47:06Z",
   "history": [
     {
       "date": "2025-06-16",
@@ -124,6 +124,16 @@
     },
     {
       "date": "2026-11-01",
+      "amount": 545,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-11-15",
+      "amount": 880,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
       "amount": 545,
       "shop": "Steam"
     }

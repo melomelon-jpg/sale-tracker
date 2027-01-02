@@ -1,6 +1,6 @@
 {
   "slug": "teenage-mutant-ninja-turtles-the-cowabunga-collection",
-  "updated_at": "2026-12-06T01:59:42Z",
+  "updated_at": "2027-01-02T01:47:06Z",
   "history": [
     {
       "date": "2025-09-03",
@@ -109,6 +109,16 @@
     },
     {
       "date": "2026-11-25",
+      "amount": 1320,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-09",
+      "amount": 3300,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
       "amount": 1320,
       "shop": "Steam"
     }

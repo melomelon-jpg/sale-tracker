@@ -1,6 +1,6 @@
 {
   "slug": "darwins-paradox",
-  "updated_at": "2026-12-02T16:31:53Z",
+  "updated_at": "2027-01-02T01:47:06Z",
   "history": [
     {
       "date": "2026-02-13",
@@ -59,6 +59,16 @@
     },
     {
       "date": "2026-11-25",
+      "amount": 1584,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-09",
+      "amount": 3960,
+      "shop": "Steam"
+    },
+    {
+      "date": "2026-12-17",
       "amount": 1584,
       "shop": "Steam"
     }

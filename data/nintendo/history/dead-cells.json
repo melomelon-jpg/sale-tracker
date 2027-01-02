@@ -2,7 +2,7 @@
   "slug": "dead-cells",
   "title": "Dead Cells",
   "nsuid": "70010000013175",
-  "updated_at": "2027-01-01T01:59:37Z",
+  "updated_at": "2027-01-02T02:00:17Z",
   "history": [
     {
       "date": "2026-08-18",
@@ -715,6 +715,11 @@
     },
     {
       "date": "2027-01-01",
+      "regular": 2480,
+      "current": 2480
+    },
+    {
+      "date": "2027-01-02",
       "regular": 2480,
       "current": 2480
     }

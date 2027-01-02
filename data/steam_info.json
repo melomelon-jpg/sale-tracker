@@ -24538,6 +24538,32 @@
     "name": "Longvinter",
     "review_count": 6874
   },
+  "1636440": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "フルコントローラサポート",
+      "カメラの快適性",
+      "カスタム音量調整",
+      "難易度の調整",
+      "DUALSHOCKコントローラーサポート",
+      "DUALSHOCKコントローラーサポート",
+      "DualSenseコントローラーサポート",
+      "DualSenseコントローラーサポート",
+      "ステレオサウンド",
+      "字幕オプション",
+      "Steamクラウド",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2027-01-02T01:47:06Z",
+    "genres": [
+      "アクション",
+      "アドベンチャー"
+    ],
+    "jp_support": true,
+    "name": "SILENT HILL: Townfall",
+    "review_count": 4656
+  },
   "1636660": {
     "categories": [
       "シングルプレイヤー",
@@ -55392,6 +55418,25 @@
     "jp_support": false,
     "name": "3 Stars of Destiny",
     "review_count": null
+  },
+  "278570": {
+    "categories": [
+      "シングルプレイヤー",
+      "Steam実績",
+      "フルコントローラサポート",
+      "Steamトレーディングカード",
+      "Steamクラウド",
+      "ファミリーシェアリング"
+    ],
+    "checked_at": "2027-01-02T01:47:06Z",
+    "genres": [
+      "アドベンチャー",
+      "カジュアル",
+      "インディー"
+    ],
+    "jp_support": false,
+    "name": "Labyrinthine Dreams",
+    "review_count": 212
   },
   "2787320": {
     "categories": [
